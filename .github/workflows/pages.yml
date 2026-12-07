@@ -1,0 +1,37 @@
+# ポケット奏楽 統合版：サイトの自動公開
+name: サイトの公開
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: リポジトリを取り出す
+        uses: actions/checkout@v6
+      - name: MIDIの一覧ファイルを作り直す
+        run: python3 scripts/make_midi_index.py
+      - name: Pages の準備
+        uses: actions/configure-pages@v5
+      - name: 公開するファイルをまとめる
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: "_site"
+      - name: GitHub Pages に公開する
+        id: deployment
+        uses: actions/deploy-pages@v4
