@@ -1,0 +1,125 @@
+name: 讃美歌21 MIDI一括移植
+
+on:
+  workflow_dispatch:
+    inputs:
+      review_code:
+        description: '初回は空欄。全候補の公開承認後に確認コードを入力'
+        required: false
+        type: string
+        default: ''
+      exclude:
+        description: '除外するファイル名（空白またはカンマ区切り、任意）'
+        required: false
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import-midi21
+  cancel-in-progress: false
+
+jobs:
+  import:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: 旧サイトを取得（読み取りのみ）
+        run: git clone --depth 1 https://github.com/ecclesia-sys-jp/Sanbika21.git "$RUNNER_TEMP/old21"
+      - name: 候補確認・承認済み音源の移植
+        env:
+          REVIEW_CODE: ${{ inputs.review_code }}
+          EXCLUDE: ${{ inputs.exclude }}
+          REVIEWER: ${{ github.actor }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, re, shutil, subprocess, sys
+          from pathlib import Path
+          sys.path.insert(0, 'scripts')
+          import make_midi_index as m
+
+          old = Path(os.environ['RUNNER_TEMP']) / 'old21'
+          revision = subprocess.check_output(['git', '-C', str(old), 'rev-parse', 'HEAD'], text=True).strip()
+          source = old / 'midi'
+          if not source.is_dir() or source.is_symlink():
+              raise SystemExit('旧サイトの midi/ が見つかりません')
+          _, paths = m.catalog()
+          approvals = m.get_approvals()['files']
+          exclude = set(re.split(r'[,\s]+', os.environ['EXCLUDE'].strip())) - {''}
+          names = {p.name for p in source.glob('*.mid')}
+          if exclude - names:
+              raise SystemExit('除外ファイル名が不正: ' + ', '.join(sorted(exclude - names)))
+          candidates = {}
+          skipped = []
+          for p in sorted(source.glob('*.mid')):
+              key = 'midi/21/' + p.name
+              target = m.ROOT / key
+              if p.name in exclude:
+                  reason = '指定除外'
+              elif key not in paths or paths[key]['status'] not in m.ELIGIBLE:
+                  reason = '曲目未登録または音楽分類対象外'
+              elif p.is_symlink() or not p.is_file() or not m.valid_midi(p):
+                  reason = '形式不正'
+              elif target.exists() or target.is_symlink() or key in approvals:
+                  reason = '移植先ファイルまたは承認記録が既存（上書きしない）'
+              else:
+                  candidates[key] = m.digest(p)
+                  continue
+              skipped.append((p.name, reason))
+          for key in list(candidates):
+              if not key.endswith('_a.mid'):
+                  continue
+              main = key.replace('_a.mid', '.mid')
+              target = m.ROOT / main
+              a = approvals.get(main, {})
+              if main not in candidates and not (target.is_file() and not target.is_symlink() and m.valid_midi(target) and a.get('sha256') == m.digest(target) and all(a.get(k) for k in ('reviewer','basis','date'))):
+                  skipped.append((Path(key).name, '本編が未承認・移植対象外'))
+                  del candidates[key]
+          payload = json.dumps({'source': revision, 'files': candidates}, sort_keys=True).encode()
+          code = hashlib.sha256(payload).hexdigest()
+          lines = ['## 讃美歌21 MIDI移植確認', '', '旧サイトのコミット: `' + revision + '`', '', f'候補: {len(candidates)} ファイル / 除外: {len(skipped)} ファイル', '', '確認コード: `' + code + '`', '', '### 候補（本編・アーメン別）', '', '| ファイル | SHA-256 |', '|---|---|']
+          lines.extend(f'| {key} | {sha} |' for key, sha in candidates.items())
+          lines.extend(['', '### 除外', '', '| ファイル | 理由 |', '|---|---|'])
+          lines.extend(f'| {name} | {reason} |' for name, reason in skipped)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
+              f.write('\n'.join(lines) + '\n')
+          supplied = os.environ['REVIEW_CODE'].strip()
+          if not supplied:
+              print('確認のみ。ファイルの変更なし。')
+              raise SystemExit(0)
+          if supplied != code:
+              raise SystemExit('確認コード不一致。候補を再確認してください。')
+          if not candidates:
+              print('移植対象なし。')
+              raise SystemExit(0)
+          for key, sha in candidates.items():
+              p = source / Path(key).name
+              target = m.ROOT / key
+              target.parent.mkdir(parents=True, exist_ok=True)
+              with target.open('xb') as f:
+                  f.write(p.read_bytes())
+              if m.digest(target) != sha:
+                  raise SystemExit('ハッシュ不一致: ' + key)
+          m.approve(list(candidates), os.environ['REVIEWER'], '管理者による候補一括公開承認 / Sanbika21@' + revision)
+          print('移植・承認登録:', len(candidates))
+          PY
+      - name: 公開用ビルドの検査
+        if: inputs.review_code != ''
+        run: python3 scripts/make_midi_index.py build
+      - name: 新サイトに保存
+        if: inputs.review_code != ''
+        run: |
+          git add -- midi/21/ data/approvals.json
+          if git diff --cached --quiet; then
+            echo '変更なし'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Import approved Sanbika21 MIDI files'
+          git push origin HEAD:main
