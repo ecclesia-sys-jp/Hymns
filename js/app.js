@@ -1425,7 +1425,10 @@
     }
     partsRow.hidden=!SECTIONS.length;
     currentFilter='all'; document.querySelectorAll('.filter-chip').forEach(x=>x.classList.toggle('active',x.dataset.filter==='all'));
-    bookNote.textContent=b?.notes||'全歌集の横断検索。番号が同じ場合は歌集名を確認してください。';
+    // 讃美歌21の移植注記は一覧上に表示しない。空行も詰める。
+    const noteText = activeBook === '21' ? '' : (b?.notes || '全歌集の横断検索。番号が同じ場合は歌集名を確認してください。');
+    bookNote.textContent = noteText;
+    bookNote.style.display = noteText ? '' : 'none';
     updateFilterCounts(); updateMidiCounts(); syncPartsFade(); renderList();
   }
   bookSelect.addEventListener('change',()=>{ activeBook=bookSelect.value; configureBook(); window.scrollTo({top:0}); });
@@ -1459,7 +1462,7 @@
       activeBook=books.some(b=>b.id==='21')?'21':books[0].id; bookSelect.value=activeBook;
       pinnedNums=[...new Set(pinnedNums)].filter(id=>hymns.some(h=>h.id===id)); savePins();
       configureBook(); renderSetlist(); await loadMidiIndex();
-    }catch(e){console.error(e);bookNote.textContent='曲目データを読み込めません。HTTP(S)で開いて再読み込みしてください。';}
+    }catch(e){console.error(e);bookNote.style.display='';bookNote.textContent='曲目データを読み込めません。HTTP(S)で開いて再読み込みしてください。';}
   }
 
   // ---- PWA 第1段階：ホーム画面に追加 ----
