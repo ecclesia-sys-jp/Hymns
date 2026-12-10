@@ -2707,6 +2707,12 @@
       "basis": "管理者による候補一括公開承認 / Sanbika21@acc3ad78eed19f7bb2fe0b47f1cd8fa4f2a4f29b",
       "date": "2026-12-07"
     },
+    "midi/21/328_h.mid": {
+      "sha256": "8e62c3298bcf9b3570015fde1d05d86f021930a5fd57fb3602d6dff7e155c14d",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "管理者の公開承認登録依頼に基づく328番特殊演奏用ハレルヤ音源（公開前に管理者が採譜・権利を確認）",
+      "date": "2026-12-10"
+    },
     "midi/21/329.mid": {
       "sha256": "0c756b5da974d55def566e4c2ed22b486863269657b8144e5dc57c3470baea61",
       "reviewer": "ecclesia-sys-jp",
