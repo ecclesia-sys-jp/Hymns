@@ -3457,7 +3457,9 @@
     "status": "pd",
     "tune": "PALESTRINA / VICTORY",
     "verses": 4,
-    "sourceNote": "旧サイトの音楽分類（再調査未実施）"
+    "sourceNote": "旧サイトの音楽分類（再調査未実施）",
+    "playbackMode": "opening_closing_refrain",
+    "refrainMidi": "328_h.mid"
   },
   {
     "num": "329",
