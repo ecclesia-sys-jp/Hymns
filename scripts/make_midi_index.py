@@ -45,7 +45,17 @@ def catalog():
             if h.get('verses') is not None and (not isinstance(h['verses'], int) or h['verses'] < 1):
                 raise ValueError(f'節数不正: {bid}/{num}')
             base = re.sub(r'^\d+', lambda m: m[0].zfill(3), num)
-            for suffix in ('', '_a'):
+            # 特殊演奏曲だけ、同じ曲番号のハレルヤ音源を登録する。
+            mode = h.get('playbackMode')
+            if mode == 'opening_closing_refrain':
+                if h.get('refrainMidi') != f'{base}_h.mid':
+                    raise ValueError(f'ハレルヤ音源名不正: {bid}/{num}')
+                suffixes = ('', '_h')  # この形式ではアーメンを使用しない
+            elif mode in (None, '', 'standard') and not h.get('refrainMidi'):
+                suffixes = ('', '_a')
+            else:
+                raise ValueError(f'演奏方式不正: {bid}/{num}')
+            for suffix in suffixes:
                 key = f'midi/{bid}/{base}{suffix}.mid'
                 if key in paths: raise ValueError(f'ファイル名重複: {key}')
                 paths[key] = h
@@ -98,6 +108,15 @@ def build():
     for key in list(found):
         if key.endswith('_a.mid') and key.replace('_a.mid','.mid') not in found:
             rejected.append(key); del found[key]
+    # 特殊演奏曲は本編とハレルヤの両方が個別承認済みの場合に限り公開する。
+    for key, h in paths.items():
+        if h.get('playbackMode') != 'opening_closing_refrain' or not key.endswith('_h.mid'):
+            continue
+        main = key[:-6] + '.mid'
+        if key not in found or main not in found:
+            for part in (key, main):
+                if part in found:
+                    rejected.append(part); del found[part]
     unknown = sorted(str(p.relative_to(ROOT).as_posix()) for p in (ROOT/'midi').rglob('*.mid') if p.relative_to(ROOT).as_posix() not in paths)
     if out.exists(): shutil.rmtree(out)
     out.mkdir()
