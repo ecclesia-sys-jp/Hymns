@@ -76,7 +76,7 @@
   let amenOn = true;         // アーメンあり／なし（アーメン音源がある曲だけ有効）
   let voice = 'organ';       // 音色（B-11）
   let playCount = 0;
-  let phase = 'idle'; // 'idle' | 'prelude' | 'verses' | 'amen'
+  let phase = 'idle'; // 'idle' | 'prelude' | 'openingRefrain' | 'verses' | 'closingRefrain' | 'amen'
   let useAmen = false;
   let breathTimer = null;
   let noteTimer = null;
@@ -102,13 +102,22 @@
     return `${bookOf(h)?.short || h.book}・${h.num}番 ${titleOf(h)}`;
   }
 
+  function hasBookendRefrain(h) {
+    return h?.playbackMode === 'opening_closing_refrain';
+  }
+
   function isPlayable(h) {
-    return Boolean(h && ['pd','melody_pd','licensed'].includes(h.status) && h.midi && h.approved);
+    return Boolean(h && ['pd','melody_pd','licensed'].includes(h.status) && h.midi && h.approved && (!hasBookendRefrain(h) || h.refrainUrl));
   }
 
   function formatPaddedNum(numStr) { return String(numStr).replace(/^\d+/, n => n.padStart(3, '0')); }
   function getCandidateMidiPath(h) { return `midi/${h.book}/${formatPaddedNum(h.num)}.mid`; }
   function getCandidateAmenPath(h) { return `midi/${h.book}/${formatPaddedNum(h.num)}_a.mid`; }
+  // JSONの指定は同じ歌集内の単一MIDIファイル名に限定。承認一覧にある版だけを使用する。
+  function getCandidateRefrainPath(h) {
+    return hasBookendRefrain(h) && typeof h.refrainMidi === 'string' && /^[A-Za-z0-9_-]+\.mid$/.test(h.refrainMidi)
+      ? `midi/${h.book}/${h.refrainMidi}` : '';
+  }
 
   function getBadgeHtml(h) {
     if (h.status === 'pending') return '<span class="badge badge-cr">判定保留</span>';
@@ -384,7 +393,8 @@
     const parts = [];
     parts.push(repeatTarget === 0 ? '連続' : `${repeatTarget}節${selectedHymn&&!selectedHymn.verses?'（仮）':''}`);
     parts.push(`前奏${introOn ? 'あり' : 'なし'}`);
-    if (selectedHymn && selectedHymn.amenMidi) parts.push(`アーメン${amenOn ? 'あり' : 'なし'}`);
+    if (hasBookendRefrain(selectedHymn)) parts.push('冒頭・末尾にハレルヤ');
+    else if (selectedHymn && selectedHymn.amenMidi) parts.push(`アーメン${amenOn ? 'あり' : 'なし'}`);
     parts.push(`速度${tempoPercent(selectedTempoRate)}%`);
     parts.push(voice === 'piano' ? 'ピアノ' : 'オルガン');
     // 項目の途中で改行されないよう、項目ごとにまとめる
@@ -775,9 +785,15 @@
     const h = selectedHymn;
     const ignore = () => {};
     ensureLoaded(player, h.midi, selectedTempoRate, 'mid').catch(ignore);
-    ensureLoaded(finalPlayer, h.midi, selectedTempoRate, 'final').catch(ignore);
-    ensureLoaded(introPlayer, h.midi, selectedTempoRate, 'intro').catch(ignore);
-    if (h.amenMidi) ensureLoaded(amenPlayer, h.amenMidi, AMEN_TEMPO_RATE, 'main').catch(ignore);
+    if (hasBookendRefrain(h)) {
+      ensureLoaded(introPlayer, h.refrainUrl, selectedTempoRate, 'intro').catch(ignore);
+      ensureLoaded(amenPlayer, h.refrainUrl, selectedTempoRate, 'mid').catch(ignore);
+      ensureLoaded(finalPlayer, h.refrainUrl, selectedTempoRate, 'final').catch(ignore);
+    } else {
+      ensureLoaded(finalPlayer, h.midi, selectedTempoRate, 'final').catch(ignore);
+      ensureLoaded(introPlayer, h.midi, selectedTempoRate, 'intro').catch(ignore);
+      if (h.amenMidi) ensureLoaded(amenPlayer, h.amenMidi, AMEN_TEMPO_RATE, 'main').catch(ignore);
+    }
   }
 
   function onLoadError(e, srcPath) {
@@ -797,10 +813,12 @@
   function progressText() {
     const total = repeatTarget === 0 ? '∞' : repeatTarget;
     if (phase === 'prelude') return { label: '前奏', sub: total === '∞' ? 'このあと連続で演奏します' : `このあと${total}節` };
+    if (phase === 'openingRefrain') return { label: '冒頭のハレルヤ3唱', sub: total === '∞' ? 'このあと連続で演奏します' : `このあと${total}節` };
+    if (phase === 'closingRefrain') return { label: '最後のハレルヤ3唱', sub: 'このあと演奏終了' };
     if (phase === 'verses') {
       const fin = isFinalVerse(playCount);
       const of = total === '∞' ? '連続（停止を押すまで）' : `全${total}節`;
-      return { label: `${playCount}節目`, sub: fin ? (useAmen ? `${of}・最後の節（このあとアーメン）` : `${of}・最後の節`) : of };
+      return { label: `${playCount}節目`, sub: fin ? (hasBookendRefrain(playingHymn) ? `${of}・最後の節（このあとハレルヤ）` : useAmen ? `${of}・最後の節（このあとアーメン）` : `${of}・最後の節`) : of };
     }
     if (phase === 'amen') return { label: 'アーメン', sub: '' };
     return { label: '—', sub: '' };
@@ -863,11 +881,25 @@
     phase = 'verses';
     playCount = k;
     setStatus(verseLabel(k));
-    if (isFinalVerse(k)) {
+    if (isFinalVerse(k) && !hasBookendRefrain(playingHymn)) {
       playOn(finalPlayer, playingHymn.midi, 'final', selectedTempoRate, true);
     } else {
       playOn(player, playingHymn.midi, 'mid', selectedTempoRate, true);
     }
+  }
+
+  // 特殊演奏：既存の4プレーヤーを利用し、前奏・冒頭・歌節・末尾を分ける。
+  function playOpeningRefrain() {
+    phase = 'openingRefrain';
+    playCount = 0;
+    setStatus('冒頭のハレルヤ3唱を演奏中');
+    playOn(amenPlayer, playingHymn.refrainUrl, 'mid', selectedTempoRate, true);
+  }
+
+  function playClosingRefrain() {
+    phase = 'closingRefrain';
+    setStatus('最後のハレルヤ3唱を演奏中');
+    playOn(finalPlayer, playingHymn.refrainUrl, 'final', selectedTempoRate, true);
   }
 
   let amenReady = Promise.resolve(false); // アーメン音源の準備（演奏開始時に裏で進める）
@@ -881,9 +913,16 @@
       : Promise.resolve(false);
     try {
       const jobs = [];
-      if (withIntro) jobs.push(ensureLoaded(introPlayer, h.midi, rate, 'intro'));
-      if (repeatTarget !== 1) jobs.push(ensureLoaded(player, h.midi, rate, 'mid'));
-      if (repeatTarget !== 0) jobs.push(ensureLoaded(finalPlayer, h.midi, rate, 'final'));
+      if (hasBookendRefrain(h)) {
+        if (withIntro) jobs.push(ensureLoaded(introPlayer, h.refrainUrl, rate, 'intro'));
+        jobs.push(ensureLoaded(amenPlayer, h.refrainUrl, rate, 'mid'));
+        jobs.push(ensureLoaded(player, h.midi, rate, 'mid'));
+        jobs.push(ensureLoaded(finalPlayer, h.refrainUrl, rate, 'final'));
+      } else {
+        if (withIntro) jobs.push(ensureLoaded(introPlayer, h.midi, rate, 'intro'));
+        if (repeatTarget !== 1) jobs.push(ensureLoaded(player, h.midi, rate, 'mid'));
+        if (repeatTarget !== 0) jobs.push(ensureLoaded(finalPlayer, h.midi, rate, 'final'));
+      }
       const oks = await Promise.all(jobs);
       if (token !== playToken || oks.some(ok => !ok)) return;
       // 準備中にテンポのツマミが動いていたら、新しい速さでそろえ直す
@@ -898,10 +937,12 @@
     }
     if (withIntro) {
       phase = 'prelude';
-      setStatus(`前奏を演奏中（このあと${repeatTarget === 0 ? '連続で' : repeatTarget + '節'}${useAmen ? '、最後にアーメン' : ''}）`);
+      setStatus(`前奏を演奏中（このあと${repeatTarget === 0 ? '連続で' : repeatTarget + '節'}${hasBookendRefrain(h) ? '、冒頭にハレルヤ' : useAmen ? '、最後にアーメン' : ''}）`);
       introPlayer.currentTime = 0;
       introPlayer.start();
       beginSection(introPlayer);
+    } else if (hasBookendRefrain(h)) {
+      playOpeningRefrain();
     } else {
       playVerse(1);
     }
@@ -968,10 +1009,10 @@
     stopPlayback(); // 演奏中なら止める（ボタンを押した＝明示的な切り替え）
     applyDefaultsFor(h); // 演奏中に別の曲を選んでいた場合は、ここでその曲の節数にする
     playingHymn = h;
-    useAmen = withAmen;
+    useAmen = withAmen && !hasBookendRefrain(h);
 
-    phase = withIntro ? 'prelude' : 'verses';
-    playCount = withIntro ? 0 : 1;
+    phase = withIntro ? 'prelude' : hasBookendRefrain(h) ? 'openingRefrain' : 'verses';
+    playCount = withIntro || hasBookendRefrain(h) ? 0 : 1;
     section = null;
     setSettingsOpen(false);
     setStatus('準備しています…');
@@ -1011,21 +1052,33 @@
       // 前奏の最後の音を離した瞬間。ここから1拍分の無音（ブレス）を置いて1節目へ
       const timing = loaderOf(introPlayer).timing;
       const breathSec = timing ? timing.breathSec : INTRO_BREATH_SEC[0];
-      playCount = 1;
-      setStatus('息継ぎのあと、1節目に入ります');
+      playCount = hasBookendRefrain(h) ? 0 : 1;
+      setStatus(hasBookendRefrain(h) ? '息継ぎのあと、冒頭のハレルヤに入ります' : '息継ぎのあと、1節目に入ります');
       breathTimer = setTimeout(() => {
         breathTimer = null;
         if (token !== playToken) return;
-        playVerse(1);
+        if (hasBookendRefrain(h)) playOpeningRefrain();
+        else playVerse(1);
       }, Math.round(breathSec * 1000));
       return;
     }
 
+    if (phase === 'openingRefrain') {
+      if (source === amenPlayer) playVerse(1);
+      return;
+    }
+    if (phase === 'closingRefrain') {
+      if (source === finalPlayer) onSequenceEnd(`演奏が終わりました（${hymnLabel(h)}・ハレルヤまで）`);
+      return;
+    }
+
     if (phase === 'verses') {
-      if (source !== player && source !== finalPlayer) return;
+      if (hasBookendRefrain(h) ? source !== player : (source !== player && source !== finalPlayer)) return;
       if (!isFinalVerse(playCount)) {
         // 「次の節が続く節」の版は、最後の和音を1拍早く離し、1拍の無音まで含んでいるので、すぐ次の節へ
         playVerse(playCount + 1);
+      } else if (hasBookendRefrain(h)) {
+        playClosingRefrain();
       } else {
         finishOrAmen();
       }
@@ -1173,7 +1226,7 @@
   });
 
   function updateAmenRow() {
-    const show = Boolean(selectedHymn && isPlayable(selectedHymn) && selectedHymn.amenMidi);
+    const show = Boolean(selectedHymn && isPlayable(selectedHymn) && !hasBookendRefrain(selectedHymn) && selectedHymn.amenMidi);
     if (amenRow.hidden === show) {
       amenRow.hidden = !show;
       fitBodyPadding();
@@ -1214,9 +1267,12 @@
   function activePart() {
     if (breathTimer || !section) return null;
     let part = null;
-    if (phase === 'prelude') part = { el: introPlayer, variant: 'intro' };
+    const h = playingHymn;
+    if (phase === 'prelude') part = { el: introPlayer, variant: 'intro', url: hasBookendRefrain(h) ? h.refrainUrl : h.midi };
+    else if (phase === 'openingRefrain') part = { el: amenPlayer, variant: 'mid', url: h.refrainUrl };
+    else if (phase === 'closingRefrain') part = { el: finalPlayer, variant: 'final', url: h.refrainUrl };
     else if (phase === 'verses') {
-      part = isFinalVerse(playCount) ? { el: finalPlayer, variant: 'final' } : { el: player, variant: 'mid' };
+      part = hasBookendRefrain(h) || player.playing ? { el: player, variant: 'mid', url: h.midi } : { el: finalPlayer, variant: 'final', url: h.midi };
     }
     return part && part.el.playing ? part : null;
   }
@@ -1226,6 +1282,10 @@
     if (!playingHymn) return;
     const url = playingHymn.midi;
     const ignore = () => {};
+    if (hasBookendRefrain(playingHymn)) {
+      // 特殊曲は次の区間開始時に新しい倍率へ合わせる。再生中の差し替え競合を避ける。
+      return;
+    }
     if (busyEl !== player && repeatTarget !== 1) ensureLoaded(player, url, rate, 'mid').catch(ignore);
     if (busyEl !== finalPlayer && repeatTarget !== 0) ensureLoaded(finalPlayer, url, rate, 'final').catch(ignore);
   }
@@ -1256,8 +1316,9 @@
   async function doTempoSwitch(part, oldRate, newRate) {
     const token = playToken;
     const my = ++tempoSwitchSeq;
-    const { el, variant } = part;
-    const url = playingHymn.midi;
+    const { el, variant, url } = part;
+    const sectionAtStart = section;
+    const phaseAtStart = phase;
     // いまの位置（元の楽譜の時間）を、新しい速さでの位置に直す
     const elapsed = (performance.now() - section.start) / 1000;
     const pos = (elapsed * oldRate) / newRate;
@@ -1265,7 +1326,7 @@
     let timing;
     try {
       const base = await getBaseSequence(url);
-      if (token !== playToken || my !== tempoSwitchSeq) return;
+      if (token !== playToken || my !== tempoSwitchSeq || section !== sectionAtStart || phase !== phaseAtStart) return;
       seq = scaleSequence(base, newRate);
       applyVoice(seq);
       timing = ENDING_VARIANTS[variant] ? ENDING_VARIANTS[variant](seq) : null;
@@ -1435,27 +1496,29 @@
   let indexRequest=0;
   async function loadMidiIndex() {
     const request=++indexRequest;
-    const previousMain=playingHymn?.midi, previousAmen=playingHymn?.amenMidi;
+    const previousMain=playingHymn?.midi, previousAmen=playingHymn?.amenMidi, previousRefrain=playingHymn?.refrainUrl;
     try {
       const data=await getJson('midi/index.json');
       if(data.version!==2 || !data.files || Array.isArray(data.files)) throw Error('MIDI一覧形式');
       if(request!==indexRequest)return;
       hymns.forEach(h=>{
         const base=getCandidateMidiPath(h), amen=getCandidateAmenPath(h);
-        const hash=data.files[base], ah=data.files[amen];
-        h.approved=['pd','melody_pd','licensed'].includes(h.status) && /^[a-f0-9]{64}$/.test(hash||'');
+        const refrain=getCandidateRefrainPath(h);
+        const hash=data.files[base], ah=data.files[amen], rh=refrain ? data.files[refrain] : '';
+        h.approved=['pd','melody_pd','licensed'].includes(h.status) && /^[a-f0-9]{64}$/.test(hash||'') && (!hasBookendRefrain(h) || /^[a-f0-9]{64}$/.test(rh||''));
         h.midi=h.approved?base+'?v='+hash:'';
-        h.amenMidi=h.approved && /^[a-f0-9]{64}$/.test(ah||'')?amen+'?v='+ah:'';
+        h.amenMidi=h.approved && !hasBookendRefrain(h) && /^[a-f0-9]{64}$/.test(ah||'')?amen+'?v='+ah:'';
+        h.refrainUrl=h.approved && refrain && /^[a-f0-9]{64}$/.test(rh||'')?refrain+'?v='+rh:'';
         h._midiChecked=true;
       });
-    } catch(e) { if(request!==indexRequest)return; console.warn('MIDI一覧を読めません',e); hymns.forEach(h=>{h.approved=false;h.midi='';h.amenMidi='';h._midiChecked=true;}); }
-    if(isActive()&&playingHymn&&(previousMain!==playingHymn.midi||previousAmen!==playingHymn.amenMidi)){stopPlayback();setStatus('音源の公開状態が更新されたため停止しました。');baseSeqCache.clear();syncWakeLock();}
+    } catch(e) { if(request!==indexRequest)return; console.warn('MIDI一覧を読めません',e); hymns.forEach(h=>{h.approved=false;h.midi='';h.amenMidi='';h.refrainUrl='';h._midiChecked=true;}); }
+    if(isActive()&&playingHymn&&(previousMain!==playingHymn.midi||previousAmen!==playingHymn.amenMidi||previousRefrain!==playingHymn.refrainUrl)){stopPlayback();setStatus('音源の公開状態が更新されたため停止しました。');baseSeqCache.clear();syncWakeLock();}
     updateMidiCounts(); renderList(); if(selectedHymn&&!isActive()){ refreshUi(); preloadSelected(); }
   }
   async function initializeCatalog() {
     try {
       books=await getJson('data/books.json');
-      const catalog=await Promise.all(books.map(async b=>(await getJson(b.data)).map(h=>({...h,book:b.id,id:b.id+'-'+h.num,midi:'',amenMidi:'',approved:false,_midiChecked:false}))));
+      const catalog=await Promise.all(books.map(async b=>(await getJson(b.data)).map(h=>({...h,book:b.id,id:b.id+'-'+h.num,midi:'',amenMidi:'',refrainUrl:'',approved:false,_midiChecked:false}))));
       hymns=catalog.flat();
       hymns.forEach(h=>{h._search=normalizeText([h.num,formatPaddedNum(h.num),h.title,h.tune,h.old,bookOf(h)?.name,h.id].join(' '));});
       bookSelect.replaceChildren(...books.map(b=>new Option(b.name,b.id)),new Option('全歌集（横断検索）','all'));
