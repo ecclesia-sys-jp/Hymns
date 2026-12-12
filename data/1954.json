@@ -2,86 +2,124 @@
   {
     "num": "1",
     "title": "かみのちからを",
-    "tune": "",
-    "verses": null,
+    "tune": "PSALM 138",
+    "verses": 3,
     "old": "21対応候補 165",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 25–25頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-001"
+    "sourceId": "H1954-001",
+    "related21": [
+      "165"
+    ],
+    "reuse21": "165",
+    "reuse21Hash": "2abc08c21c9e736da1535d96e7244c94403d4a337efdc27487b21f8f6cdd715a"
   },
   {
     "num": "2",
     "title": "いざやともに（こえうちあげて）",
-    "tune": "",
-    "verses": null,
+    "tune": "NUN DANKET",
+    "verses": 3,
     "old": "21対応候補 11",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 26–26頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-002"
+    "sourceId": "H1954-002",
+    "related21": [
+      "11"
+    ],
+    "reuse21": "11",
+    "reuse21Hash": "3204897ab3eb2ed6f67d09ed8023028d88a4a456163102a7a944e1ffaafb3d9f"
   },
   {
     "num": "3",
     "title": "あめつちのみかみをば",
-    "tune": "",
-    "verses": null,
+    "tune": "LYONS",
+    "verses": 4,
     "old": "21対応候補 355",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 27–27頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-003"
+    "sourceId": "H1954-003",
+    "related21": [
+      "355"
+    ],
+    "reuse21": "355",
+    "reuse21Hash": "203a501449ea779c2b42b08b52838193f2476150cf20befd6f7c8dd53af90995"
   },
   {
     "num": "4",
     "title": "よろずのくにびと",
-    "tune": "",
-    "verses": null,
+    "tune": "OLD HUNDREDTH (HERR GOTT, DICH LOBEN)",
+    "verses": 4,
     "old": "21対応候補 24, 148",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 28–28頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-004"
+    "sourceId": "H1954-004",
+    "related21": [
+      "24",
+      "148"
+    ],
+    "reuse21": "24",
+    "reuse21Hash": "6f4f6c273c4e4bc96f7e03141244ef16df481fb3c28fbd70c98e4b3f5b04ec44"
   },
   {
     "num": "5",
     "title": "こよなくかしこし",
-    "tune": "",
-    "verses": null,
+    "tune": "OLD HUNDREDTH (HERR GOTT, DICH LOBEN)",
+    "verses": 5,
     "old": "21対応候補 24, 148",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 29–29頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-005"
+    "sourceId": "H1954-005",
+    "related21": [
+      "24",
+      "148"
+    ],
+    "reuse21": "24",
+    "reuse21Hash": "6f4f6c273c4e4bc96f7e03141244ef16df481fb3c28fbd70c98e4b3f5b04ec44"
   },
   {
     "num": "6",
     "title": "われら主をたたえまし",
-    "tune": "",
-    "verses": null,
+    "tune": "OLD 124TH",
+    "verses": 3,
     "old": "21対応候補 96, 157",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 30–30頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-006"
+    "sourceId": "H1954-006",
+    "related21": [
+      "96",
+      "157"
+    ],
+    "reuse21": "96",
+    "reuse21Hash": "34ebd99e900bfa7e50b46aa7272dcb4f46d117ffcd5ade5b43eec951c1cf420a"
   },
   {
     "num": "7",
     "title": "主のみいつとみさかえとを",
-    "tune": "",
-    "verses": null,
+    "tune": "MONSELL",
+    "verses": 4,
     "old": "21対応候補 17",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 31–31頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-007"
+    "sourceId": "H1954-007",
+    "related21": [
+      "17"
+    ],
+    "reuse21": "17",
+    "reuse21Hash": "8fa4e14f2d235fdfc5db05beb46b7fe337924d942959df720a8b3bc59d6ea87c"
   },
   {
     "num": "8",
@@ -98,98 +136,139 @@
   {
     "num": "9",
     "title": "ちからの主を",
-    "tune": "",
-    "verses": null,
+    "tune": "LOBE DEN HERREN",
+    "verses": 4,
     "old": "21対応候補 7",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 33–33頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-009"
+    "sourceId": "H1954-009",
+    "related21": [
+      "7"
+    ],
+    "reuse21": "7",
+    "reuse21Hash": "c4e649423d38e4b4408a16b21f2f74b1c2e1cba2b3fddc097b1428b1613439ee"
   },
   {
     "num": "10",
     "title": "わがたまたたえよ（主なるかみを）",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. NICHOLAS",
+    "verses": 5,
     "old": "21対応候補 149",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 34–34頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-010"
+    "sourceId": "H1954-010",
+    "related21": [
+      "149"
+    ],
+    "reuse21": "149",
+    "reuse21Hash": "ef0b1e341f05fcdb1632a28447f62a9c19bdd7615ee0985717dba5818d8e6c6c"
   },
   {
     "num": "11",
     "title": "あめつちにまさる",
-    "tune": "",
-    "verses": null,
+    "tune": "SIMPSON",
+    "verses": 5,
     "old": "21対応候補 492",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 35–35頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-011"
+    "sourceId": "H1954-011",
+    "related21": [
+      "492"
+    ],
+    "reuse21": "492",
+    "reuse21Hash": "3414ff95fb193c704843a891915bc5902fea12a89f7858693bb07c43934ee08e"
   },
   {
     "num": "12",
     "title": "めぐみゆたけき主を",
-    "tune": "",
-    "verses": null,
+    "tune": "RENDEZ À DIEU (NAVARRE)",
+    "verses": 4,
     "old": "21対応候補 152",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 36–37頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-012"
+    "sourceId": "H1954-012",
+    "related21": [
+      "152"
+    ],
+    "reuse21": "152",
+    "reuse21Hash": "baf3546be1b4d4d570867dec515147689988ebf79bb0f9818784502b2a7c8686"
   },
   {
     "num": "13",
     "title": "こころのよろこび",
-    "tune": "",
-    "verses": null,
+    "tune": "NUN DANKET ALL' UND BRINGET EHR",
+    "verses": 4,
     "old": "21対応候補 10, 103",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 37–37頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-013"
+    "sourceId": "H1954-013",
+    "related21": [
+      "10",
+      "103"
+    ],
+    "reuse21": "10",
+    "reuse21Hash": "4f5339f1ef1a3e76effca623149c5d674911848a419e038daea854d8cd79b08a"
   },
   {
     "num": "14",
     "title": "わがたまさめて（ほめたたえよ）",
-    "tune": "",
-    "verses": null,
+    "tune": "GEDULD, DIE SOLL'N WIR HABEN",
+    "verses": 4,
     "old": "21対応候補 170",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 38–38頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-014"
+    "sourceId": "H1954-014",
+    "related21": [
+      "170"
+    ],
+    "reuse21": "170",
+    "reuse21Hash": "da5c4fc48fdd91f27ffc7e6fbd20b6ff3cd2a47af979e3c4cf3f04f023d2fb23"
   },
   {
     "num": "15",
     "title": "われらのみかみは",
-    "tune": "",
-    "verses": null,
+    "tune": "WARRINGTON",
+    "verses": 5,
     "old": "21対応候補 16",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 39–39頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-015"
+    "sourceId": "H1954-015",
+    "related21": [
+      "16"
+    ],
+    "reuse21": "16",
+    "reuse21Hash": "4ac2d524297299c487ab5b5ade11392f9f5cc9ab5b89af2547e982ac01bfe50c"
   },
   {
     "num": "16",
     "title": "いときよきみかみよ",
-    "tune": "",
-    "verses": null,
+    "tune": "DIR, DIR, JEHOVAH",
+    "verses": 3,
     "old": "21対応候補 12",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 40–40頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-016"
+    "sourceId": "H1954-016",
+    "related21": [
+      "12"
+    ],
+    "reuse21": "12",
+    "reuse21Hash": "ded80835aad921e45ce994433f1e91cf2ba3d4d9c9498829f5b5df895688b5d0"
   },
   {
     "num": "17",
@@ -206,38 +285,54 @@
   {
     "num": "18",
     "title": "せいなるみかみは",
-    "tune": "",
-    "verses": null,
+    "tune": "O EWIGKEIT",
+    "verses": 3,
     "old": "21対応候補 2",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 42–42頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 詞 由木康",
     "category": "礼拝",
-    "sourceId": "H1954-018"
+    "sourceId": "H1954-018",
+    "related21": [
+      "2"
+    ],
+    "reuse21": "2",
+    "reuse21Hash": "958f97258b73c2227d36ef2a8870a601efdf8dc1ea2e5f2404aee07716a60519"
   },
   {
     "num": "19",
     "title": "みこえきくとて",
-    "tune": "",
-    "verses": null,
+    "tune": "LIEBSTER JESU, WIR SIND HIER",
+    "verses": 3,
     "old": "21対応候補 51, 68",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 43–43頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-019"
+    "sourceId": "H1954-019",
+    "related21": [
+      "51",
+      "68"
+    ],
+    "reuse21": "51",
+    "reuse21Hash": "a14c5a00366ed12e64a84e537e1501054851274c1d1a2fdd83ffc9766f317a13"
   },
   {
     "num": "20",
     "title": "主をほめよわがこころ",
-    "tune": "",
-    "verses": null,
+    "tune": "LOBE DEN HERREN, O MEINE SEELE!",
+    "verses": 4,
     "old": "21対応候補 169",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 44–45頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-020"
+    "sourceId": "H1954-020",
+    "related21": [
+      "169"
+    ],
+    "reuse21": "169",
+    "reuse21Hash": "b921bb2686b727527d359718fcff15d538fb5c4f921a392e19bc0b04dc43fb54"
   },
   {
     "num": "21",
@@ -254,38 +349,53 @@
   {
     "num": "22",
     "title": "めさめよわがたま（あさひにともない）",
-    "tune": "",
-    "verses": null,
+    "tune": "MELCOMBE",
+    "verses": 5,
     "old": "21対応候補 209",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 46–46頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-022"
+    "sourceId": "H1954-022",
+    "related21": [
+      "209"
+    ],
+    "reuse21": "209",
+    "reuse21Hash": "eba061606368f6101c573e578636bd4240360425d19fc679223ccff4120bcd63"
   },
   {
     "num": "23",
     "title": "くるあさごとに",
-    "tune": "",
-    "verses": null,
+    "tune": "DIX",
+    "verses": 5,
     "old": "21対応候補 210",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 47–47頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-023"
+    "sourceId": "H1954-023",
+    "related21": [
+      "210"
+    ],
+    "reuse21": "210",
+    "reuse21Hash": "4d7f747593c2da964048102ac6d99e7fd7f4857d1c620dadffb9d35fdaabd129"
   },
   {
     "num": "24",
     "title": "ちちのかみよよるはさりて",
-    "tune": "",
-    "verses": null,
+    "tune": "CHRISTE SANCTORUM",
+    "verses": 3,
     "old": "21対応候補 208",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 48–49頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-024"
+    "sourceId": "H1954-024",
+    "related21": [
+      "208"
+    ],
+    "reuse21": "208",
+    "reuse21Hash": "8d116a64a2628b0919d31d41214859c33a6366ab086295fa714ee078818f09aa"
   },
   {
     "num": "25",
@@ -302,14 +412,19 @@
   {
     "num": "26",
     "title": "こころをかたむけ",
-    "tune": "",
-    "verses": null,
+    "tune": "AUS MEINES HERZENS GRUNDE",
+    "verses": 4,
     "old": "21対応候補 8",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 51–51頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-026"
+    "sourceId": "H1954-026",
+    "related21": [
+      "8"
+    ],
+    "reuse21": "8",
+    "reuse21Hash": "839c75b473aecf3e690f34ffbaec5ea1c98e0c695a6d09970b76247ce4455a87"
   },
   {
     "num": "27",
@@ -350,14 +465,19 @@
   {
     "num": "30",
     "title": "あさかぜしずかにふきて",
-    "tune": "",
-    "verses": null,
+    "tune": "CONSOLATION",
+    "verses": 3,
     "old": "21対応候補 211",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 55–55頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "礼拝",
-    "sourceId": "H1954-030"
+    "sourceId": "H1954-030",
+    "related21": [
+      "211"
+    ],
+    "reuse21": "211",
+    "reuse21Hash": "a42948641129e015ec213d49107dece61269efe9aabe0143c3ee05eb0434f93e"
   },
   {
     "num": "31",
@@ -422,14 +542,19 @@
   {
     "num": "36",
     "title": "このひのめぐみを",
-    "tune": "",
-    "verses": null,
+    "tune": "TALLIS’ CANON",
+    "verses": 5,
     "old": "21対応候補 213",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 61–61頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-036"
+    "sourceId": "H1954-036",
+    "related21": [
+      "213"
+    ],
+    "reuse21": "213",
+    "reuse21Hash": "a9822f75ba6d21787702a0f5365402d4f2c9d206f5d37be3892e6d729196f278"
   },
   {
     "num": "37A",
@@ -446,38 +571,53 @@
   {
     "num": "37B",
     "title": "ゆうひはしずみぬ",
-    "tune": "",
-    "verses": null,
+    "tune": "O LUX BEATA TRINITAS",
+    "verses": 3,
     "old": "21対応候補 212",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 63–63頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-037B"
+    "sourceId": "H1954-037B",
+    "related21": [
+      "212"
+    ],
+    "reuse21": "212",
+    "reuse21Hash": "9c51c3ab6bf0c6a9e1795071861376373f7fa939e1b7b8b029cbdf60d3db4e6d"
   },
   {
     "num": "38",
     "title": "わがたまのひかり",
-    "tune": "",
-    "verses": null,
+    "tune": "HURSLEY",
+    "verses": 6,
     "old": "21対応候補 214",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 64–64頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-038"
+    "sourceId": "H1954-038",
+    "related21": [
+      "214"
+    ],
+    "reuse21": "214",
+    "reuse21Hash": "cd41f5bb23e25eca4b8bd3029b3fa92539a58e1a8e05a26d39f53e3d0075927c"
   },
   {
     "num": "39",
     "title": "ひくれてよもはくらく",
-    "tune": "",
-    "verses": null,
+    "tune": "EVENTIDE",
+    "verses": 5,
     "old": "21対応候補 218",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 65–65頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-039"
+    "sourceId": "H1954-039",
+    "related21": [
+      "218"
+    ],
+    "reuse21": "218",
+    "reuse21Hash": "bc5409a687a396364ff76915117559b32030640eebe97b7319d55fe713aded89"
   },
   {
     "num": "40",
@@ -494,26 +634,37 @@
   {
     "num": "41",
     "title": "くさきもひとも",
-    "tune": "",
-    "verses": null,
+    "tune": "O WELT, ICH MUSS",
+    "verses": 4,
     "old": "21対応候補 295, 569",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 67–67頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "礼拝",
-    "sourceId": "H1954-041"
+    "sourceId": "H1954-041",
+    "related21": [
+      "295",
+      "569"
+    ],
+    "reuse21": "295",
+    "reuse21Hash": "cac73d53a3c90304bcf6edcfd42c6aef8a174ab69ce99937e72cee3e3de0b93c"
   },
   {
     "num": "42",
     "title": "みちからのひはかくれて",
-    "tune": "",
-    "verses": null,
+    "tune": "FLEMMING",
+    "verses": 4,
     "old": "21対応候補 217",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 68–68頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-042"
+    "sourceId": "H1954-042",
+    "related21": [
+      "217"
+    ],
+    "reuse21": "217",
+    "reuse21Hash": "36a76d9d6c4b7e74978f855094f19689e4dc28557af40076d464c522ccaaa0b4"
   },
   {
     "num": "43",
@@ -578,26 +729,36 @@
   {
     "num": "48",
     "title": "しずけきゆうべの",
-    "tune": "",
-    "verses": null,
+    "tune": "TWILIGHT",
+    "verses": 5,
     "old": "21対応候補 496",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 75–75頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-048"
+    "sourceId": "H1954-048",
+    "related21": [
+      "496"
+    ],
+    "reuse21": "496",
+    "reuse21Hash": "070edc0490de3c5e664ced157247e6218e532cb0bca37b96e606899c3b64fcbb"
   },
   {
     "num": "49",
     "title": "ゆうひおちて",
-    "tune": "",
-    "verses": null,
+    "tune": "PAX",
+    "verses": 4,
     "old": "21対応候補 219",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 76–76頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-049"
+    "sourceId": "H1954-049",
+    "related21": [
+      "219"
+    ],
+    "reuse21": "219",
+    "reuse21Hash": "1343f068cc7e3a152bf25832762220760f7a294d19ec8e8f738d99478b213a27"
   },
   {
     "num": "50",
@@ -614,14 +775,19 @@
   {
     "num": "51",
     "title": "ひかげしずかに",
-    "tune": "",
-    "verses": null,
+    "tune": "ALETTA",
+    "verses": 4,
     "old": "21対応候補 220",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 78–78頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-051"
+    "sourceId": "H1954-051",
+    "related21": [
+      "220"
+    ],
+    "reuse21": "220",
+    "reuse21Hash": "0151f0903170a1b14cb03b68c9349025c67768edaf77a9a2cf27da849fc58843"
   },
   {
     "num": "52",
@@ -638,74 +804,107 @@
   {
     "num": "53",
     "title": "さかえあるいこいのひよ",
-    "tune": "",
-    "verses": null,
+    "tune": "O QUANTA QUALIA",
+    "verses": 3,
     "old": "21対応候補 202, 448",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 80–80頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "礼拝",
-    "sourceId": "H1954-053"
+    "sourceId": "H1954-053",
+    "related21": [
+      "202",
+      "448"
+    ],
+    "reuse21": "202",
+    "reuse21Hash": "b88a0fe7fd38356e2a50046583c43abc20e0cae92204351a5b862b403dd75f33"
   },
   {
     "num": "54",
     "title": "よろこびのひよ",
-    "tune": "",
-    "verses": null,
+    "tune": "MENDEBRAS",
+    "verses": 4,
     "old": "21対応候補 204",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 81–81頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "礼拝",
-    "sourceId": "H1954-054"
+    "sourceId": "H1954-054",
+    "related21": [
+      "204"
+    ],
+    "reuse21": "204",
+    "reuse21Hash": "277071866649f102b656d27a6077ec89238a0ce2a8a4554f02ffbf7ec4d09b4f"
   },
   {
     "num": "55",
     "title": "きょうはひかりを",
-    "tune": "",
-    "verses": null,
+    "tune": "INNOCENTS (ALL SAINTS)",
+    "verses": 5,
     "old": "21対応候補 205",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 82–82頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-055"
+    "sourceId": "H1954-055",
+    "related21": [
+      "205"
+    ],
+    "reuse21": "205",
+    "reuse21Hash": "c59e063b85ae376816f27f84d2652d9aa8c26663cb939d79bb4257ed87a63df0"
   },
   {
     "num": "56",
     "title": "なぬかのたびじ",
-    "tune": "",
-    "verses": null,
+    "tune": "FAITHFUL GUIDE",
+    "verses": 4,
     "old": "21対応候補 206",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 83–83頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-056"
+    "sourceId": "H1954-056",
+    "related21": [
+      "206"
+    ],
+    "reuse21": "206",
+    "reuse21Hash": "e2fa74c1446275c61539260fdd3c9ad18a6a3618e3ba8279262af0c4056d18d2"
   },
   {
     "num": "57",
     "title": "みさかえこよなき",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. PETER",
+    "verses": 5,
     "old": "21対応候補 94, 560",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 84–84頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-057"
+    "sourceId": "H1954-057",
+    "related21": [
+      "94",
+      "560"
+    ],
+    "reuse21": "94",
+    "reuse21Hash": "11da93024682ff0132d820270f2865de4107b188e5055a5c43b385752bd8a548"
   },
   {
     "num": "58",
     "title": "かみよみまえに",
-    "tune": "",
-    "verses": null,
+    "tune": "HENDON",
+    "verses": 5,
     "old": "21対応候補 29, 500",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 85–85頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-058"
+    "sourceId": "H1954-058",
+    "related21": [
+      "29",
+      "500"
+    ],
+    "reuse21": "29",
+    "reuse21Hash": "fcef77c87930c11db99f6d89a8157cffc94e532c17c73bfe97eaec582ca549db"
   },
   {
     "num": "59",
@@ -734,26 +933,36 @@
   {
     "num": "61",
     "title": "かがやくみとのよ",
-    "tune": "",
-    "verses": null,
+    "tune": "UNSER HERRSCHER (NEANDER)",
+    "verses": 4,
     "old": "21対応候補 3",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 88–88頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-061"
+    "sourceId": "H1954-061",
+    "related21": [
+      "3"
+    ],
+    "reuse21": "3",
+    "reuse21Hash": "a23276c38e50e48f10e698f129fc0841fb5fb3746b901f1239332e36c2335285"
   },
   {
     "num": "62",
     "title": "主イエスのみいつと",
-    "tune": "",
-    "verses": null,
+    "tune": "AZMON",
+    "verses": 5,
     "old": "21対応候補 4",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 89–89頁／構造暫定",
     "category": "礼拝",
-    "sourceId": "H1954-062"
+    "sourceId": "H1954-062",
+    "related21": [
+      "4"
+    ],
+    "reuse21": "4",
+    "reuse21Hash": "a1bb5a9d6777c521fed2d81a6e6da39f59cdcc232d014a96467662a2d45aa428"
   },
   {
     "num": "63",
@@ -794,38 +1003,53 @@
   {
     "num": "66",
     "title": "せいなるせいなる",
-    "tune": "",
-    "verses": null,
+    "tune": "NICAEA",
+    "verses": 4,
     "old": "21対応候補 351",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 93–93頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-066"
+    "sourceId": "H1954-066",
+    "related21": [
+      "351"
+    ],
+    "reuse21": "351",
+    "reuse21Hash": "27c452792dd8a2717bc66157c94e080a45f5df5d16e8738b59a66e3946ea1f24"
   },
   {
     "num": "67",
     "title": "よろずのもの",
-    "tune": "",
-    "verses": null,
+    "tune": "TRINITY (ITALIAN HYMN)",
+    "verses": 4,
     "old": "21対応候補 352",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 94–94頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-067"
+    "sourceId": "H1954-067",
+    "related21": [
+      "352"
+    ],
+    "reuse21": "352",
+    "reuse21Hash": "0b26c5c3c70713aa0c8f1db52d7db269d67fd992210038f1722f1673bf04c8ec"
   },
   {
     "num": "68",
     "title": "ちちなるみかみに",
-    "tune": "",
-    "verses": null,
+    "tune": "ALLEIN GOTT",
+    "verses": 3,
     "old": "21対応候補 37",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 95–95頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-068"
+    "sourceId": "H1954-068",
+    "related21": [
+      "37"
+    ],
+    "reuse21": "37",
+    "reuse21Hash": "080cf7dd7092f5f1385cc63bcfed0cc2bdbd86f43de4fc982c4555936fae35af"
   },
   {
     "num": "69",
@@ -842,14 +1066,19 @@
   {
     "num": "70",
     "title": "ちちみこみたまの（ひかりの主よ）",
-    "tune": "",
-    "verses": null,
+    "tune": "OLD 22ND",
+    "verses": 3,
     "old": "21対応候補 353",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 97–97頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-070"
+    "sourceId": "H1954-070",
+    "related21": [
+      "353"
+    ],
+    "reuse21": "353",
+    "reuse21Hash": "fab7cbd29c5c7e8bbef9d828e7422deddde0947c2890c4d555082d0e83687fc5"
   },
   {
     "num": "71",
@@ -878,14 +1107,19 @@
   {
     "num": "73",
     "title": "くすしきかみ",
-    "tune": "",
-    "verses": null,
+    "tune": "WUNDERBARER KÖNIG",
+    "verses": 3,
     "old": "21対応候補 224",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 100–100頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "神",
-    "sourceId": "H1954-073"
+    "sourceId": "H1954-073",
+    "related21": [
+      "224"
+    ],
+    "reuse21": "224",
+    "reuse21Hash": "aa25094ca89e8c97bea1633126bb0ef7ef358535849b12f251ea0b8010c8e4b7"
   },
   {
     "num": "74",
@@ -902,14 +1136,19 @@
   {
     "num": "75",
     "title": "ものみなこぞりて",
-    "tune": "",
-    "verses": null,
+    "tune": "EASTER ALLELUIA (LASST UNS ERFREUEN)",
+    "verses": 4,
     "old": "21対応候補 223",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 102–102頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-075"
+    "sourceId": "H1954-075",
+    "related21": [
+      "223"
+    ],
+    "reuse21": "223",
+    "reuse21Hash": "e8f557e50093e0f104e02c15f423a2a87c99fc3d39915a1fccc4e843ccc9b83f"
   },
   {
     "num": "76",
@@ -926,14 +1165,19 @@
   {
     "num": "77",
     "title": "みかみはちからの",
-    "tune": "",
-    "verses": null,
+    "tune": "ELLACOMBE",
+    "verses": 4,
     "old": "21対応候補 357",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 104–104頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-077"
+    "sourceId": "H1954-077",
+    "related21": [
+      "357"
+    ],
+    "reuse21": "357",
+    "reuse21Hash": "1cbabff324bd5352cd0e0825afb3d3f8b6130024623a146f2ab3ae9a041caa67"
   },
   {
     "num": "78",
@@ -950,26 +1194,36 @@
   {
     "num": "79",
     "title": "ほめたたえよつくりぬしを",
-    "tune": "",
-    "verses": null,
+    "tune": "KREMSER",
+    "verses": 3,
     "old": "21対応候補 6",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 106–106頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-079"
+    "sourceId": "H1954-079",
+    "related21": [
+      "6"
+    ],
+    "reuse21": "6",
+    "reuse21Hash": "56fba188aac5a755e592a595b51e829b2aa37422802866f677fc834a49f9c285"
   },
   {
     "num": "80",
     "title": "わが主のみわざは",
-    "tune": "",
-    "verses": null,
+    "tune": "WAS GOTT TUT",
+    "verses": 4,
     "old": "21対応候補 527",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 107–107頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "神",
-    "sourceId": "H1954-080"
+    "sourceId": "H1954-080",
+    "related21": [
+      "527"
+    ],
+    "reuse21": "527",
+    "reuse21Hash": "00203f2c000874bc06a147d3034273bee66d49f8f596530aed07175ebce93564"
   },
   {
     "num": "81",
@@ -986,14 +1240,20 @@
   {
     "num": "82",
     "title": "ひろしともひろし",
-    "tune": "",
-    "verses": null,
+    "tune": "LOUVAN",
+    "verses": 5,
     "old": "21対応候補 381, 382",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 109–109頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-082"
+    "sourceId": "H1954-082",
+    "related21": [
+      "381",
+      "382"
+    ],
+    "reuse21": "382",
+    "reuse21Hash": "37ae594c6c723b9ab1468ad4a0366b342550c15360bd50f7745ebd24ab58253d"
   },
   {
     "num": "83",
@@ -1022,14 +1282,19 @@
   {
     "num": "85",
     "title": "主のまことは",
-    "tune": "",
-    "verses": null,
+    "tune": "LEONI",
+    "verses": 4,
     "old": "21対応候補 227",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 112–112頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-085"
+    "sourceId": "H1954-085",
+    "related21": [
+      "227"
+    ],
+    "reuse21": "227",
+    "reuse21Hash": "d8f1a493f0f5423bb3c0683367adfb42c2598a528736e6356950efc1e5d599f6"
   },
   {
     "num": "86",
@@ -1070,38 +1335,54 @@
   {
     "num": "88",
     "title": "すぎにしむかしも",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. ANNE",
+    "verses": 5,
     "old": "21対応候補 141, 395",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 116–116頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-088"
+    "sourceId": "H1954-088",
+    "related21": [
+      "141",
+      "395"
+    ],
+    "reuse21": "141",
+    "reuse21Hash": "0a5bc59716cd0fd11311a6bb145c4877568f328eca738aa09048210210aee8ca"
   },
   {
     "num": "89",
     "title": "みかみのみむねは（いともくすし）",
-    "tune": "",
-    "verses": null,
+    "tune": "DUNDEE",
+    "verses": 5,
     "old": "21対応候補 275",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 117–117頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "神",
-    "sourceId": "H1954-089"
+    "sourceId": "H1954-089",
+    "related21": [
+      "275"
+    ],
+    "reuse21": "275",
+    "reuse21Hash": "6a6b786c5b517b1cec66f3e2eaf70c8c1fa7b22023a87954ac7747f8d63d289d"
   },
   {
     "num": "90",
     "title": "ここもかみの",
-    "tune": "",
-    "verses": null,
+    "tune": "TERRA BEATA",
+    "verses": 3,
     "old": "21対応候補 361",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 118–118頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-090"
+    "sourceId": "H1954-090",
+    "related21": [
+      "361"
+    ],
+    "reuse21": "361",
+    "reuse21Hash": "89958fac1555f54900ea70d52d9f3ddf1cbc7b249f6f0399b703f4c6b3f61352"
   },
   {
     "num": "91",
@@ -1142,38 +1423,53 @@
   {
     "num": "94",
     "title": "ひさしくまちにし（主よとくきたりて）",
-    "tune": "",
-    "verses": null,
+    "tune": "VENI EMMANUEL",
+    "verses": 5,
     "old": "21対応候補 231",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 122–123頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "神",
-    "sourceId": "H1954-094"
+    "sourceId": "H1954-094",
+    "related21": [
+      "231"
+    ],
+    "reuse21": "231",
+    "reuse21Hash": "34528a59dcbd54f98b2be6374e48099361078cc0bed0fc1b7bb53154634281a3"
   },
   {
     "num": "95",
     "title": "わがこころは",
-    "tune": "",
-    "verses": null,
+    "tune": "MARY'S SONG",
+    "verses": 5,
     "old": "21対応候補 175",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 123–123頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-095"
+    "sourceId": "H1954-095",
+    "related21": [
+      "175"
+    ],
+    "reuse21": "175",
+    "reuse21Hash": "a5dd18b2ec84662062f86a174c2124cecc2c1be63c4ab7c0932d59987f1a34a7"
   },
   {
     "num": "96",
     "title": "エサイのねより",
-    "tune": "",
-    "verses": null,
+    "tune": "ES IST EIN ROS' ENTSPRUNGEN",
+    "verses": 3,
     "old": "21対応候補 248",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 124–124頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-096"
+    "sourceId": "H1954-096",
+    "related21": [
+      "248"
+    ],
+    "reuse21": "248",
+    "reuse21Hash": "e2b82f07b9b0e65eeab61e6cef83b89bafed61b69336b1f1fa71e70f5dfc282e"
   },
   {
     "num": "97",
@@ -1190,74 +1486,104 @@
   {
     "num": "98",
     "title": "あめにはさかえ",
-    "tune": "",
-    "verses": null,
+    "tune": "MENDELSSOHN",
+    "verses": 3,
     "old": "21対応候補 262",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 126–126頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-098"
+    "sourceId": "H1954-098",
+    "related21": [
+      "262"
+    ],
+    "reuse21": "262",
+    "reuse21Hash": "b29452d5efb4c294d0b17e079abc2ac1a7c0a87029b0523e305fc7d0328e30b0"
   },
   {
     "num": "99",
     "title": "みこのうまれし",
-    "tune": "",
-    "verses": null,
+    "tune": "GWALCHMAI",
+    "verses": 4,
     "old": "21対応候補 266",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 127–127頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-099"
+    "sourceId": "H1954-099",
+    "related21": [
+      "266"
+    ],
+    "reuse21": "266",
+    "reuse21Hash": "1aaaa4aad78323de688b34eb6493d5468524dcd3927b03db46ecc837a3f68a28"
   },
   {
     "num": "100",
     "title": "いけるものすべて",
-    "tune": "",
-    "verses": null,
+    "tune": "PICARDY",
+    "verses": 6,
     "old": "21対応候補 255",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 128–129頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "神",
-    "sourceId": "H1954-100"
+    "sourceId": "H1954-100",
+    "related21": [
+      "255"
+    ],
+    "reuse21": "255",
+    "reuse21Hash": "f800f3478a7cc05481afb7eb313c22a23a0b623ecaa3d63d47f5cc140cd0fac5"
   },
   {
     "num": "101",
     "title": "いずこのいえにも",
-    "tune": "",
-    "verses": null,
+    "tune": "VOM HIMMEL HOCH",
+    "verses": 6,
     "old": "21対応候補 246",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 129–129頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-101"
+    "sourceId": "H1954-101",
+    "related21": [
+      "246"
+    ],
+    "reuse21": "246",
+    "reuse21Hash": "d7d6813b6e0944fbba34385fd2be7e77cd9b88aad7b55384f4a5d9845a3f2797"
   },
   {
     "num": "102",
     "title": "もろびとこえあげ",
-    "tune": "",
-    "verses": null,
+    "tune": "IN DULCI JUBILO",
+    "verses": 3,
     "old": "21対応候補 247",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 130–130頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-102"
+    "sourceId": "H1954-102",
+    "related21": [
+      "247"
+    ],
+    "reuse21": "247",
+    "reuse21Hash": "d631d72c81feb4c4fd12bfbe191820af3a551b167a71b1724e5dd6e435e240e3"
   },
   {
     "num": "103",
     "title": "まきびとひつじを",
-    "tune": "",
-    "verses": null,
+    "tune": "THE FIRST NOEL",
+    "verses": 4,
     "old": "21対応候補 258",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 131–131頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 津川主一",
     "category": "神",
-    "sourceId": "H1954-103"
+    "sourceId": "H1954-103",
+    "related21": [
+      "258"
+    ],
+    "reuse21": "258",
+    "reuse21Hash": "ed3585f024726f17a1043b61c9ac910850c83725bc8cf6070a92a3ac43fb5aaa"
   },
   {
     "num": "104",
@@ -1286,122 +1612,172 @@
   {
     "num": "106",
     "title": "あらののはてに",
-    "tune": "",
-    "verses": null,
+    "tune": "IRIS (GLORIA)",
+    "verses": 4,
     "old": "21対応候補 263",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 134–134頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "神",
-    "sourceId": "H1954-106"
+    "sourceId": "H1954-106",
+    "related21": [
+      "263"
+    ],
+    "reuse21": "263",
+    "reuse21Hash": "5ef78b7a297689d6fc9bed6912e8f96072793b64ac82d42a4c782cda32baecae"
   },
   {
     "num": "107",
     "title": "まぶねのかたえに",
-    "tune": "",
-    "verses": null,
+    "tune": "ICH STEH AN DEINER KRIPPEN HIER",
+    "verses": 4,
     "old": "21対応候補 256",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 135–135頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-107"
+    "sourceId": "H1954-107",
+    "related21": [
+      "256"
+    ],
+    "reuse21": "256",
+    "reuse21Hash": "ce7a5aa0d8288f1edab3fda8dc9e750d6387319829e973a8240e4cb6a871abc9"
   },
   {
     "num": "108",
     "title": "いざうたえ",
-    "tune": "",
-    "verses": null,
+    "tune": "O SANCTISSIMA, O PURISSIMA",
+    "verses": 3,
     "old": "21対応候補 260",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 136–136頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-108"
+    "sourceId": "H1954-108",
+    "related21": [
+      "260"
+    ],
+    "reuse21": "260",
+    "reuse21Hash": "aca3345a596b481c361dcca17cacbac5dad94c0896948cc46a1e727d1e4a499d"
   },
   {
     "num": "109",
     "title": "きよしこのよる",
-    "tune": "",
-    "verses": null,
+    "tune": "STILLE NACHT",
+    "verses": 3,
     "old": "21対応候補 264",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 137–137頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "神",
-    "sourceId": "H1954-109"
+    "sourceId": "H1954-109",
+    "related21": [
+      "264"
+    ],
+    "reuse21": "264",
+    "reuse21Hash": "007c3d2e0c4d497abaeea989f8705feb364641ae97576a636d24fba52b023eba"
   },
   {
     "num": "110",
     "title": "やさしくもあいらしき",
-    "tune": "",
-    "verses": null,
+    "tune": "O JESULEIN SÜSS",
+    "verses": 4,
     "old": "21対応候補 249",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 138–138頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-110"
+    "sourceId": "H1954-110",
+    "related21": [
+      "249"
+    ],
+    "reuse21": "249",
+    "reuse21Hash": "b8285233bd60f2453e7025243550249636c4dad56ab5de03dc9e22b640d93736"
   },
   {
     "num": "111",
     "title": "かみのみこはこよいしも",
-    "tune": "",
-    "verses": null,
+    "tune": "ADESTE FIDELES",
+    "verses": 4,
     "old": "21対応候補 259",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 139–139頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-111"
+    "sourceId": "H1954-111",
+    "related21": [
+      "259"
+    ],
+    "reuse21": "259",
+    "reuse21Hash": "c8975d3ec85aef2fde206bc59526dc3691a04bcf230c05dcadb71d26acd71b41"
   },
   {
     "num": "112",
     "title": "もろびとこぞりて",
-    "tune": "",
-    "verses": null,
+    "tune": "ANTIOCH",
+    "verses": 5,
     "old": "21対応候補 261",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 140–140頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-112"
+    "sourceId": "H1954-112",
+    "related21": [
+      "261"
+    ],
+    "reuse21": "261",
+    "reuse21Hash": "b85e4b3bd0d16a06c0da9ffa50bf7318d1fb31d2da5ae3189551465e2db369f5"
   },
   {
     "num": "113",
     "title": "みそらをはせゆく",
-    "tune": "",
-    "verses": null,
+    "tune": "GRAFTON",
+    "verses": 4,
     "old": "21対応候補 76",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 141–141頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-113"
+    "sourceId": "H1954-113",
+    "related21": [
+      "76"
+    ],
+    "reuse21": "76",
+    "reuse21Hash": "3750852a197f986b532b3010a9dc9c24d13071e36518e182ecb4832fc172b14b"
   },
   {
     "num": "114",
     "title": "あめなるかみには",
-    "tune": "",
-    "verses": null,
+    "tune": "CAROL",
+    "verses": 4,
     "old": "21対応候補 265",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 142–142頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-114"
+    "sourceId": "H1954-114",
+    "related21": [
+      "265"
+    ],
+    "reuse21": "265",
+    "reuse21Hash": "d53c971f8e122362b8e0d215400736e2808ecbad7c1b38fc6aa74a666640e059"
   },
   {
     "num": "115",
     "title": "ああベツレヘムよ",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. LOUIS",
+    "verses": 4,
     "old": "21対応候補 267",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 143–143頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-115"
+    "sourceId": "H1954-115",
+    "related21": [
+      "267"
+    ],
+    "reuse21": "267",
+    "reuse21Hash": "5ebc60b01410a7aeb19815639e5aa0c1639ac4a51dd0413691ec7a7bfbfcf75c"
   },
   {
     "num": "116",
@@ -1430,14 +1806,19 @@
   {
     "num": "118",
     "title": "くしきほしよやみのよに",
-    "tune": "",
-    "verses": null,
+    "tune": "MORNING STAR",
+    "verses": 4,
     "old": "21対応候補 278",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 146–146頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-118"
+    "sourceId": "H1954-118",
+    "related21": [
+      "278"
+    ],
+    "reuse21": "278",
+    "reuse21Hash": "a7ac2a08f0fd341ac4a3813085ef0e35fda034a49b180a2b7838c21ad0590a90"
   },
   {
     "num": "119",
@@ -1454,14 +1835,20 @@
   {
     "num": "120",
     "title": "いざうたえともよ",
-    "tune": "",
-    "verses": null,
+    "tune": "KINGSFOLD",
+    "verses": 4,
     "old": "21対応候補 304, 432",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 148–148頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "神",
-    "sourceId": "H1954-120"
+    "sourceId": "H1954-120",
+    "related21": [
+      "304",
+      "432"
+    ],
+    "reuse21": "304",
+    "reuse21Hash": "30390e617aef6ec989bc850b8f52b6b679a353bfcc432c4717281c725fac4941"
   },
   {
     "num": "121",
@@ -1478,14 +1865,19 @@
   {
     "num": "122",
     "title": "みどりもふかき",
-    "tune": "",
-    "verses": null,
+    "tune": "NAZARETH",
+    "verses": 3,
     "old": "21対応候補 289",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 150–150頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "神",
-    "sourceId": "H1954-122"
+    "sourceId": "H1954-122",
+    "related21": [
+      "289"
+    ],
+    "reuse21": "289",
+    "reuse21Hash": "d90da9ed94d4f1bec9217bbaec5ba2f796b4614703f4c6f8428daf125260370e"
   },
   {
     "num": "123",
@@ -1502,26 +1894,36 @@
   {
     "num": "124",
     "title": "みくにをもみくらをも",
-    "tune": "",
-    "verses": null,
+    "tune": "MARGARET",
+    "verses": 4,
     "old": "21対応候補 443",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 152–152頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-124"
+    "sourceId": "H1954-124",
+    "related21": [
+      "443"
+    ],
+    "reuse21": "443",
+    "reuse21Hash": "63dd5b3c80a4870ff7185055a1aecba8621d306bfa107710f69281140b080307"
   },
   {
     "num": "125",
     "title": "わかきよげんしゃ",
-    "tune": "",
-    "verses": null,
+    "tune": "BLAIRGOWRIE (Dykes)",
+    "verses": 4,
     "old": "21対応候補 438",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 153–153頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-125"
+    "sourceId": "H1954-125",
+    "related21": [
+      "438"
+    ],
+    "reuse21": "438",
+    "reuse21Hash": "64d9cd824ae6c2d162c3ba62e481111fe7735638ad03d70f347883810fa1ab21"
   },
   {
     "num": "126",
@@ -1562,14 +1964,21 @@
   {
     "num": "129",
     "title": "あがないぬしに",
-    "tune": "",
-    "verses": null,
+    "tune": "VALET WILL ICH DIR GEBEN (ST. THEODULPH)",
+    "verses": 3,
     "old": "21対応候補 308, 309, 571",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 157–157頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-129"
+    "sourceId": "H1954-129",
+    "related21": [
+      "308",
+      "309",
+      "571"
+    ],
+    "reuse21": "309",
+    "reuse21Hash": "c64d0d4f23fe50bdecae59e95d5cadc9a51ab97ae2d573838a11ac2b079e5d81"
   },
   {
     "num": "130",
@@ -1598,14 +2007,19 @@
   {
     "num": "132",
     "title": "めぐみにかがやき",
-    "tune": "",
-    "verses": null,
+    "tune": "EVAN",
+    "verses": 5,
     "old": "21対応候補 288",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 160–160頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-132"
+    "sourceId": "H1954-132",
+    "related21": [
+      "288"
+    ],
+    "reuse21": "288",
+    "reuse21Hash": "384e692b27d168594a8d83a86aa0c382178feb7f44e58fe0ee43d24eba58c30f"
   },
   {
     "num": "133",
@@ -1646,62 +2060,89 @@
   {
     "num": "136",
     "title": "ちしおしたたる",
-    "tune": "",
-    "verses": null,
+    "tune": "HERZLICH TUT MICH VERLANGEN",
+    "verses": 4,
     "old": "21対応候補 310, 311",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 164–164頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "神",
-    "sourceId": "H1954-136"
+    "sourceId": "H1954-136",
+    "related21": [
+      "310",
+      "311"
+    ],
+    "reuse21": "310",
+    "reuse21Hash": "4ee63289b542bc5d124511b03bf5d81cf0221e2e0b2b4bd79680e1ba8cc01d85"
   },
   {
     "num": "137",
     "title": "かちうたうたいて",
-    "tune": "",
-    "verses": null,
+    "tune": "GRAFTON",
+    "verses": 4,
     "old": "21対応候補 76, 292",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 165–165頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-137"
+    "sourceId": "H1954-137",
+    "related21": [
+      "76",
+      "292"
+    ],
+    "reuse21": "76",
+    "reuse21Hash": "3750852a197f986b532b3010a9dc9c24d13071e36518e182ecb4832fc172b14b"
   },
   {
     "num": "138",
     "title": "ああ主はたがため",
-    "tune": "",
-    "verses": null,
+    "tune": "BELLERMA",
+    "verses": 5,
     "old": "21対応候補 298",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 166–166頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-138"
+    "sourceId": "H1954-138",
+    "related21": [
+      "298"
+    ],
+    "reuse21": "298",
+    "reuse21Hash": "63952e7aaa4932ff8c8c9e90856921e89149d1459aa3f47e8f4fab19801404a2"
   },
   {
     "num": "139",
     "title": "うつりゆくよにも",
-    "tune": "",
-    "verses": null,
+    "tune": "RATHBUN",
+    "verses": 5,
     "old": "21対応候補 299",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 167–167頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-139"
+    "sourceId": "H1954-139",
+    "related21": [
+      "299"
+    ],
+    "reuse21": "299",
+    "reuse21Hash": "5adceba1d609c24f7179250bef770a24842285edbcde12fc45bc5a3cb162c1d6"
   },
   {
     "num": "140",
     "title": "いのちのいのちに",
-    "tune": "",
-    "verses": null,
+    "tune": "JESU, MEINES LEBENS LEBEN",
+    "verses": 4,
     "old": "21対応候補 296",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 168–168頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-140"
+    "sourceId": "H1954-140",
+    "related21": [
+      "296"
+    ],
+    "reuse21": "296",
+    "reuse21Hash": "078f5591ab94d250fde7d5c2a7028700eaba41f1b9a4722df306d1d5c59c812c"
   },
   {
     "num": "141",
@@ -1718,14 +2159,19 @@
   {
     "num": "142",
     "title": "さかえの主イエスの",
-    "tune": "",
-    "verses": null,
+    "tune": "HAMBURG",
+    "verses": 5,
     "old": "21対応候補 297",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 170–170頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "神",
-    "sourceId": "H1954-142"
+    "sourceId": "H1954-142",
+    "related21": [
+      "297"
+    ],
+    "reuse21": "297",
+    "reuse21Hash": "7e039b432567a2cfa7308b55d2b286a156ca549b3acdac88dd72a3e82646cdc2"
   },
   {
     "num": "143",
@@ -1766,38 +2212,55 @@
   {
     "num": "146",
     "title": "ハレルヤハレルヤハレルヤ（たたかいおわりて）",
-    "tune": "",
-    "verses": null,
+    "tune": "PALESTRINA (VICTORY)",
+    "verses": 4,
     "old": "21対応候補 328",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 174–174頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-146"
+    "sourceId": "H1954-146",
+    "related21": [
+      "328"
+    ],
+    "reuse21": "328",
+    "reuse21Hash": "a5a5cec7264963cd399733ce30ed334d3cea764d51e54176910c9ac97ce2477b",
+    "reuseNote": "冒頭のハレルヤは第1節の前に1回演奏します。",
+    "opening21Hash": "8e62c3298bcf9b3570015fde1d05d86f021930a5fd57fb3602d6dff7e155c14d"
   },
   {
     "num": "147",
     "title": "よろこびたたえよ",
-    "tune": "",
-    "verses": null,
+    "tune": "VULPIUS (GELOBT SEI GOTT)",
+    "verses": 4,
     "old": "21対応候補 322",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 175–175頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "神",
-    "sourceId": "H1954-147"
+    "sourceId": "H1954-147",
+    "related21": [
+      "322"
+    ],
+    "reuse21": "322",
+    "reuse21Hash": "e278b9327132d31a5fca790c339a2aba24b70373b53390ce40cadfe2abfe20d6"
   },
   {
     "num": "148",
     "title": "すくいのぬしは",
-    "tune": "",
-    "verses": null,
+    "tune": "EASTER HYMN (WORGAN)",
+    "verses": 3,
     "old": "21対応候補 325",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 176–176頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-148"
+    "sourceId": "H1954-148",
+    "related21": [
+      "325"
+    ],
+    "reuse21": "325",
+    "reuse21Hash": "d2ba82d7e42e007a021d88b21b5af22a3bb49947aaafd0f79ef09016043bd505"
   },
   {
     "num": "149",
@@ -1838,14 +2301,19 @@
   {
     "num": "151",
     "title": "よろずのたみよろこべや",
-    "tune": "",
-    "verses": null,
+    "tune": "RESURRECTION",
+    "verses": 4,
     "old": "21対応候補 327",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 179–179頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-151"
+    "sourceId": "H1954-151",
+    "related21": [
+      "327"
+    ],
+    "reuse21": "327",
+    "reuse21Hash": "9dfe9132bc768467fdc25ea7a25580e1f6d9eb46cffef723106097dff2834aaf"
   },
   {
     "num": "152",
@@ -1862,26 +2330,36 @@
   {
     "num": "153",
     "title": "わがたまよきけ",
-    "tune": "",
-    "verses": null,
+    "tune": "AUF, AUF, MEIN HERZ",
+    "verses": 4,
     "old": "21対応候補 323",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 181–181頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-153"
+    "sourceId": "H1954-153",
+    "related21": [
+      "323"
+    ],
+    "reuse21": "323",
+    "reuse21Hash": "99cd5cf286180d43738a27f35c5888908600d8c6537e4e58a8029aec9465230a"
   },
   {
     "num": "154",
     "title": "ちよこえたかく",
-    "tune": "",
-    "verses": null,
+    "tune": "LANCASHIRE (Smart)",
+    "verses": 3,
     "old": "21対応候補 326",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 182–182頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-154"
+    "sourceId": "H1954-154",
+    "related21": [
+      "326"
+    ],
+    "reuse21": "326",
+    "reuse21Hash": "cab70fcf53bb3ebce57f1458bfc199a5a26a01981db695b1e827eec030cae138"
   },
   {
     "num": "155",
@@ -1898,26 +2376,48 @@
   {
     "num": "156",
     "title": "主はいきたもう",
-    "tune": "",
-    "verses": null,
+    "tune": "CHRIST IST ERSTANDEN",
+    "verses": 4,
     "old": "21対応候補 316",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 184–184頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-156"
+    "sourceId": "H1954-156",
+    "related21": [
+      "316"
+    ],
+    "reuse21": "316",
+    "reuse21Hash": "19dbd531536c2c4448c6c97e3fd00ba150a3c14e1353266cadbc9eca72a42007"
+  },
+  {
+    "num": "156-T2",
+    "title": "主はいきたもう",
+    "tune": "ST. ALBINUS",
+    "verses": null,
+    "old": "",
+    "status": "pending",
+    "cr": "",
+    "sourceNote": "原譜PDF 184–184頁／構造暫定",
+    "category": "神",
+    "sourceId": "H1954-156-T2"
   },
   {
     "num": "157",
     "title": "みくににのぼりし",
-    "tune": "",
-    "verses": null,
+    "tune": "ES IST GEWISSLICH",
+    "verses": 3,
     "old": "21対応候補 336",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 185–185頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-157"
+    "sourceId": "H1954-157",
+    "related21": [
+      "336"
+    ],
+    "reuse21": "336",
+    "reuse21Hash": "ed6b0dc6e73fd73e0f631d6aab968106c79fe59f16dad153ac3eb153bd2cc508"
   },
   {
     "num": "158",
@@ -1934,14 +2434,19 @@
   {
     "num": "159",
     "title": "あおげやかがやく",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. ASAPH",
+    "verses": 4,
     "old": "21対応候補 411",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 187–187頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-159"
+    "sourceId": "H1954-159",
+    "related21": [
+      "411"
+    ],
+    "reuse21": "411",
+    "reuse21Hash": "f89bc49df4cba71f385d8e37a200063b45f1ebd0b0adceb95f1903036e57f0be"
   },
   {
     "num": "160",
@@ -1958,26 +2463,36 @@
   {
     "num": "161",
     "title": "イマヌエルのきみのみ",
-    "tune": "",
-    "verses": null,
+    "tune": "EINER IST KÖNIG",
+    "verses": 3,
     "old": "21対応候補 356",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 189–189頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-161"
+    "sourceId": "H1954-161",
+    "related21": [
+      "356"
+    ],
+    "reuse21": "356",
+    "reuse21Hash": "0de8074d7ad183d8fc4c8150a1db2752ff88adecdceac97b57db9042be087508"
   },
   {
     "num": "162",
     "title": "あまつみつかいよ",
-    "tune": "",
-    "verses": null,
+    "tune": "CORONATION",
+    "verses": 5,
     "old": "21対応候補 13",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 190–190頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-162"
+    "sourceId": "H1954-162",
+    "related21": [
+      "13"
+    ],
+    "reuse21": "13",
+    "reuse21Hash": "26bfd7ceb504b9ffb5700c74624c99ea570b8c2f1e74f45deb931e438a1fa7b0"
   },
   {
     "num": "163",
@@ -1994,14 +2509,19 @@
   {
     "num": "164",
     "title": "こひつじをば",
-    "tune": "",
-    "verses": null,
+    "tune": "DIADEMATA",
+    "verses": 4,
     "old": "21対応候補 358",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 192–192頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-164"
+    "sourceId": "H1954-164",
+    "related21": [
+      "358"
+    ],
+    "reuse21": "358",
+    "reuse21Hash": "24c8dfb4c4927f458aeaa3cb4059066695cc75e786479585c9915f793154913f"
   },
   {
     "num": "165",
@@ -2018,14 +2538,19 @@
   {
     "num": "166",
     "title": "イエスきみは",
-    "tune": "",
-    "verses": null,
+    "tune": "CRUSADER’S HYMN (SCHÖNSTER HERR JESU)",
+    "verses": 4,
     "old": "21対応候補 482",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 194–194頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-166"
+    "sourceId": "H1954-166",
+    "related21": [
+      "482"
+    ],
+    "reuse21": "482",
+    "reuse21Hash": "15d3202d092e87d993cfd548c86edecee94f4f3d48b7b1462fb4786efc85dfdd"
   },
   {
     "num": "167",
@@ -2054,14 +2579,19 @@
   {
     "num": "169",
     "title": "きけよやひびく",
-    "tune": "",
-    "verses": null,
+    "tune": "BEYROUT",
+    "verses": 4,
     "old": "21対応候補 577",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 197–197頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-169"
+    "sourceId": "H1954-169",
+    "related21": [
+      "577"
+    ],
+    "reuse21": "577",
+    "reuse21Hash": "696a66c4f901713c612b2ff5d15134fee6bf7955b5e81a2e6e1c015853ff79db"
   },
   {
     "num": "170",
@@ -2078,26 +2608,36 @@
   {
     "num": "171",
     "title": "なおしばしの",
-    "tune": "",
-    "verses": null,
+    "tune": "LEOMINSTER",
+    "verses": 4,
     "old": "21対応候補 529",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 199–199頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-171"
+    "sourceId": "H1954-171",
+    "related21": [
+      "529"
+    ],
+    "reuse21": "529",
+    "reuse21Hash": "652951fb9ed217fa9c445d0e85182d16ab7fd7033ac8f87f165721a7f66462fa"
   },
   {
     "num": "172",
     "title": "こころしてまて",
-    "tune": "",
-    "verses": null,
+    "tune": "GREENLAND (Jacob",
+    "verses": 3,
     "old": "21対応候補 573",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 200–200頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-172"
+    "sourceId": "H1954-172",
+    "related21": [
+      "573"
+    ],
+    "reuse21": "573",
+    "reuse21Hash": "d2cdbcc9446068a8d7ac3fedbb1990eb123be6bbb1ec03942edfd0f8742cf90e"
   },
   {
     "num": "173",
@@ -2114,14 +2654,19 @@
   {
     "num": "174",
     "title": "おきよよはあけぬ",
-    "tune": "",
-    "verses": null,
+    "tune": "WACHET AUF",
+    "verses": 3,
     "old": "21対応候補 230",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 202–203頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "神",
-    "sourceId": "H1954-174"
+    "sourceId": "H1954-174",
+    "related21": [
+      "230"
+    ],
+    "reuse21": "230",
+    "reuse21Hash": "9069f3aa773e352a454721e8ace9ec3dc8ad93fa0cec8e185a60006907410ff2"
   },
   {
     "num": "175",
@@ -2222,14 +2767,19 @@
   {
     "num": "183",
     "title": "主のみたま",
-    "tune": "",
-    "verses": null,
+    "tune": "MORECAMBE",
+    "verses": 4,
     "old": "21対応候補 342",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 211–211頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-183"
+    "sourceId": "H1954-183",
+    "related21": [
+      "342"
+    ],
+    "reuse21": "342",
+    "reuse21Hash": "cc94ffb94fb3f3b145093da13d006187aeb3b5d20d7a915a2319871756389710"
   },
   {
     "num": "184",
@@ -2270,14 +2820,19 @@
   {
     "num": "187",
     "title": "主よいのちの",
-    "tune": "",
-    "verses": null,
+    "tune": "BREAD OF LIFE",
+    "verses": 2,
     "old": "21対応候補 56",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 215–215頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "神",
-    "sourceId": "H1954-187"
+    "sourceId": "H1954-187",
+    "related21": [
+      "56"
+    ],
+    "reuse21": "56",
+    "reuse21Hash": "a9521e4751180d6a4243475e09b325aab69ca66964c0eb0ada53e47a63bb246c"
   },
   {
     "num": "188",
@@ -2306,26 +2861,37 @@
   {
     "num": "190",
     "title": "あめよりくだり",
-    "tune": "",
-    "verses": null,
+    "tune": "MUNICH",
+    "verses": 4,
     "old": "21対応候補 55",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 218–218頁／構造暫定",
     "category": "神",
-    "sourceId": "H1954-190"
+    "sourceId": "H1954-190",
+    "related21": [
+      "55"
+    ],
+    "reuse21": "55",
+    "reuse21Hash": "101dd0d720a74cd028c13d9ebeb66f53a05f37bd01ff831410887b76c8c98f2c"
   },
   {
     "num": "191",
     "title": "いともとうとき",
-    "tune": "",
-    "verses": null,
+    "tune": "AURELIA",
+    "verses": 4,
     "old": "21対応候補 101, 390",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 219–219頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-191"
+    "sourceId": "H1954-191",
+    "related21": [
+      "101",
+      "390"
+    ],
+    "reuse21": "390",
+    "reuse21Hash": "73fc7e8742bf8da2c5f807e9f3e46a448cd46f259f7ec15d3da294929a17390f"
   },
   {
     "num": "192",
@@ -2342,14 +2908,19 @@
   {
     "num": "193",
     "title": "みかみをあがめて",
-    "tune": "",
-    "verses": null,
+    "tune": "DUNDEE",
+    "verses": 5,
     "old": "21対応候補 275",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 221–221頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-193"
+    "sourceId": "H1954-193",
+    "related21": [
+      "275"
+    ],
+    "reuse21": "275",
+    "reuse21Hash": "6a6b786c5b517b1cec66f3e2eaf70c8c1fa7b22023a87954ac7747f8d63d289d"
   },
   {
     "num": "194",
@@ -2390,50 +2961,73 @@
   {
     "num": "197",
     "title": "おこりてたおるる",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. ANNE",
+    "verses": 4,
     "old": "21対応候補 141, 395",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 225–225頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-197"
+    "sourceId": "H1954-197",
+    "related21": [
+      "141",
+      "395"
+    ],
+    "reuse21": "395",
+    "reuse21Hash": "c4a3829bc41de5bfc49d8d2279ab18247c66331e6fc20ead4360b2fd3b6a21dd"
   },
   {
     "num": "198",
     "title": "ちちみこみたまの（ひとりのみかみよ）",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. CATHERINE (TYNEMOUTH)",
+    "verses": 4,
     "old": "21対応候補 66, 394",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 226–226頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-198"
+    "sourceId": "H1954-198",
+    "related21": [
+      "66",
+      "394"
+    ],
+    "reuse21": "394",
+    "reuse21Hash": "60a6d4621bfae302d3647dadf74abb5c58d1c26a62466314c201ccccf19a3126"
   },
   {
     "num": "199",
     "title": "わがきみイエスよ（つみのみは）",
-    "tune": "",
-    "verses": null,
+    "tune": "ORIOLA",
+    "verses": 4,
     "old": "21対応候補 67",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 227–227頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-199"
+    "sourceId": "H1954-199",
+    "related21": [
+      "67"
+    ],
+    "reuse21": "67",
+    "reuse21Hash": "6dc3ee57308b80701690e88e30241354ef4431ef937c8ce3b4a34e05b754b2a1"
   },
   {
     "num": "200",
     "title": "いとしたわしき",
-    "tune": "",
-    "verses": null,
+    "tune": "LIEBSTER JESU, WIR SIND HIER",
+    "verses": 3,
     "old": "21対応候補 51, 68",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 228–228頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-200"
+    "sourceId": "H1954-200",
+    "related21": [
+      "51",
+      "68"
+    ],
+    "reuse21": "51",
+    "reuse21Hash": "a14c5a00366ed12e64a84e537e1501054851274c1d1a2fdd83ffc9766f317a13"
   },
   {
     "num": "201",
@@ -2450,14 +3044,19 @@
   {
     "num": "202",
     "title": "くすしきみすがた",
-    "tune": "",
-    "verses": null,
+    "tune": "ADORO TE DEVOTE",
+    "verses": 4,
     "old": "21対応候補 72",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 230–231頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-202"
+    "sourceId": "H1954-202",
+    "related21": [
+      "72"
+    ],
+    "reuse21": "72",
+    "reuse21Hash": "3e5cbd3bc05f0fb96b1f1643aae3b513ba52f6d6a634e36960a2ad86b8d11d37"
   },
   {
     "num": "203",
@@ -2486,26 +3085,36 @@
   {
     "num": "205",
     "title": "わが主よいまここにて",
-    "tune": "",
-    "verses": null,
+    "tune": "ELLERS",
+    "verses": 4,
     "old": "21対応候補 78",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 233–233頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-205"
+    "sourceId": "H1954-205",
+    "related21": [
+      "78"
+    ],
+    "reuse21": "78",
+    "reuse21Hash": "7a0681b1e9233fbb7504223dadf9667f323e807e1a8be41ddafad5573e165715"
   },
   {
     "num": "206",
     "title": "主のきよきつくえより",
-    "tune": "",
-    "verses": null,
+    "tune": "LANGRAN",
+    "verses": 5,
     "old": "21対応候補 77",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 234–234頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-206"
+    "sourceId": "H1954-206",
+    "related21": [
+      "77"
+    ],
+    "reuse21": "77",
+    "reuse21Hash": "915a4a85150a23f195913822878462e75debeda430d150da052c9019bb4fef3f"
   },
   {
     "num": "207",
@@ -2522,14 +3131,19 @@
   {
     "num": "208",
     "title": "主よみなによりて",
-    "tune": "",
-    "verses": null,
+    "tune": "DUKE STREET",
+    "verses": 5,
     "old": "21対応候補 457",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 236–236頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-208"
+    "sourceId": "H1954-208",
+    "related21": [
+      "457"
+    ],
+    "reuse21": "457",
+    "reuse21Hash": "0f020cd3ce3cadd4318591ee3bd096e75ea4c2586f7f3431baa6f6a8afb583e0"
   },
   {
     "num": "209",
@@ -2558,14 +3172,19 @@
   {
     "num": "211",
     "title": "ひつじかいの",
-    "tune": "",
-    "verses": null,
+    "tune": "DORT",
+    "verses": 4,
     "old": "21対応候補 97",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 239–239頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-211"
+    "sourceId": "H1954-211",
+    "related21": [
+      "97"
+    ],
+    "reuse21": "97",
+    "reuse21Hash": "e1cd8c682f8a339f748a20dc081ecb33a4382c3d5694523e2854036a16bf10d5"
   },
   {
     "num": "212",
@@ -2582,26 +3201,36 @@
   {
     "num": "213",
     "title": "みどりのまきばに",
-    "tune": "",
-    "verses": null,
+    "tune": "KAMI NO HITO",
+    "verses": 3,
     "old": "21対応候補 98",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 241–241頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-213"
+    "sourceId": "H1954-213",
+    "related21": [
+      "98"
+    ],
+    "reuse21": "98",
+    "reuse21Hash": "5cb95c5524fddf0897b4b9366e0296c85e8b4bed0f0cfaf35d3d62b6857b6c08"
   },
   {
     "num": "214",
     "title": "きたのはてなる",
-    "tune": "",
-    "verses": null,
+    "tune": "MISSIONARY HYMN",
+    "verses": 4,
     "old": "21対応候補 494",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 242–242頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-214"
+    "sourceId": "H1954-214",
+    "related21": [
+      "494"
+    ],
+    "reuse21": "494",
+    "reuse21Hash": "5ada3ece06626ae95d9d4fb8f55c0a3b2013a5bcadeee6965cc6cf867db7f515"
   },
   {
     "num": "215",
@@ -2630,26 +3259,36 @@
   {
     "num": "217",
     "title": "あまつましみず",
-    "tune": "",
-    "verses": null,
+    "tune": "HOME",
+    "verses": 3,
     "old": "21対応候補 404",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 245–245頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-217"
+    "sourceId": "H1954-217",
+    "related21": [
+      "404"
+    ],
+    "reuse21": "404",
+    "reuse21Hash": "8e0f28affe068a06bb7a2c27f79a6b8c13a8cd3d5276ccd6f6e0d9ee8f79baff"
   },
   {
     "num": "218",
     "title": "よをもるともよ",
-    "tune": "",
-    "verses": null,
+    "tune": "WATCHMAN",
+    "verses": 3,
     "old": "21対応候補 236",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 246–246頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-218"
+    "sourceId": "H1954-218",
+    "related21": [
+      "236"
+    ],
+    "reuse21": "236",
+    "reuse21Hash": "1cf6529e9d27088668690203cb3db1111c17b68654625a2bb3b17c62fe6140d2"
   },
   {
     "num": "219",
@@ -2666,14 +3305,19 @@
   {
     "num": "220",
     "title": "ひのてるかぎりは",
-    "tune": "",
-    "verses": null,
+    "tune": "WARRINGTON",
+    "verses": 5,
     "old": "21対応候補 16",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 248–248頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-220"
+    "sourceId": "H1954-220",
+    "related21": [
+      "16"
+    ],
+    "reuse21": "16",
+    "reuse21Hash": "4ac2d524297299c487ab5b5ade11392f9f5cc9ab5b89af2547e982ac01bfe50c"
   },
   {
     "num": "221",
@@ -2714,14 +3358,19 @@
   {
     "num": "224",
     "title": "しょうりの主イエスのなと",
-    "tune": "",
-    "verses": null,
+    "tune": "PADERBORN",
+    "verses": 4,
     "old": "21対応候補 401",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 252–252頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-224"
+    "sourceId": "H1954-224",
+    "related21": [
+      "401"
+    ],
+    "reuse21": "401",
+    "reuse21Hash": "92f0412a4ee3543f0c9bdb53b86cff4d563ce2fe9d0e558709019e59e835934e"
   },
   {
     "num": "225",
@@ -2738,14 +3387,19 @@
   {
     "num": "226",
     "title": "ちにすめるかみのこら",
-    "tune": "",
-    "verses": null,
+    "tune": "OLD 124TH",
+    "verses": 3,
     "old": "21対応候補 96",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 254–254頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-226"
+    "sourceId": "H1954-226",
+    "related21": [
+      "96"
+    ],
+    "reuse21": "96",
+    "reuse21Hash": "34ebd99e900bfa7e50b46aa7272dcb4f46d117ffcd5ade5b43eec951c1cf420a"
   },
   {
     "num": "227",
@@ -2762,14 +3416,19 @@
   {
     "num": "228",
     "title": "ガリラヤのかぜ",
-    "tune": "",
-    "verses": null,
+    "tune": "MISSIONARY HYMN",
+    "verses": 3,
     "old": "21対応候補 494",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 256–256頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 詞 由木康",
     "category": "教会",
-    "sourceId": "H1954-228"
+    "sourceId": "H1954-228",
+    "related21": [
+      "494"
+    ],
+    "reuse21": "494",
+    "reuse21Hash": "5ada3ece06626ae95d9d4fb8f55c0a3b2013a5bcadeee6965cc6cf867db7f515"
   },
   {
     "num": "229",
@@ -2798,14 +3457,19 @@
   {
     "num": "231",
     "title": "みかみのすべます",
-    "tune": "",
-    "verses": null,
+    "tune": "STUTTGART",
+    "verses": 5,
     "old": "21対応候補 235",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 259–259頁／構造暫定",
     "category": "教会",
-    "sourceId": "H1954-231"
+    "sourceId": "H1954-231",
+    "related21": [
+      "235"
+    ],
+    "reuse21": "235",
+    "reuse21Hash": "b0f0a0ffde36427caebe0dff0fc09dd8454f137bf22c0fb936a0299a64dbaff8"
   },
   {
     "num": "232",
@@ -2834,14 +3498,19 @@
   {
     "num": "234A",
     "title": "むかし主イエスの",
-    "tune": "",
-    "verses": null,
+    "tune": "TRIUMPH NO. 2",
+    "verses": 4,
     "old": "21対応候補 412",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 262–262頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 詞 由木康",
     "category": "教会",
-    "sourceId": "H1954-234A"
+    "sourceId": "H1954-234A",
+    "related21": [
+      "412"
+    ],
+    "reuse21": "412",
+    "reuse21Hash": "98e89d8439c01918832a1ef2f79a9dc57d4c77bea1cf4e94c6c24744a193bde6"
   },
   {
     "num": "234B",
@@ -2858,14 +3527,19 @@
   {
     "num": "235",
     "title": "主のみたみよ",
-    "tune": "",
-    "verses": null,
+    "tune": "FESTAL SONG",
+    "verses": 5,
     "old": "21対応候補 517",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 264–264頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "教会",
-    "sourceId": "H1954-235"
+    "sourceId": "H1954-235",
+    "related21": [
+      "517"
+    ],
+    "reuse21": "517",
+    "reuse21Hash": "bd128b4fc8d92b695c678b73ec98a7a1bc0eb31264482fc8c0f94530e7e89938"
   },
   {
     "num": "236",
@@ -2918,14 +3592,19 @@
   {
     "num": "240",
     "title": "とざせるかどを",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. HILDA",
+    "verses": 3,
     "old": "21対応候補 430",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 269–269頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-240"
+    "sourceId": "H1954-240",
+    "related21": [
+      "430"
+    ],
+    "reuse21": "430",
+    "reuse21Hash": "f3f230f944fffae4490d30f9b0d9388be4b5cee895724f2a5c4f7612d6da8fba"
   },
   {
     "num": "241",
@@ -2990,14 +3669,19 @@
   {
     "num": "246",
     "title": "かみのめぐみは（かぎりなくとも）",
-    "tune": "",
-    "verses": null,
+    "tune": "MERCY",
+    "verses": 4,
     "old": "21対応候補 442",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 275–275頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-246"
+    "sourceId": "H1954-246",
+    "related21": [
+      "442"
+    ],
+    "reuse21": "442",
+    "reuse21Hash": "303fdb20ddd0df163839e891d8a59f7e35a5f421d3f75dfbbee75639f9acbae5"
   },
   {
     "num": "247",
@@ -3050,14 +3734,19 @@
   {
     "num": "251",
     "title": "ただ主をあおぎ",
-    "tune": "",
-    "verses": null,
+    "tune": "ABERYSTWYTH",
+    "verses": 3,
     "old": "21対応候補 95",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 280–280頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-251"
+    "sourceId": "H1954-251",
+    "related21": [
+      "95"
+    ],
+    "reuse21": "95",
+    "reuse21Hash": "c759ffa96bf353ee25be6ce915fb9fd974fc17d3ecf61feb50b3d56ec4eda92c"
   },
   {
     "num": "252",
@@ -3122,14 +3811,19 @@
   {
     "num": "257",
     "title": "十字架のうえに",
-    "tune": "",
-    "verses": null,
+    "tune": "O LAMM GOTTES, UNSCHULDIG",
+    "verses": 3,
     "old": "21対応候補 87",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 286–286頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "信仰の生活",
-    "sourceId": "H1954-257"
+    "sourceId": "H1954-257",
+    "related21": [
+      "87"
+    ],
+    "reuse21": "87",
+    "reuse21Hash": "f045fdf11b70b32d417f9e9c39580bb94ada76e7d2c08d8e5c4b2c1704eecae2"
   },
   {
     "num": "258",
@@ -3146,26 +3840,53 @@
   {
     "num": "259",
     "title": "あめなる主イエスの",
-    "tune": "",
-    "verses": null,
+    "tune": "IN BABILONE",
+    "verses": 4,
     "old": "21対応候補 481",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 288–288頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-259"
+    "sourceId": "H1954-259",
+    "related21": [
+      "481"
+    ],
+    "reuse21": "481",
+    "reuse21Hash": "7b19d4f344ace57cc443d3d51c729552ace50778dfa0c938679fdfe68d7796e5"
   },
   {
     "num": "260",
     "title": "ちとせのいわよ",
-    "tune": "",
-    "verses": null,
+    "tune": "REDHEAD (GETHSEMANE)",
+    "verses": 4,
     "old": "",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 289–289頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-260"
+    "sourceId": "H1954-260",
+    "related21": [
+      "302"
+    ],
+    "reuse21": "302",
+    "reuse21Hash": "f2114ea8793357282a62efa9c30426df9173375a9552ba79568caa204a24882c"
+  },
+  {
+    "num": "260-T2",
+    "title": "ちとせのいわよ",
+    "tune": "TOPLADY",
+    "verses": 4,
+    "old": "",
+    "status": "pending",
+    "cr": "",
+    "sourceNote": "原譜PDF 289–289頁／構造暫定",
+    "category": "信仰の生活",
+    "sourceId": "H1954-260-T2",
+    "related21": [
+      "449"
+    ],
+    "reuse21": "449",
+    "reuse21Hash": "9c73da6e6e3159c753390d9fa38ebed9c856cb240b4f2a8e6be9f6a23c86ac88"
   },
   {
     "num": "261",
@@ -3182,26 +3903,36 @@
   {
     "num": "262",
     "title": "十字架のもとぞ",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. CHRISTOPHER",
+    "verses": 3,
     "old": "21対応候補 300",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 291–291頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "信仰の生活",
-    "sourceId": "H1954-262"
+    "sourceId": "H1954-262",
+    "related21": [
+      "300"
+    ],
+    "reuse21": "300",
+    "reuse21Hash": "f2c03d1903d252011190e5545b9b27b0a6a96b9c8106651089a512eed36025df"
   },
   {
     "num": "263",
     "title": "よろこばしき",
-    "tune": "",
-    "verses": null,
+    "tune": "LENOX",
+    "verses": 4,
     "old": "21対応候補 431",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 292–292頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-263"
+    "sourceId": "H1954-263",
+    "related21": [
+      "431"
+    ],
+    "reuse21": "431",
+    "reuse21Hash": "a393553add10342e45bb15d2280107568ac66ad68b47a38706609d69ebe8e372"
   },
   {
     "num": "264",
@@ -3230,67 +3961,92 @@
   {
     "num": "266",
     "title": "この世はわれに",
-    "tune": "",
-    "verses": null,
+    "tune": "IST GOTT FÜR MICH",
+    "verses": 4,
     "old": "21対応候補 455",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 295–295頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-266"
+    "sourceId": "H1954-266",
+    "related21": [
+      "455"
+    ],
+    "reuse21": "455",
+    "reuse21Hash": "049315f47e0a6f5c7f39bff561265ee368fdddc8ad83fcb15d70a3e395816c21"
   },
   {
     "num": "267",
     "title": "かみはわがやぐら",
-    "tune": "",
-    "verses": null,
+    "tune": "EIN' FESTE BURG",
+    "verses": 4,
     "old": "21対応候補 377",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 296–297頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-267"
+    "sourceId": "H1954-267",
+    "related21": [
+      "377"
+    ],
+    "reuse21": "377",
+    "reuse21Hash": "d472bdbc76af2e220226cc86a1b3acdeaa258e0f1c38480566d1bc6062073e12"
   },
   {
     "num": "268",
     "title": "まごころもて",
-    "tune": "",
-    "verses": null,
+    "tune": "OLIVET",
+    "verses": 4,
     "old": "21対応候補 441",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 297–297頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-268"
+    "sourceId": "H1954-268",
+    "related21": [
+      "441"
+    ],
+    "reuse21": "441",
+    "reuse21Hash": "fcde0485e1d8a035ffe8ed76b78fb4601de7ebacda8f2380ff975c0cdd0bc6d7"
   },
   {
     "num": "269",
     "title": "つみのおもにを",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. HILDA",
+    "verses": 4,
     "old": "21対応候補 430",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 298–298頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-269"
+    "sourceId": "H1954-269",
+    "related21": [
+      "430"
+    ],
+    "reuse21": "430",
+    "reuse21Hash": "f3f230f944fffae4490d30f9b0d9388be4b5cee895724f2a5c4f7612d6da8fba"
   },
   {
     "num": "270",
     "title": "しんこうこそたびじを",
-    "tune": "",
-    "verses": null,
+    "tune": "THE STAFF OF FAITH",
+    "verses": 4,
     "old": "21対応候補 458",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 299–299頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-270"
+    "sourceId": "H1954-270",
+    "related21": [
+      "458"
+    ],
+    "reuse21": "458",
+    "reuse21Hash": "2df8b534ce3aeb8667e2c271ae8bec2dfa236b5ec064ce58831a9056f38394b6"
   },
   {
     "num": "271",
     "title": "いさおなきわれを",
-    "tune": "",
+    "tune": "ST. CRISPIN",
     "verses": null,
     "old": "",
     "status": "pending",
@@ -3300,28 +4056,55 @@
     "sourceId": "H1954-271"
   },
   {
+    "num": "271-T2",
+    "title": "いさおなきわれを",
+    "tune": "WOODWORTH",
+    "verses": 6,
+    "old": "",
+    "status": "pending",
+    "cr": "",
+    "sourceNote": "原譜PDF 300–300頁／構造暫定",
+    "category": "信仰の生活",
+    "sourceId": "H1954-271-T2",
+    "related21": [
+      "433"
+    ],
+    "reuse21": "433",
+    "reuse21Hash": "2048fae9801a692c944ff8623ed32d4eb9ce9dbd42bc26f9fbe9bfd4c2e11fc8"
+  },
+  {
     "num": "272",
     "title": "ナザレのふせやに",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. PETERSBURG",
+    "verses": 5,
     "old": "21対応候補 287",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 301–301頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-272"
+    "sourceId": "H1954-272",
+    "related21": [
+      "287"
+    ],
+    "reuse21": "287",
+    "reuse21Hash": "59313aa70d39d25c1ed7f182b83acbadbc72906167d55412a215d97ca597ddae"
   },
   {
     "num": "273A",
     "title": "わがたましいを",
-    "tune": "",
-    "verses": null,
+    "tune": "MARTYN",
+    "verses": 4,
     "old": "21対応候補 456",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 302–302頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-273A"
+    "sourceId": "H1954-273A",
+    "related21": [
+      "456"
+    ],
+    "reuse21": "456",
+    "reuse21Hash": "e4007e17087b68d2ff40d8e2ff068195771098cc2050a91de0d397612ee7decc"
   },
   {
     "num": "273B",
@@ -3350,26 +4133,36 @@
   {
     "num": "275",
     "title": "つよきかみの子",
-    "tune": "",
-    "verses": null,
+    "tune": "MEIRIONYDD",
+    "verses": 4,
     "old": "21対応候補 519",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 305–305頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "信仰の生活",
-    "sourceId": "H1954-275"
+    "sourceId": "H1954-275",
+    "related21": [
+      "519"
+    ],
+    "reuse21": "519",
+    "reuse21Hash": "7e119524f4474b7b51dd292c66f62c840d70e0cf29f44bf11734d65fad0f0d2c"
   },
   {
     "num": "276",
     "title": "ひかりとやみとの",
-    "tune": "",
-    "verses": null,
+    "tune": "TON-Y-BOTEL",
+    "verses": 3,
     "old": "21対応候補 511",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 306–307頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-276"
+    "sourceId": "H1954-276",
+    "related21": [
+      "511"
+    ],
+    "reuse21": "511",
+    "reuse21Hash": "f586469599f422a1595ad048f07d9d510e19532fcea6d641f978f5854b14208d"
   },
   {
     "num": "277",
@@ -3410,14 +4203,19 @@
   {
     "num": "280",
     "title": "わがみののぞみは",
-    "tune": "",
-    "verses": null,
+    "tune": "THE SOLID ROCK",
+    "verses": 4,
     "old": "21対応候補 474",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 310–310頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-280"
+    "sourceId": "H1954-280",
+    "related21": [
+      "474"
+    ],
+    "reuse21": "474",
+    "reuse21Hash": "83dfee5c31c090b68afee8ad42f93aaf6c84631caf631f4b72e8b97f8027e83e"
   },
   {
     "num": "281",
@@ -3458,62 +4256,88 @@
   {
     "num": "284",
     "title": "主のとうときみことばは",
-    "tune": "",
-    "verses": null,
+    "tune": "ADESTE FIDELES",
+    "verses": 4,
     "old": "21対応候補 259",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 314–314頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-284"
+    "sourceId": "H1954-284",
+    "related21": [
+      "259"
+    ],
+    "reuse21": "259",
+    "reuse21Hash": "c8975d3ec85aef2fde206bc59526dc3691a04bcf230c05dcadb71d26acd71b41"
   },
   {
     "num": "285",
     "title": "主よみてもて",
-    "tune": "",
-    "verses": null,
+    "tune": "JEWETT",
+    "verses": 4,
     "old": "21対応候補 504",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 315–315頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-285"
+    "sourceId": "H1954-285",
+    "related21": [
+      "504"
+    ],
+    "reuse21": "504",
+    "reuse21Hash": "44d2797993cbc239a3379e2a82f5d0e72c8bd75e8bf4f90f2f0b6afc98bae211"
   },
   {
     "num": "286",
     "title": "かみはわがちから",
-    "tune": "",
-    "verses": null,
+    "tune": "DUKE STREET",
+    "verses": 5,
     "old": "21対応候補 457",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 316–316頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-286"
+    "sourceId": "H1954-286",
+    "related21": [
+      "457"
+    ],
+    "reuse21": "457",
+    "reuse21Hash": "0f020cd3ce3cadd4318591ee3bd096e75ea4c2586f7f3431baa6f6a8afb583e0"
   },
   {
     "num": "287",
     "title": "イエスきみのみなは",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. AGNES",
+    "verses": 5,
     "old": "21対応候補 561",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 317–317頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-287"
+    "sourceId": "H1954-287",
+    "related21": [
+      "561"
+    ],
+    "reuse21": "561",
+    "reuse21Hash": "e74e6f804e4c55725dcc50d1491e771a878d86847f79765fbacd0761f3d294e1"
   },
   {
     "num": "288",
     "title": "たえなるみちしるべの",
-    "tune": "",
-    "verses": null,
+    "tune": "LUX BENIGNA",
+    "verses": 5,
     "old": "21対応候補 460",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 318–319頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-288"
+    "sourceId": "H1954-288",
+    "related21": [
+      "460"
+    ],
+    "reuse21": "460",
+    "reuse21Hash": "d6bca6f47ef8265412f848e4c4c49e78df161771dcc4e6efdb38e4370948b873",
+    "reuseNote": "試作譜と旋律が2音異なります。"
   },
   {
     "num": "289",
@@ -3530,14 +4354,19 @@
   {
     "num": "290",
     "title": "よろずをしらす",
-    "tune": "",
-    "verses": null,
+    "tune": "BEFIEHL DU",
+    "verses": 4,
     "old": "21対応候補 528",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 320–320頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "信仰の生活",
-    "sourceId": "H1954-290"
+    "sourceId": "H1954-290",
+    "related21": [
+      "528"
+    ],
+    "reuse21": "528",
+    "reuse21Hash": "1db10d38aa19d973deb5fcce7d6c965950bbaad07f5b4ba6e87d18e4328ecf1a"
   },
   {
     "num": "291",
@@ -3554,14 +4383,19 @@
   {
     "num": "292",
     "title": "はてしもしれぬ",
-    "tune": "",
-    "verses": null,
+    "tune": "PILOT",
+    "verses": 3,
     "old": "21対応候補 462",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 322–322頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-292"
+    "sourceId": "H1954-292",
+    "related21": [
+      "462"
+    ],
+    "reuse21": "462",
+    "reuse21Hash": "e10f6f16197fdc4f39007bc391561e031d4f00d1413d9a987f86bdd8e4399c95"
   },
   {
     "num": "293",
@@ -3578,14 +4412,19 @@
   {
     "num": "294",
     "title": "みめぐみゆたけき",
-    "tune": "",
-    "verses": null,
+    "tune": "HE LEADETH ME",
+    "verses": 7,
     "old": "21対応候補 461",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 324–325頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-294"
+    "sourceId": "H1954-294",
+    "related21": [
+      "461"
+    ],
+    "reuse21": "461",
+    "reuse21Hash": "2d199e31c3e8815ef8ddad522ca7332cf00a38d2286d907cd78f826a60c2d58c"
   },
   {
     "num": "295",
@@ -3626,14 +4465,19 @@
   {
     "num": "298",
     "title": "やすかれわがこころよ",
-    "tune": "",
-    "verses": null,
+    "tune": "FINLANDIA",
+    "verses": 4,
     "old": "21対応候補 532",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 328–329頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-298"
+    "sourceId": "H1954-298",
+    "related21": [
+      "532"
+    ],
+    "reuse21": "532",
+    "reuse21Hash": "82ea09df04f995b8476079308e25a0d763cc16c36dd238e8fbf4f8a40813ca95"
   },
   {
     "num": "299",
@@ -3662,26 +4506,37 @@
   {
     "num": "301",
     "title": "やまべにむかいてわれ",
-    "tune": "",
-    "verses": null,
+    "tune": "SANDON",
+    "verses": 4,
     "old": "21対応候補 155, 156",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 331–331頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-301"
+    "sourceId": "H1954-301",
+    "related21": [
+      "155",
+      "156"
+    ],
+    "reuse21": "155",
+    "reuse21Hash": "9521266b2b9727e5d69e3b35cf6bba5228e7ee97ac8a14f1d45216b6b7d450ce"
   },
   {
     "num": "302",
     "title": "みかみのかぜをば",
-    "tune": "",
-    "verses": null,
+    "tune": "MOUNT VERNON",
+    "verses": 3,
     "old": "21対応候補 557",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 332–332頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "信仰の生活",
-    "sourceId": "H1954-302"
+    "sourceId": "H1954-302",
+    "related21": [
+      "557"
+    ],
+    "reuse21": "557",
+    "reuse21Hash": "562cb636b79e93d0c54851fbf8ef256bf558f1b3f2502be1d97d542940c0c706"
   },
   {
     "num": "303",
@@ -3698,14 +4553,19 @@
   {
     "num": "304",
     "title": "まことなるみかみを",
-    "tune": "",
-    "verses": null,
+    "tune": "WER NUR DEN LIEBEN GOTT",
+    "verses": 4,
     "old": "21対応候補 454",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 334–334頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-304"
+    "sourceId": "H1954-304",
+    "related21": [
+      "454"
+    ],
+    "reuse21": "454",
+    "reuse21Hash": "509d57dd30e3d1084657c481e1df7a9dd4f3c301e67d320c0625dcb160f7fce9"
   },
   {
     "num": "305",
@@ -3734,14 +4594,19 @@
   {
     "num": "307",
     "title": "つきのかげは",
-    "tune": "",
-    "verses": null,
+    "tune": "DENNIS",
+    "verses": 5,
     "old": "21対応候補 540",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 337–337頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-307"
+    "sourceId": "H1954-307",
+    "related21": [
+      "540"
+    ],
+    "reuse21": "540",
+    "reuse21Hash": "a2cea87a07b1342b4183dd2e0f55b25dc9bfafa8121a6c9e7fef0a8e5bb1ed55"
   },
   {
     "num": "308",
@@ -3770,14 +4635,19 @@
   {
     "num": "310",
     "title": "しずけきいのりの",
-    "tune": "",
-    "verses": null,
+    "tune": "SWEET HOUR",
+    "verses": 5,
     "old": "21対応候補 495",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 340–341頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-310"
+    "sourceId": "H1954-310",
+    "related21": [
+      "495"
+    ],
+    "reuse21": "495",
+    "reuse21Hash": "e67f9822faf10e4eea152fd21f915cb97bc593c515cb5535968118de2f5abfec"
   },
   {
     "num": "311",
@@ -3794,14 +4664,19 @@
   {
     "num": "312",
     "title": "いつくしみふかき",
-    "tune": "",
-    "verses": null,
+    "tune": "WHAT A FRIEND",
+    "verses": 3,
     "old": "21対応候補 493",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 342–342頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-312"
+    "sourceId": "H1954-312",
+    "related21": [
+      "493"
+    ],
+    "reuse21": "493",
+    "reuse21Hash": "d0dadcf4888281d9473e0d8588a1ac763d3867edd41706cc388e33419f5ddb17"
   },
   {
     "num": "313",
@@ -3842,14 +4717,19 @@
   {
     "num": "316",
     "title": "主よこころみ",
-    "tune": "",
-    "verses": null,
+    "tune": "PENITENCE",
+    "verses": 4,
     "old": "21対応候補 530",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 346–346頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-316"
+    "sourceId": "H1954-316",
+    "related21": [
+      "530"
+    ],
+    "reuse21": "530",
+    "reuse21Hash": "246d821dde89d1d1c2b6c5f51e72771aeb7590141db52e94469840db39600e18"
   },
   {
     "num": "317",
@@ -3890,38 +4770,54 @@
   {
     "num": "320",
     "title": "主よみもとに",
-    "tune": "",
-    "verses": null,
+    "tune": "BETHANY",
+    "verses": 5,
     "old": "21対応候補 434, 435",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 350–350頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-320"
+    "sourceId": "H1954-320",
+    "related21": [
+      "434",
+      "435"
+    ],
+    "reuse21": "434",
+    "reuse21Hash": "c519f8e05fb591dadb243ed526d533401d2f762ab931ec862503c522ba75cac9"
   },
   {
     "num": "321",
     "title": "わが主イエスよ（ひたすら）",
-    "tune": "",
-    "verses": null,
+    "tune": "PRENTISS",
+    "verses": 4,
     "old": "21対応候補 483",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 351–351頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-321"
+    "sourceId": "H1954-321",
+    "related21": [
+      "483"
+    ],
+    "reuse21": "483",
+    "reuse21Hash": "b8cc0dfd74a586f8ea50dbf161304c6b0b02bd7273cf6780faf896e0dafaf494"
   },
   {
     "num": "322",
     "title": "かみよおじかの",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. IGNATIUS",
+    "verses": 4,
     "old": "21対応候補 132",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 352–352頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-322"
+    "sourceId": "H1954-322",
+    "related21": [
+      "132"
+    ],
+    "reuse21": "132",
+    "reuse21Hash": "0502de7ed66025720690499750e5a9ee61584146b8f62c50a30750368f959a04"
   },
   {
     "num": "323",
@@ -3962,14 +4858,19 @@
   {
     "num": "326",
     "title": "ひかりにあゆめよ",
-    "tune": "",
-    "verses": null,
+    "tune": "WARWICK",
+    "verses": 5,
     "old": "21対応候補 502",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 356–356頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-326"
+    "sourceId": "H1954-326",
+    "related21": [
+      "502"
+    ],
+    "reuse21": "502",
+    "reuse21Hash": "25fd313f134ddb35b36650f4dbc5523b911c6409d4a79cd1f62f5288c7d500b3"
   },
   {
     "num": "327",
@@ -4034,38 +4935,54 @@
   {
     "num": "332",
     "title": "主はいのちを",
-    "tune": "",
-    "verses": null,
+    "tune": "SACRIFICE",
+    "verses": 3,
     "old": "21対応候補 513",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 362–362頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-332"
+    "sourceId": "H1954-332",
+    "related21": [
+      "513"
+    ],
+    "reuse21": "513",
+    "reuse21Hash": "717ddb3be069a7f031f2fe763e06d7af179ae8c5f1d21e715708a7b3771d2b85"
   },
   {
     "num": "333",
     "title": "主よわれをば",
-    "tune": "",
-    "verses": null,
+    "tune": "LEOMINSTER",
+    "verses": 4,
     "old": "21対応候補 529",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 363–363頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "信仰の生活",
-    "sourceId": "H1954-333"
+    "sourceId": "H1954-333",
+    "related21": [
+      "529"
+    ],
+    "reuse21": "529",
+    "reuse21Hash": "652951fb9ed217fa9c445d0e85182d16ab7fd7033ac8f87f165721a7f66462fa"
   },
   {
     "num": "334",
     "title": "いつわりのよに",
-    "tune": "",
-    "verses": null,
+    "tune": "VALET WILL ICH DIR GEBEN (ST. THEODULPH)",
+    "verses": 4,
     "old": "21対応候補 309, 571",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 364–364頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-334"
+    "sourceId": "H1954-334",
+    "related21": [
+      "309",
+      "571"
+    ],
+    "reuse21": "571",
+    "reuse21Hash": "bdf0befc5ba7761f1a61c6c6d9e694b6f6111b1d283806db4f5b62fc09631b14"
   },
   {
     "num": "335",
@@ -4106,50 +5023,70 @@
   {
     "num": "338",
     "title": "主よおわりまで",
-    "tune": "",
-    "verses": null,
+    "tune": "ANGEL'S STORY",
+    "verses": 4,
     "old": "21対応候補 510",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 368–368頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-338"
+    "sourceId": "H1954-338",
+    "related21": [
+      "510"
+    ],
+    "reuse21": "510",
+    "reuse21Hash": "bf075b4b03ae6262c9027caeda60205595b784c13001eac3a80de9da921e3738"
   },
   {
     "num": "339",
     "title": "きみなるイエスよ",
-    "tune": "",
-    "verses": null,
+    "tune": "MESSIAH",
+    "verses": 4,
     "old": "21対応候補 512",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 369–369頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-339"
+    "sourceId": "H1954-339",
+    "related21": [
+      "512"
+    ],
+    "reuse21": "512",
+    "reuse21Hash": "bf31262763152c10fe35cbd45ce45653f8248d9b2a1739ff7681e0ff89e31759"
   },
   {
     "num": "340",
     "title": "ただ主をたたえて",
-    "tune": "",
-    "verses": null,
+    "tune": "ALL FOR JESUS",
+    "verses": 4,
     "old": "21対応候補 506",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 370–370頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-340"
+    "sourceId": "H1954-340",
+    "related21": [
+      "506"
+    ],
+    "reuse21": "506",
+    "reuse21Hash": "0af6c7d492ceb1b6ace197c50b367e396ec6d79854771dad54157c1b35dd5da6"
   },
   {
     "num": "341",
     "title": "きよけきこころを",
-    "tune": "",
-    "verses": null,
+    "tune": "HERR JESU CHRIST, DICH",
+    "verses": 5,
     "old": "21対応候補 1",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 371–371頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-341"
+    "sourceId": "H1954-341",
+    "related21": [
+      "1"
+    ],
+    "reuse21": "1",
+    "reuse21Hash": "7c381148d566f614aecee1a6ed151e850bc8adcb6493c183d2680c92b34eb40f"
   },
   {
     "num": "342",
@@ -4178,14 +5115,19 @@
   {
     "num": "344",
     "title": "とらえたまえわがみを",
-    "tune": "",
-    "verses": null,
+    "tune": "HALL",
+    "verses": 4,
     "old": "21対応候補 521",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 374–374頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-344"
+    "sourceId": "H1954-344",
+    "related21": [
+      "521"
+    ],
+    "reuse21": "521",
+    "reuse21Hash": "f85f700d10970ad4a9986fea4cf7f16c731ea3575c9213ed8f6ca1be4c6ebff1"
   },
   {
     "num": "345",
@@ -4202,14 +5144,19 @@
   {
     "num": "346",
     "title": "たえにうるわしや",
-    "tune": "",
-    "verses": null,
+    "tune": "WIE SCHÖN LEUCHTET",
+    "verses": 5,
     "old": "21対応候補 276",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 376–377頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "信仰の生活",
-    "sourceId": "H1954-346"
+    "sourceId": "H1954-346",
+    "related21": [
+      "276"
+    ],
+    "reuse21": "276",
+    "reuse21Hash": "37948a7681d265ad8278848f22fe8e0c840183ed0f71f0b7a79cec10ef3933bc"
   },
   {
     "num": "347",
@@ -4238,14 +5185,19 @@
   {
     "num": "349",
     "title": "うえもなきすくいぬしよ",
-    "tune": "",
-    "verses": null,
+    "tune": "FLEMMING",
+    "verses": 4,
     "old": "21対応候補 217",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 379–379頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-349"
+    "sourceId": "H1954-349",
+    "related21": [
+      "217"
+    ],
+    "reuse21": "217",
+    "reuse21Hash": "36a76d9d6c4b7e74978f855094f19689e4dc28557af40076d464c522ccaaa0b4"
   },
   {
     "num": "350",
@@ -4274,38 +5226,55 @@
   {
     "num": "352",
     "title": "あめなるよろこび",
-    "tune": "",
-    "verses": null,
+    "tune": "BEECHER",
+    "verses": 5,
     "old": "21対応候補 475, 476",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 382–383頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-352"
+    "sourceId": "H1954-352",
+    "related21": [
+      "475",
+      "476"
+    ],
+    "reuse21": "475",
+    "reuse21Hash": "4d846134e7367dc112337eac6718d0725be2e8bd81b17b9c5745b5875902b046"
   },
   {
     "num": "353",
     "title": "いずみとあふるる",
-    "tune": "",
-    "verses": null,
+    "tune": "MARYTON",
+    "verses": 5,
     "old": "21対応候補 477, 505",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 383–383頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "信仰の生活",
-    "sourceId": "H1954-353"
+    "sourceId": "H1954-353",
+    "related21": [
+      "477",
+      "505"
+    ],
+    "reuse21": "505",
+    "reuse21Hash": "bedd3ce7d6f427e9b00944e56dd0c549b3314c498bfa204bb5396c9f50f81fcc"
   },
   {
     "num": "354",
     "title": "かいぬしわが主よ",
-    "tune": "",
-    "verses": null,
+    "tune": "SHEPHERD",
+    "verses": 4,
     "old": "21対応候補 459",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 384–384頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-354"
+    "sourceId": "H1954-354",
+    "related21": [
+      "459"
+    ],
+    "reuse21": "459",
+    "reuse21Hash": "81635e82d689285552039f10cf1e9eb0127d3ffa071b9235bb8cf88db556cfe2"
   },
   {
     "num": "355",
@@ -4346,14 +5315,19 @@
   {
     "num": "358",
     "title": "こころみのよにあれど",
-    "tune": "",
-    "verses": null,
+    "tune": "SLANE",
+    "verses": 4,
     "old": "21対応候補 531",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 388–388頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-358"
+    "sourceId": "H1954-358",
+    "related21": [
+      "531"
+    ],
+    "reuse21": "531",
+    "reuse21Hash": "dba7e3b77695a7feeba881ba0fb0bdcc1e102012b63a9d85f4df656cdd69277b"
   },
   {
     "num": "359",
@@ -4382,14 +5356,19 @@
   {
     "num": "361",
     "title": "主にありてぞ",
-    "tune": "",
-    "verses": null,
+    "tune": "TRENTHAM",
+    "verses": 4,
     "old": "21対応候補 518",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 391–391頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-361"
+    "sourceId": "H1954-361",
+    "related21": [
+      "518"
+    ],
+    "reuse21": "518",
+    "reuse21Hash": "e65647284ef969a3d20212ea5ff6e4e8523747f8b55306e698a36c51544efecd"
   },
   {
     "num": "362",
@@ -4406,14 +5385,19 @@
   {
     "num": "363",
     "title": "わがたまさめて（せつにいのれ）",
-    "tune": "",
-    "verses": null,
+    "tune": "STRAF MICH NICHT",
+    "verses": 4,
     "old": "21対応候補 440",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 393–393頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "信仰の生活",
-    "sourceId": "H1954-363"
+    "sourceId": "H1954-363",
+    "related21": [
+      "440"
+    ],
+    "reuse21": "440",
+    "reuse21Hash": "f87938f35dc128cef54aeb9b615ee1ebe90853796f1247eb9430e8270fc988b1"
   },
   {
     "num": "364",
@@ -4430,14 +5414,19 @@
   {
     "num": "365",
     "title": "わが主イエスよ（あいのみてに）",
-    "tune": "",
-    "verses": null,
+    "tune": "JEWETT",
+    "verses": 3,
     "old": "21対応候補 504",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 395–395頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-365"
+    "sourceId": "H1954-365",
+    "related21": [
+      "504"
+    ],
+    "reuse21": "504",
+    "reuse21Hash": "44d2797993cbc239a3379e2a82f5d0e72c8bd75e8bf4f90f2f0b6afc98bae211"
   },
   {
     "num": "366",
@@ -4454,14 +5443,19 @@
   {
     "num": "367",
     "title": "たくみのわざをば",
-    "tune": "",
-    "verses": null,
+    "tune": "BEECHER",
+    "verses": 3,
     "old": "21対応候補 475",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 397–397頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-367"
+    "sourceId": "H1954-367",
+    "related21": [
+      "475"
+    ],
+    "reuse21": "475",
+    "reuse21Hash": "4d846134e7367dc112337eac6718d0725be2e8bd81b17b9c5745b5875902b046"
   },
   {
     "num": "368",
@@ -4478,14 +5472,20 @@
   {
     "num": "369",
     "title": "はたらきびとに",
-    "tune": "",
-    "verses": null,
+    "tune": "LANCASHIRE (Smart)",
+    "verses": 4,
     "old": "21対応候補 326",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 399–399頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-369"
+    "sourceId": "H1954-369",
+    "related21": [
+      "326"
+    ],
+    "reuse21": "326",
+    "reuse21Hash": "cab70fcf53bb3ebce57f1458bfc199a5a26a01981db695b1e827eec030cae138",
+    "reuseNote": "試作譜より全音低い調です。"
   },
   {
     "num": "370",
@@ -4562,14 +5562,19 @@
   {
     "num": "376",
     "title": "せいぎのきみなる",
-    "tune": "",
-    "verses": null,
+    "tune": "ALL SAINTS NEW",
+    "verses": 4,
     "old": "21対応候補 535",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 406–406頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-376"
+    "sourceId": "H1954-376",
+    "related21": [
+      "535"
+    ],
+    "reuse21": "535",
+    "reuse21Hash": "a0efffc1b85cac1ce9d255c35858a7de2195c2f8d9f749a597bbc7797542eb34"
   },
   {
     "num": "377",
@@ -4670,14 +5675,19 @@
   {
     "num": "385",
     "title": "うたがいまよいの",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. ASAPH",
+    "verses": 4,
     "old": "21対応候補 411",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 415–415頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "信仰の生活",
-    "sourceId": "H1954-385"
+    "sourceId": "H1954-385",
+    "related21": [
+      "411"
+    ],
+    "reuse21": "411",
+    "reuse21Hash": "f89bc49df4cba71f385d8e37a200063b45f1ebd0b0adceb95f1903036e57f0be"
   },
   {
     "num": "386",
@@ -4742,38 +5752,53 @@
   {
     "num": "391",
     "title": "ナルドのつぼ",
-    "tune": "",
-    "verses": null,
+    "tune": "LOVE’S OFFERING",
+    "verses": 4,
     "old": "21対応候補 567",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 421–421頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-391"
+    "sourceId": "H1954-391",
+    "related21": [
+      "567"
+    ],
+    "reuse21": "567",
+    "reuse21Hash": "0b9073acbaa8106c9f1e85ef6bf9a6b793fd1b7e8a63d22968fcd62132359ad6"
   },
   {
     "num": "392",
     "title": "かみのみこえは",
-    "tune": "",
-    "verses": null,
+    "tune": "MEIRIONYDD",
+    "verses": 4,
     "old": "21対応候補 519",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 422–422頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-392"
+    "sourceId": "H1954-392",
+    "related21": [
+      "519"
+    ],
+    "reuse21": "519",
+    "reuse21Hash": "7e119524f4474b7b51dd292c66f62c840d70e0cf29f44bf11734d65fad0f0d2c"
   },
   {
     "num": "393",
     "title": "かみのひかりは",
-    "tune": "",
-    "verses": null,
+    "tune": "GREENLAND (Jacob)",
+    "verses": 4,
     "old": "21対応候補 573",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 423–423頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "信仰の生活",
-    "sourceId": "H1954-393"
+    "sourceId": "H1954-393",
+    "related21": [
+      "573"
+    ],
+    "reuse21": "573",
+    "reuse21Hash": "d2cdbcc9446068a8d7ac3fedbb1990eb123be6bbb1ec03942edfd0f8742cf90e"
   },
   {
     "num": "394",
@@ -4886,38 +5911,54 @@
   {
     "num": "403",
     "title": "かみによりて",
-    "tune": "",
-    "verses": null,
+    "tune": "DENNIS",
+    "verses": 5,
     "old": "21対応候補 540",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 433–433頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-403"
+    "sourceId": "H1954-403",
+    "related21": [
+      "540"
+    ],
+    "reuse21": "540",
+    "reuse21Hash": "a2cea87a07b1342b4183dd2e0f55b25dc9bfafa8121a6c9e7fef0a8e5bb1ed55"
   },
   {
     "num": "404",
     "title": "やまじこえて",
-    "tune": "",
-    "verses": null,
+    "tune": "GOLDEN HILL",
+    "verses": 6,
     "old": "21対応候補 466",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 434–434頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-404"
+    "sourceId": "H1954-404",
+    "related21": [
+      "466"
+    ],
+    "reuse21": "466",
+    "reuse21Hash": "c7946e3d0a290ab26e3d10ed89290c04c0655265ebeb2ee82968d02ef6df3e5d"
   },
   {
     "num": "405",
     "title": "かみともにいまして",
-    "tune": "",
-    "verses": null,
+    "tune": "RANKIN",
+    "verses": 3,
     "old": "21対応候補 465, 541",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 435–435頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-405"
+    "sourceId": "H1954-405",
+    "related21": [
+      "465",
+      "541"
+    ],
+    "reuse21": "465",
+    "reuse21Hash": "ce84304b9478ccf55cbfc01c5516c037a555283eea1f608e6533e090eab7356d"
   },
   {
     "num": "406",
@@ -4982,14 +6023,20 @@
   {
     "num": "411",
     "title": "すべしらすかみよ",
-    "tune": "",
-    "verses": null,
+    "tune": "LOUVAN",
+    "verses": 5,
     "old": "21対応候補 367, 382",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 441–441頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-411"
+    "sourceId": "H1954-411",
+    "related21": [
+      "367",
+      "382"
+    ],
+    "reuse21": "382",
+    "reuse21Hash": "37ae594c6c723b9ab1468ad4a0366b342550c15360bd50f7745ebd24ab58253d"
   },
   {
     "num": "412",
@@ -5006,14 +6053,19 @@
   {
     "num": "413",
     "title": "ちちのみかみよ（このとしも）",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. IGNATIUS",
+    "verses": 4,
     "old": "21対応候補 132",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 443–443頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-413"
+    "sourceId": "H1954-413",
+    "related21": [
+      "132"
+    ],
+    "reuse21": "132",
+    "reuse21Hash": "0502de7ed66025720690499750e5a9ee61584146b8f62c50a30750368f959a04"
   },
   {
     "num": "414",
@@ -5078,50 +6130,71 @@
   {
     "num": "419",
     "title": "主イエスにありては",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. PETER",
+    "verses": 4,
     "old": "21対応候補 94, 560",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 449–449頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-419"
+    "sourceId": "H1954-419",
+    "related21": [
+      "94",
+      "560"
+    ],
+    "reuse21": "560",
+    "reuse21Hash": "dcfd6c7046d63bba5797ea16489891a6a970916442ce7185de633e7b59340e38"
   },
   {
     "num": "420",
     "title": "せかいのおさなる",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. AGNES",
+    "verses": 5,
     "old": "21対応候補 561",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 450–450頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "信仰の生活",
-    "sourceId": "H1954-420"
+    "sourceId": "H1954-420",
+    "related21": [
+      "561"
+    ],
+    "reuse21": "561",
+    "reuse21Hash": "e74e6f804e4c55725dcc50d1491e771a878d86847f79765fbacd0761f3d294e1"
   },
   {
     "num": "421",
     "title": "みかみのみむねは（げにもひろく）",
-    "tune": "",
-    "verses": null,
+    "tune": "BETHLEHEM",
+    "verses": 4,
     "old": "21対応候補 225",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 451–451頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-421"
+    "sourceId": "H1954-421",
+    "related21": [
+      "225"
+    ],
+    "reuse21": "225",
+    "reuse21Hash": "273cf557a26fab4dd94bfc060433cf858e433621cf393705d315ee3d2ea019d8"
   },
   {
     "num": "422",
     "title": "われらたがやし",
-    "tune": "",
-    "verses": null,
+    "tune": "WIR PFLÜGEN",
+    "verses": 3,
     "old": "21対応候補 386",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 452–452頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-422"
+    "sourceId": "H1954-422",
+    "related21": [
+      "386"
+    ],
+    "reuse21": "386",
+    "reuse21Hash": "85b11556180c68eddf42ff1b2e75a1a3523b9a3a92dc0c5521195f358b8e376b"
   },
   {
     "num": "423",
@@ -5150,14 +6223,20 @@
   {
     "num": "425",
     "title": "ほめまつれ",
-    "tune": "",
-    "verses": null,
+    "tune": "SLANE",
+    "verses": 2,
     "old": "21対応候補 388, 531",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 455–455頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-425"
+    "sourceId": "H1954-425",
+    "related21": [
+      "388",
+      "531"
+    ],
+    "reuse21": "531",
+    "reuse21Hash": "dba7e3b77695a7feeba881ba0fb0bdcc1e102012b63a9d85f4df656cdd69277b"
   },
   {
     "num": "426",
@@ -5186,38 +6265,54 @@
   {
     "num": "428",
     "title": "またきあいたまうかみよ",
-    "tune": "",
-    "verses": null,
+    "tune": "O PERFECT LOVE",
+    "verses": 3,
     "old": "21対応候補 102",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 458–458頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-428"
+    "sourceId": "H1954-428",
+    "related21": [
+      "102"
+    ],
+    "reuse21": "102",
+    "reuse21Hash": "7efc4b89af6b7bdffe7b1249633b94be8dfc935db6357a008bd587c8c7a07724"
   },
   {
     "num": "429",
     "title": "あいのみかみよ",
-    "tune": "",
-    "verses": null,
+    "tune": "AURELIA",
+    "verses": 3,
     "old": "21対応候補 101, 390",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 459–459頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-429"
+    "sourceId": "H1954-429",
+    "related21": [
+      "101",
+      "390"
+    ],
+    "reuse21": "101",
+    "reuse21Hash": "f205cd899520754a0010515809924f9ed8558e83c24704810355c47f79515b88"
   },
   {
     "num": "430",
     "title": "いもせをちぎる",
-    "tune": "",
-    "verses": null,
+    "tune": "HOME",
+    "verses": 4,
     "old": "21対応候補 404",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 460–460頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-430"
+    "sourceId": "H1954-430",
+    "related21": [
+      "404"
+    ],
+    "reuse21": "404",
+    "reuse21Hash": "8e0f28affe068a06bb7a2c27f79a6b8c13a8cd3d5276ccd6f6e0d9ee8f79baff"
   },
   {
     "num": "431",
@@ -5258,14 +6353,19 @@
   {
     "num": "434",
     "title": "みかみをちちと",
-    "tune": "",
-    "verses": null,
+    "tune": "ALETTA",
+    "verses": 4,
     "old": "21対応候補 220",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 464–465頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-434"
+    "sourceId": "H1954-434",
+    "related21": [
+      "220"
+    ],
+    "reuse21": "220",
+    "reuse21Hash": "0151f0903170a1b14cb03b68c9349025c67768edaf77a9a2cf27da849fc58843"
   },
   {
     "num": "435",
@@ -5330,14 +6430,19 @@
   {
     "num": "440",
     "title": "みかみのたまいし（こころのたまを）",
-    "tune": "",
-    "verses": null,
+    "tune": "FAREWELL",
+    "verses": 3,
     "old": "21対応候補 556",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 470–471頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-440"
+    "sourceId": "H1954-440",
+    "related21": [
+      "556"
+    ],
+    "reuse21": "556",
+    "reuse21Hash": "0d2c9f70d8873b424710ce647bbe9551e8aa75713f2f6241cdf1402fb4b5f89e"
   },
   {
     "num": "441",
@@ -5426,38 +6531,54 @@
   {
     "num": "448",
     "title": "みめぐみをみにうくれば",
-    "tune": "",
-    "verses": null,
+    "tune": "TRUE-HEARTED",
+    "verses": 3,
     "old": "21対応候補 536",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 479–479頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-448"
+    "sourceId": "H1954-448",
+    "related21": [
+      "536"
+    ],
+    "reuse21": "536",
+    "reuse21Hash": "18bb5be849560b19626d1490ce7e1d96dd6c8dbb4da6ae45be5c7f0e3959387e",
+    "reuseNote": "試作譜と旋律が9音異なります。"
   },
   {
     "num": "449",
     "title": "あめつちの主なる",
-    "tune": "",
-    "verses": null,
+    "tune": "BULLINGER",
+    "verses": 5,
     "old": "21対応候補 514",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 480–481頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-449"
+    "sourceId": "H1954-449",
+    "related21": [
+      "514"
+    ],
+    "reuse21": "514",
+    "reuse21Hash": "3427f2d9ec3512fe2cee9ae53e1c7dd2df95e0eb93ef86ce067be758b61033ea"
   },
   {
     "num": "450",
     "title": "わかきひのみちを",
-    "tune": "",
-    "verses": null,
+    "tune": "LAMBETH",
+    "verses": 5,
     "old": "21対応候補 552",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 481–481頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "信仰の生活",
-    "sourceId": "H1954-450"
+    "sourceId": "H1954-450",
+    "related21": [
+      "552"
+    ],
+    "reuse21": "552",
+    "reuse21Hash": "54af97d16bcaeac29008d16ff7afe2e13b07b43f239cb7ef46a7855bac6c74b3"
   },
   {
     "num": "451",
@@ -5474,26 +6595,36 @@
   {
     "num": "452",
     "title": "ただしくきよくあらまし",
-    "tune": "",
-    "verses": null,
+    "tune": "PEEK",
+    "verses": 3,
     "old": "21対応候補 520",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 483–483頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "信仰の生活",
-    "sourceId": "H1954-452"
+    "sourceId": "H1954-452",
+    "related21": [
+      "520"
+    ],
+    "reuse21": "520",
+    "reuse21Hash": "e318c1155f287e8f92e527072a776667cacf6d0c586bd469a088c885370d0348"
   },
   {
     "num": "453",
     "title": "きけやあいのことばを",
-    "tune": "",
-    "verses": null,
+    "tune": "MESSAGE",
+    "verses": 3,
     "old": "21対応候補 403",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 484–484頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "信仰の生活",
-    "sourceId": "H1954-453"
+    "sourceId": "H1954-453",
+    "related21": [
+      "403"
+    ],
+    "reuse21": "403",
+    "reuse21Hash": "efba913b212a80e3efa030a1fd5e68c86795eb47e2aab0c5762a8708c9d7892e"
   },
   {
     "num": "454",
@@ -5582,14 +6713,19 @@
   {
     "num": "461",
     "title": "主われをあいす",
-    "tune": "",
-    "verses": null,
+    "tune": "JESUS LOVES ME",
+    "verses": 4,
     "old": "21対応候補 484",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 492–492頁／構造暫定",
     "category": "信仰の生活",
-    "sourceId": "H1954-461"
+    "sourceId": "H1954-461",
+    "related21": [
+      "484"
+    ],
+    "reuse21": "484",
+    "reuse21Hash": "2d384a51257c93e872c36f4dbb74f5a50f900e8cf20bfbbda9458f406048053c"
   },
   {
     "num": "462",
@@ -5774,26 +6910,36 @@
   {
     "num": "477",
     "title": "イエスきみにありて",
-    "tune": "",
-    "verses": null,
+    "tune": "REST",
+    "verses": 5,
     "old": "21対応候補 108",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 508–508頁／構造暫定",
     "category": "永生",
-    "sourceId": "H1954-477"
+    "sourceId": "H1954-477",
+    "related21": [
+      "108"
+    ],
+    "reuse21": "108",
+    "reuse21Hash": "560f92ff3559eff58dc39a5e9d08de52e74e926a3c810b44638aecd88f8ed311"
   },
   {
     "num": "478",
     "title": "うみゆくとも",
-    "tune": "",
-    "verses": null,
+    "tune": "GOLDEN HILL",
+    "verses": 5,
     "old": "21対応候補 466",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 509–509頁／構造暫定",
     "category": "永生",
-    "sourceId": "H1954-478"
+    "sourceId": "H1954-478",
+    "related21": [
+      "466"
+    ],
+    "reuse21": "466",
+    "reuse21Hash": "c7946e3d0a290ab26e3d10ed89290c04c0655265ebeb2ee82968d02ef6df3e5d"
   },
   {
     "num": "479A",
@@ -5834,14 +6980,19 @@
   {
     "num": "481",
     "title": "さかえにかがやく（みくらをめぐりて）",
-    "tune": "",
-    "verses": null,
+    "tune": "GREAT WHITE HOST",
+    "verses": 4,
     "old": "21対応候補 574",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 513–513頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "永生",
-    "sourceId": "H1954-481"
+    "sourceId": "H1954-481",
+    "related21": [
+      "574"
+    ],
+    "reuse21": "574",
+    "reuse21Hash": "97c5ce12548ab5961c570bfdc3acd0762ea47a63bbda6c3f86a7f11a3d275849"
   },
   {
     "num": "482",
@@ -5918,14 +7069,19 @@
   {
     "num": "488",
     "title": "はるかにあおぎみる",
-    "tune": "",
-    "verses": null,
+    "tune": "SWEET BY-AND-BY",
+    "verses": 3,
     "old": "21対応候補 111",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 520–520頁／構造暫定",
     "category": "永生",
-    "sourceId": "H1954-488"
+    "sourceId": "H1954-488",
+    "related21": [
+      "111"
+    ],
+    "reuse21": "111",
+    "reuse21Hash": "3ee7564d6143d719b7960ed16ae66867cd79606c82cdd4b2d9f68739c10b4645"
   },
   {
     "num": "489",
@@ -5990,14 +7146,19 @@
   {
     "num": "494",
     "title": "わがゆくみち",
-    "tune": "",
-    "verses": null,
+    "tune": "PROVIDENCE",
+    "verses": 3,
     "old": "21対応候補 463",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 526–526頁／構造暫定",
     "category": "その他",
-    "sourceId": "H1954-494"
+    "sourceId": "H1954-494",
+    "related21": [
+      "463"
+    ],
+    "reuse21": "463",
+    "reuse21Hash": "00ae537fbbe8232f4604fbcf30796dc5c837ec268b245a309bd1e2494d269bb7"
   },
   {
     "num": "495",
@@ -6050,14 +7211,19 @@
   {
     "num": "499",
     "title": "みたまよくだりて（むかしのごとく）",
-    "tune": "",
-    "verses": null,
+    "tune": "PARACLETE",
+    "verses": 4,
     "old": "21対応候補 343",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 533–533頁／構造暫定",
     "category": "その他",
-    "sourceId": "H1954-499"
+    "sourceId": "H1954-499",
+    "related21": [
+      "343"
+    ],
+    "reuse21": "343",
+    "reuse21Hash": "5c80b463ea23fdb134b1ebee5690fa445c6fcf10fd55b673b7db7a41b92309e8"
   },
   {
     "num": "500",
@@ -6086,14 +7252,19 @@
   {
     "num": "502",
     "title": "いともかしこし",
-    "tune": "",
-    "verses": null,
+    "tune": "TELL THE STORY (HANKEY)",
+    "verses": 3,
     "old": "21対応候補 402",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 536–536頁／構造暫定",
     "category": "その他",
-    "sourceId": "H1954-502"
+    "sourceId": "H1954-502",
+    "related21": [
+      "402"
+    ],
+    "reuse21": "402",
+    "reuse21Hash": "9800ad5d505b84022f9b8e757601bb6af27f552180110b8d407f3f94e24703d7"
   },
   {
     "num": "503",
@@ -6242,14 +7413,19 @@
   {
     "num": "515",
     "title": "十字架のちに",
-    "tune": "",
-    "verses": null,
+    "tune": "WELCOME VOICE",
+    "verses": 4,
     "old": "21対応候補 436",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 549–549頁／構造暫定",
     "category": "その他",
-    "sourceId": "H1954-515"
+    "sourceId": "H1954-515",
+    "related21": [
+      "436"
+    ],
+    "reuse21": "436",
+    "reuse21Hash": "3156d90fcf06ea8760060b0b08b702d199502d839b920c4b339d9deaf2530d6e"
   },
   {
     "num": "516",
@@ -6470,14 +7646,19 @@
   {
     "num": "534",
     "title": "ほむべきかな",
-    "tune": "",
-    "verses": null,
+    "tune": "PHILIPPS",
+    "verses": 3,
     "old": "21対応候補 464",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 569–569頁／構造暫定",
     "category": "その他",
-    "sourceId": "H1954-534"
+    "sourceId": "H1954-534",
+    "related21": [
+      "464"
+    ],
+    "reuse21": "464",
+    "reuse21Hash": "63f84b0639e62bb9d160adf3d0e24f57b4ce4861897c72a0217ed61ed07ad2cb"
   },
   {
     "num": "535",
@@ -6494,14 +7675,19 @@
   {
     "num": "536",
     "title": "むくいをのぞまで",
-    "tune": "",
-    "verses": null,
+    "tune": "OFFERINGS",
+    "verses": 2,
     "old": "21対応候補 566",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 571–571頁／構造暫定",
     "category": "その他",
-    "sourceId": "H1954-536"
+    "sourceId": "H1954-536",
+    "related21": [
+      "566"
+    ],
+    "reuse21": "566",
+    "reuse21Hash": "aa2c8d8c5274c063a0db35fc08d3a25fa1a1a12873c39a5a9b3b9644ffcc5d3b"
   },
   {
     "num": "537",
@@ -6530,14 +7716,20 @@
   {
     "num": "539",
     "title": "あめつちこぞりて",
-    "tune": "",
-    "verses": null,
+    "tune": "OLD HUNDREDTH",
+    "verses": 1,
     "old": "21対応候補 24, 148",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 574–574頁／構造暫定",
     "category": "頌栄",
-    "sourceId": "H1954-539"
+    "sourceId": "H1954-539",
+    "related21": [
+      "24",
+      "148"
+    ],
+    "reuse21": "24",
+    "reuse21Hash": "6f4f6c273c4e4bc96f7e03141244ef16df481fb3c28fbd70c98e4b3f5b04ec44"
   },
   {
     "num": "540",
@@ -6554,14 +7746,19 @@
   {
     "num": "541",
     "title": "ちちみこみたまの（おおみかみに）",
-    "tune": "",
-    "verses": null,
+    "tune": "ORTONVILLE",
+    "verses": 1,
     "old": "21対応候補 27",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 575–575頁／構造暫定",
     "category": "頌栄",
-    "sourceId": "H1954-541"
+    "sourceId": "H1954-541",
+    "related21": [
+      "27"
+    ],
+    "reuse21": "27",
+    "reuse21Hash": "78511247477de43202ec31a888c632c7f2da6523ea5a1ffcfd66ec731583fdf1"
   },
   {
     "num": "542",
@@ -6578,38 +7775,53 @@
   {
     "num": "543",
     "title": "主イエスのめぐみよ",
-    "tune": "",
-    "verses": null,
+    "tune": "AZMON",
+    "verses": 1,
     "old": "21対応候補 4",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 576–576頁／構造暫定",
     "category": "頌栄",
-    "sourceId": "H1954-543"
+    "sourceId": "H1954-543",
+    "related21": [
+      "4"
+    ],
+    "reuse21": "4",
+    "reuse21Hash": "a1bb5a9d6777c521fed2d81a6e6da39f59cdcc232d014a96467662a2d45aa428"
   },
   {
     "num": "544",
     "title": "あまつみたみも",
-    "tune": "",
-    "verses": null,
+    "tune": "HENDON",
+    "verses": 1,
     "old": "21対応候補 29",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 576–576頁／構造暫定",
     "category": "頌栄",
-    "sourceId": "H1954-544"
+    "sourceId": "H1954-544",
+    "related21": [
+      "29"
+    ],
+    "reuse21": "29",
+    "reuse21Hash": "fcef77c87930c11db99f6d89a8157cffc94e532c17c73bfe97eaec582ca549db"
   },
   {
     "num": "545-T1",
     "title": "ちちのみかみに",
-    "tune": "",
-    "verses": null,
+    "tune": "GLORIA PATRI",
+    "verses": 1,
     "old": "",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 577–577頁／構造暫定",
     "category": "讃詠",
-    "sourceId": "H1954-545-T1"
+    "sourceId": "H1954-545-T1",
+    "related21": [
+      "28"
+    ],
+    "reuse21": "28",
+    "reuse21Hash": "d415ce1025a8149673c7ca6948d5e898684973026ac207abaf6b994f0fc695b7"
   },
   {
     "num": "545-T2",
@@ -6626,50 +7838,71 @@
   {
     "num": "546",
     "title": "せいなるかな",
-    "tune": "",
-    "verses": null,
+    "tune": "ZUM SANCTUS",
+    "verses": 1,
     "old": "21対応候補 83",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 578–578頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "讃詠",
-    "sourceId": "H1954-546"
+    "sourceId": "H1954-546",
+    "related21": [
+      "83"
+    ],
+    "reuse21": "83",
+    "reuse21Hash": "88fc49ddd26475e400b8262befafbdae25027c4832a2e10d6baa23ef86e3efc9"
   },
   {
     "num": "547",
     "title": "いまささぐる",
-    "tune": "",
-    "verses": null,
+    "tune": "OFFERING RESPONSE",
+    "verses": 1,
     "old": "21対応候補 65-1",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 579–579頁／構造暫定",
     "category": "讃詠",
-    "sourceId": "H1954-547"
+    "sourceId": "H1954-547",
+    "related21": [
+      "65-1"
+    ],
+    "reuse21": "65-1",
+    "reuse21Hash": "9dfc1767586c53dbaadeabd76b307da829301903c4930a0e336a26a0f4bf27b4"
   },
   {
     "num": "548",
     "title": "ささげまつる",
-    "tune": "",
-    "verses": null,
+    "tune": "WINDERMERE",
+    "verses": 2,
     "old": "21対応候補 65-2",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 579–579頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
     "category": "讃詠",
-    "sourceId": "H1954-548"
+    "sourceId": "H1954-548",
+    "related21": [
+      "65-2"
+    ],
+    "reuse21": "65-2",
+    "reuse21Hash": "ecce93c2a275f5eb426a3fc24822719794f70e3bd2b8198e5fac6c665a369040"
   },
   {
     "num": "549-T1",
     "title": "主はそのきよきみやに",
-    "tune": "",
-    "verses": null,
+    "tune": "OPENING SENTENCES",
+    "verses": 1,
     "old": "",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 580–580頁／構造暫定",
     "category": "讃詠",
-    "sourceId": "H1954-549-T1"
+    "sourceId": "H1954-549-T1",
+    "related21": [
+      "138"
+    ],
+    "reuse21": "138",
+    "reuse21Hash": "b3941fcf0264edb707f93b9f02189ddcbe1a94470cc16001c948a4f021beb778",
+    "reuseNote": "7つの招詞から選んで1回演奏する設定です。"
   },
   {
     "num": "549-T2",
@@ -6866,14 +8099,20 @@
   {
     "num": "560",
     "title": "主よいまこそみことばのままに",
-    "tune": "",
-    "verses": null,
+    "tune": "NUNC DIMITTIS",
+    "verses": 1,
     "old": "21対応候補 181",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 591–591頁／構造暫定",
     "category": "讃詠",
-    "sourceId": "H1954-560"
+    "sourceId": "H1954-560",
+    "related21": [
+      "181"
+    ],
+    "reuse21": "181",
+    "reuse21Hash": "e4112c69c2ad5752a8c7d4b169b62a2863909bd5e6f1f7939809ed71be29e4f0",
+    "reuseNote": "詠唱用です。演奏回数は仮に1回です。"
   },
   {
     "num": "561",
@@ -6890,14 +8129,20 @@
   {
     "num": "562",
     "title": "いとたかきところには",
-    "tune": "",
-    "verses": null,
+    "tune": "GLORIA IN EXCELSIS",
+    "verses": 1,
     "old": "21対応候補 36",
     "status": "pending",
     "cr": "",
     "sourceNote": "原譜PDF 593–593頁／構造暫定",
     "category": "讃詠",
-    "sourceId": "H1954-562"
+    "sourceId": "H1954-562",
+    "related21": [
+      "36"
+    ],
+    "reuse21": "36",
+    "reuse21Hash": "974c925e946736f613af28b25ae6ee6284cda8cd78d26505c145014a1bba5080",
+    "reuseNote": "唱句をまとめて1回演奏する設定です。"
   },
   {
     "num": "563",
