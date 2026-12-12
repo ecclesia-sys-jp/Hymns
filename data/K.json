@@ -16,17 +16,16 @@
     "num": "2",
     "title": "きょうはひかりが",
     "old": "21 205",
-    "tune": "",
+    "tune": "ALL SAINTS / INNOCENTS",
     "verses": 5,
-    "status": "pending",
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "小ガイドの伴奏利用案内に基づく21版参考伴奏・実音源逐音照合未実施",
+    "sourceNote": "歴史的原旋律PDの調査に基づく伴奏（v1.5・管理者試聴確認、歌詞・既存編曲は別）",
     "scorePdfPage": 7,
     "indexPdfPage": 4,
     "related21": [
       "205"
-    ],
-    "reuse21": "205"
+    ]
   },
   {
     "num": "3",
@@ -100,11 +99,11 @@
     "num": "8",
     "title": "みんなでたたえましょう",
     "old": "",
-    "tune": "",
-    "verses": null,
-    "status": "pending",
+    "tune": "BONNER / Praise Him, All Ye Little Children",
+    "verses": 2,
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "対照表に記載なし",
+    "sourceNote": "歴史的原旋律PDの調査に基づく伴奏（v1.5・管理者試聴確認、歌詞・既存編曲は別）",
     "scorePdfPage": 13,
     "indexPdfPage": 5,
     "related21": []
@@ -152,17 +151,16 @@
     "num": "12",
     "title": "せいなるせいなる",
     "old": "21 351",
-    "tune": "",
+    "tune": "NICAEA",
     "verses": 4,
-    "status": "pending",
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "小ガイドの伴奏利用案内に基づく21版参考伴奏・実音源逐音照合未実施",
+    "sourceNote": "歴史的原旋律PDの調査に基づく伴奏（v1.5・管理者試聴確認、歌詞・既存編曲は別）",
     "scorePdfPage": 17,
     "indexPdfPage": 4,
     "related21": [
       "351"
-    ],
-    "reuse21": "351"
+    ]
   },
   {
     "num": "13",
@@ -307,11 +305,11 @@
     "num": "23",
     "title": "あのよる しゅイェスが",
     "old": "21 304／432",
-    "tune": "",
-    "verses": null,
-    "status": "pending",
+    "tune": "KINGSFOLD",
+    "verses": 3,
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "複数の旋律候補（曲のみ）・版照合待ち",
+    "sourceNote": "歴史的原旋律PDの調査に基づく伴奏（v1.5・管理者試聴確認、歌詞・既存編曲は別）",
     "scorePdfPage": 30,
     "indexPdfPage": 3,
     "related21": [
@@ -353,17 +351,16 @@
     "num": "25",
     "title": "たたえよ、しゅのたみ",
     "old": "21 24",
-    "tune": "",
+    "tune": "OLD 100TH",
     "verses": 1,
-    "status": "pending",
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "小ガイドの伴奏利用案内に基づく21版参考伴奏・実音源逐音照合未実施",
+    "sourceNote": "歴史的原旋律PDの調査に基づく伴奏（v1.5・管理者試聴確認、歌詞・既存編曲は別）",
     "scorePdfPage": 32,
     "indexPdfPage": 4,
     "related21": [
       "24"
-    ],
-    "reuse21": "24"
+    ]
   },
   {
     "num": "26",
@@ -457,16 +454,17 @@
     "num": "31",
     "title": "しゅよ、おいでください",
     "old": "21 43-3",
-    "tune": "",
-    "verses": null,
+    "tune": "KUM BA YAH",
+    "verses": 4,
     "status": "pending",
     "cr": "",
-    "sourceNote": "共通曲だが易しい伴奏一覧外・原譜と音源の照合待ち",
+    "sourceNote": "21版参考伴奏（既存公開承認済み音源を参照、2026-12-12試聴確認）",
     "scorePdfPage": 38,
     "indexPdfPage": 4,
     "related21": [
       "43-3"
-    ]
+    ],
+    "reuse21": "43-3"
   },
   {
     "num": "32",
@@ -613,17 +611,16 @@
     "num": "41",
     "title": "ハレルヤ、うたえ",
     "old": "21 172",
-    "tune": "",
+    "tune": "GENEVAN 150",
     "verses": 2,
-    "status": "pending",
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "小ガイドの伴奏利用案内に基づく21版参考伴奏・実音源逐音照合未実施",
+    "sourceNote": "歴史的原旋律PDの調査に基づく伴奏（v1.5・管理者試聴確認、歌詞・既存編曲は別）",
     "scorePdfPage": 49,
     "indexPdfPage": 5,
     "related21": [
       "172"
-    ],
-    "reuse21": "172"
+    ]
   },
   {
     "num": "42",
@@ -984,17 +981,16 @@
     "num": "67",
     "title": "ひつじかいむれを",
     "old": "21 251",
-    "tune": "",
+    "tune": "WINCHESTER OLD",
     "verses": 6,
-    "status": "pending",
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "小ガイドの伴奏利用案内に基づく21版参考伴奏・実音源逐音照合未実施",
+    "sourceNote": "歴史的原旋律PDの調査に基づく伴奏（v1.5・管理者試聴確認、歌詞・既存編曲は別）",
     "scorePdfPage": 78,
     "indexPdfPage": 5,
     "related21": [
       "251"
-    ],
-    "reuse21": "251"
+    ]
   },
   {
     "num": "68",
@@ -1029,11 +1025,11 @@
     "num": "70",
     "title": "いざうたえ、いざいわえ",
     "old": "21 260",
-    "tune": "",
-    "verses": null,
-    "status": "pending",
+    "tune": "SICILIAN MARINERS",
+    "verses": 3,
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "共通曲だが易しい伴奏一覧外・原譜と音源の照合待ち",
+    "sourceNote": "歴史的原旋律PDの調査に基づく伴奏（v1.5・管理者試聴確認、歌詞・既存編曲は別）",
     "scorePdfPage": 82,
     "indexPdfPage": 3,
     "related21": [
@@ -1060,11 +1056,11 @@
     "num": "72",
     "title": "まきびとひつじを",
     "old": "21 258",
-    "tune": "",
-    "verses": null,
-    "status": "pending",
+    "tune": "THE FIRST NOWELL",
+    "verses": 5,
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "共通曲だが易しい伴奏一覧外・原譜と音源の照合待ち",
+    "sourceNote": "歴史的原旋律PDの調査に基づく伴奏（v1.5・管理者試聴確認、歌詞・既存編曲は別）",
     "scorePdfPage": 85,
     "indexPdfPage": 5,
     "related21": [
@@ -1075,11 +1071,11 @@
     "num": "73",
     "title": "あらののはてに",
     "old": "21 263",
-    "tune": "",
-    "verses": null,
-    "status": "pending",
+    "tune": "GLORIA / IRIS",
+    "verses": 4,
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "共通曲だが易しい伴奏一覧外・原譜と音源の照合待ち",
+    "sourceNote": "歴史的原旋律PDの調査に基づく伴奏（v1.5・管理者試聴確認、歌詞・既存編曲は別）",
     "scorePdfPage": 87,
     "indexPdfPage": 3,
     "related21": [
@@ -1090,41 +1086,43 @@
     "num": "74",
     "title": "きよしこのよる",
     "old": "21 264",
-    "tune": "",
-    "verses": null,
+    "tune": "STILLE NACHT",
+    "verses": 3,
     "status": "pending",
     "cr": "",
-    "sourceNote": "共通曲だが易しい伴奏一覧外・原譜と音源の照合待ち",
+    "sourceNote": "21版参考伴奏（既存公開承認済み音源を参照、2026-12-12試聴確認）",
     "scorePdfPage": 88,
     "indexPdfPage": 4,
     "related21": [
       "264"
-    ]
+    ],
+    "reuse21": "264"
   },
   {
     "num": "75",
     "title": "きけ、てんしのうた",
     "old": "21 262",
-    "tune": "",
-    "verses": null,
+    "tune": "MENDELSSOHN",
+    "verses": 3,
     "status": "pending",
     "cr": "",
-    "sourceNote": "共通曲だが易しい伴奏一覧外・原譜と音源の照合待ち",
+    "sourceNote": "21版参考伴奏（既存公開承認済み音源を参照、2026-12-12試聴確認）",
     "scorePdfPage": 89,
     "indexPdfPage": 3,
     "related21": [
       "262"
-    ]
+    ],
+    "reuse21": "262"
   },
   {
     "num": "76",
     "title": "もろびとこぞりて",
     "old": "21 261",
-    "tune": "",
-    "verses": null,
-    "status": "pending",
+    "tune": "ANTIOCH",
+    "verses": 4,
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "共通曲だが易しい伴奏一覧外・原譜と音源の照合待ち",
+    "sourceNote": "歴史的原旋律PDの調査に基づく伴奏（v1.5・管理者試聴確認、歌詞・既存編曲は別）",
     "scorePdfPage": 91,
     "indexPdfPage": 5,
     "related21": [
@@ -1208,11 +1206,11 @@
     "num": "82",
     "title": "ダビデのこ、ホサナ",
     "old": "21 307",
-    "tune": "",
-    "verses": null,
-    "status": "pending",
+    "tune": "HOSIANNA",
+    "verses": 1,
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "小ガイドに別調性と明記・保留",
+    "sourceNote": "歴史的原旋律PDの調査に基づく伴奏（v1.5・管理者試聴確認、歌詞・既存編曲は別）",
     "scorePdfPage": 99,
     "indexPdfPage": 4,
     "related21": [
@@ -1305,17 +1303,16 @@
     "num": "89",
     "title": "キリスト・イェスは",
     "old": "21 325",
-    "tune": "",
+    "tune": "EASTER HYMN",
     "verses": 3,
-    "status": "pending",
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "小ガイドの伴奏利用案内に基づく21版参考伴奏・実音源逐音照合未実施",
+    "sourceNote": "歴史的原旋律PDの調査に基づく伴奏（v1.5・管理者試聴確認、歌詞・既存編曲は別）",
     "scorePdfPage": 109,
     "indexPdfPage": 4,
     "related21": [
       "325"
-    ],
-    "reuse21": "325"
+    ]
   },
   {
     "num": "90",
@@ -1435,14 +1432,16 @@
     "num": "98",
     "title": "つきはそらから",
     "old": "",
-    "tune": "",
-    "verses": null,
-    "status": "pending",
+    "tune": "DER MOND IST AUFGEGANGEN",
+    "verses": 3,
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "対照表に記載なし",
+    "sourceNote": "歴史的原旋律PDの調査に基づく伴奏（v1.5・管理者試聴確認、歌詞・既存編曲は別）",
     "scorePdfPage": 122,
     "indexPdfPage": 4,
-    "related21": []
+    "related21": [
+      "216"
+    ]
   },
   {
     "num": "99",
@@ -1721,16 +1720,17 @@
     "num": "119",
     "title": "しゅにしたがうことは",
     "old": "21 507",
-    "tune": "",
-    "verses": null,
+    "tune": "TULLAR",
+    "verses": 3,
     "status": "pending",
     "cr": "",
-    "sourceNote": "共通曲だが易しい伴奏一覧外・原譜と音源の照合待ち",
+    "sourceNote": "21版参考伴奏（既存公開承認済み音源を参照、2026-12-12試聴確認）",
     "scorePdfPage": 149,
     "indexPdfPage": 4,
     "related21": [
       "507"
-    ]
+    ],
+    "reuse21": "507"
   },
   {
     "num": "120",
@@ -1880,17 +1880,16 @@
     "num": "130",
     "title": "いつくしみふかい",
     "old": "21 493",
-    "tune": "",
+    "tune": "CONVERSE / WHAT A FRIEND",
     "verses": 3,
-    "status": "pending",
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "小ガイドの伴奏利用案内に基づく21版参考伴奏・実音源逐音照合未実施",
+    "sourceNote": "歴史的原旋律PDの調査に基づく伴奏（v1.5・管理者試聴確認、歌詞・既存編曲は別）",
     "scorePdfPage": 160,
     "indexPdfPage": 3,
     "related21": [
       "493"
-    ],
-    "reuse21": "493"
+    ]
   },
   {
     "num": "131",
