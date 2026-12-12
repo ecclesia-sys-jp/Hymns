@@ -132,6 +132,8 @@ def build():
     write(out/'midi/index.json',index)
     write(ROOT/'midi/index.json',index) # ローカル確認用。公開は必ず _site を使用。
     # 公開物の内容を版番号に反映し、Service Worker の更新を確実に検出
+    from materials1954 import attach
+    attach(ROOT,out)
     version=hashlib.sha256()
     for p in sorted(out.rglob('*')):
         if p.is_file(): version.update(p.relative_to(out).as_posix().encode());version.update(p.read_bytes())
