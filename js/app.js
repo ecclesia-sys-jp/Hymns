@@ -103,7 +103,7 @@
   }
 
   function isPlayable(h) {
-    return Boolean(h && h.midi && h.approved && (['pd','melody_pd','licensed'].includes(h.status) || (h.book==='K' && h.sharedFrom21)));
+    return Boolean(h && h.midi && h.approved && (['pd','melody_pd','licensed'].includes(h.status) || (['K','1954'].includes(h.book) && h.sharedFrom21 && h.status!=='copyrighted')));
   }
 
   function formatPaddedNum(numStr) { return String(numStr).replace(/^\d+/, n => n.padStart(3, '0')); }
@@ -323,7 +323,7 @@
 
       const isPinned = pinnedNums.includes(h.id);
       // 2行目：Tune名・旧番号（長い場合は「…」で省略）。区分のバッジは操作画面に出す
-      const metaText = [activeBook === "all" ? bookOf(h)?.name : "", h.tune, h.old, h.sharedFrom21 ? '21版参考伴奏' : ''].filter(Boolean).join('　');
+      const metaText = [activeBook === "all" ? bookOf(h)?.name : "", h.sharedFrom21 ? '21版参考伴奏・'+h.sharedFrom21+'番' : '', h.tune, h.sharedFrom21 ? '' : h.old].filter(Boolean).join('　');
 
       li.innerHTML = `
         <div class="hymn-num${h.num.length > 3 ? ' long' : ''}">${escapeHtml(h.num)}</div>
@@ -373,7 +373,7 @@
     sheetNum.textContent = `${bookOf(h)?.short}・${h.num}`;
     sheetName.textContent = titleOf(h);
     sheetName.title = titleOf(h);
-    const meta = [h.tune, h.old].filter(Boolean).join('　');
+    const meta = [h.sharedFrom21 ? '讃美歌21・'+h.sharedFrom21+'番' : h.old, h.tune].filter(Boolean).join('　');
     sheetMeta.innerHTML = `${getBadgeHtml(h)}<span class="meta-text">${escapeHtml(meta)}</span>`;
   }
 
@@ -448,7 +448,7 @@
       }
     }
     // 演奏できる曲でも、権利者の記載がある場合（歌詞の権利者、出版局以外の和声づけなど）はパネルに表示
-    const holder = h && !compact && h.sharedFrom21 ? `讃美歌21・${h.sharedFrom21}番の公開済み音源です。調・音価・節構成等をお手元の歌集で確認してください。` : (h && !compact && h.cr ? `権利者：${h.cr}` : '');
+    const holder = h && !compact && h.sharedFrom21 ? `${h.reuseNote||''}讃美歌21・${h.sharedFrom21}番の公開済み音源です。調・リズム・節数をご確認ください。` : (h && !compact && h.cr ? `権利者：${h.cr}` : '');
     sheetHolder.textContent = holder;
     sheetHolder.hidden = !holder;
     const changed = playerSheet.classList.contains('compact') !== compact;
@@ -565,7 +565,24 @@
 
   const baseSeqCache = new Map();
 
+  // 1954年版146番の冒頭は第1節だけ。結合キーを通信には使用しない。
+  function verseSource(h,k) {
+    return k===1 && h.openingUrl ? h.openingUrl+'|'+h.midi : h.midi;
+  }
   function getBaseSequence(url) {
+    if(url.includes('|')){
+      const [opening,body]=url.split('|');
+      return Promise.all([getBaseSequence(opening),getBaseSequence(body)]).then(([a,b])=>{
+        const seq=mm.sequences.clone(b), offset=a.totalTime;
+        for(const n of seq.notes){ n.startTime=(n.startTime||0)+offset; n.endTime+=offset; }
+        seq.notes=mm.sequences.clone(a).notes.concat(seq.notes);
+        for(const key of ['controlChanges','pitchBends','timeSignatures','keySignatures','tempos']){
+          seq[key]=[...(a[key]||[]).map(e=>({...e})),...(seq[key]||[]).map(e=>({...e,time:(e.time||0)+offset}))];
+        }
+        seq.totalTime=b.totalTime+offset;
+        return seq;
+      });
+    }
     if (!mm || !mm.urlToNoteSequence || !mm.sequences) {
       return Promise.reject(new Error('再生ライブラリ（Magenta core）を読み込めませんでした'));
     }
@@ -775,8 +792,8 @@
     if (isActive() || !isPlayable(selectedHymn)) return;
     const h = selectedHymn;
     const ignore = () => {};
-    ensureLoaded(player, h.midi, selectedTempoRate, 'mid').catch(ignore);
-    ensureLoaded(finalPlayer, h.midi, selectedTempoRate, 'final').catch(ignore);
+    ensureLoaded(player, verseSource(h,1), selectedTempoRate, 'mid').catch(ignore);
+    ensureLoaded(finalPlayer, verseSource(h,repeatTarget), selectedTempoRate, 'final').catch(ignore);
     ensureLoaded(introPlayer, h.midi, selectedTempoRate, 'intro').catch(ignore);
     if (h.amenMidi) ensureLoaded(amenPlayer, h.amenMidi, AMEN_TEMPO_RATE, 'main').catch(ignore);
   }
@@ -865,9 +882,9 @@
     playCount = k;
     setStatus(verseLabel(k));
     if (isFinalVerse(k)) {
-      playOn(finalPlayer, playingHymn.midi, 'final', selectedTempoRate, true);
+      playOn(finalPlayer, verseSource(playingHymn,k), 'final', selectedTempoRate, true);
     } else {
-      playOn(player, playingHymn.midi, 'mid', selectedTempoRate, true);
+      playOn(player, verseSource(playingHymn,k), 'mid', selectedTempoRate, true);
     }
   }
 
@@ -883,8 +900,8 @@
     try {
       const jobs = [];
       if (withIntro) jobs.push(ensureLoaded(introPlayer, h.midi, rate, 'intro'));
-      if (repeatTarget !== 1) jobs.push(ensureLoaded(player, h.midi, rate, 'mid'));
-      if (repeatTarget !== 0) jobs.push(ensureLoaded(finalPlayer, h.midi, rate, 'final'));
+      if (repeatTarget !== 1) jobs.push(ensureLoaded(player, verseSource(h,1), rate, 'mid'));
+      if (repeatTarget !== 0) jobs.push(ensureLoaded(finalPlayer, verseSource(h,repeatTarget), rate, 'final'));
       const oks = await Promise.all(jobs);
       if (token !== playToken || oks.some(ok => !ok)) return;
       // 準備中にテンポのツマミが動いていたら、新しい速さでそろえ直す
@@ -1117,7 +1134,7 @@
     if (h && h.verses) {
       repHint.textContent = `この曲は全${h.verses}節${loop ? '（「連続」は停止を押すまで繰り返します）' : ''}`;
     } else {
-      repHint.textContent = loop ? '停止を押すまで繰り返します' : '節数未確認（4節を仮設定）。歌集をご確認ください。';
+      repHint.textContent = loop ? '停止を押すまで繰り返します' : (h?.book==='1954' ? '節数未確認（1節を仮設定）。歌集をご確認ください。' : '節数未確認（4節を仮設定）。歌集をご確認ください。');
     }
     updateSummary();
   }
@@ -1129,7 +1146,7 @@
       return;
     }
     repeatFor = h.id;
-    repeatTarget = h.verses || 4;
+    repeatTarget = h.verses || (h.book==='1954' ? 1 : 4);
     lastFiniteRepeat = repeatTarget;
     amenOn = true;
     setSegActive('amenSeg', amenOn ? '1' : '0');
@@ -1258,7 +1275,7 @@
     const token = playToken;
     const my = ++tempoSwitchSeq;
     const { el, variant } = part;
-    const url = playingHymn.midi;
+    const url = variant==='intro' ? playingHymn.midi : verseSource(playingHymn,playCount);
     // いまの位置（元の楽譜の時間）を、新しい速さでの位置に直す
     const elapsed = (performance.now() - section.start) / 1000;
     const pos = (elapsed * oldRate) / newRate;
@@ -1427,7 +1444,7 @@
     partsRow.hidden=!SECTIONS.length;
     currentFilter='all'; document.querySelectorAll('.filter-chip').forEach(x=>x.classList.toggle('active',x.dataset.filter==='all'));
     // 讃美歌21の移植注記は一覧上に表示しない。空行も詰める。
-    const noteText = activeBook === '21' ? '' : (b ? (b.notes || '') : '全歌集の横断検索。番号が同じ場合は歌集名を確認してください。');
+    const noteText = activeBook === '1954' ? '「演奏できる曲」で絞り込み。21版参考伴奏は調・歌割りが異なる場合があります。T2は第2旋律です。' : activeBook === '21' ? '' : (b ? (b.notes || '') : '全歌集の横断検索。番号が同じ場合は歌集名を確認してください。');
     bookNote.textContent = noteText;
     bookNote.style.display = noteText ? '' : 'none';
     updateFilterCounts(); updateMidiCounts(); syncPartsFade(); renderList();
@@ -1436,7 +1453,7 @@
   let indexRequest=0;
   async function loadMidiIndex() {
     const request=++indexRequest;
-    const previousMain=playingHymn?.midi, previousAmen=playingHymn?.amenMidi;
+    const previousMain=playingHymn?.midi, previousAmen=playingHymn?.amenMidi, previousOpening=playingHymn?.openingUrl;
     try {
       const data=await getJson('midi/index.json');
       if(data.version!==2 || !data.files || Array.isArray(data.files)) throw Error('MIDI一覧形式');
@@ -1447,20 +1464,28 @@
         h.approved=['pd','melody_pd','licensed'].includes(h.status) && /^[a-f0-9]{64}$/.test(hash||'');
         h.midi=h.approved?base+'?v='+hash:'';
         h.amenMidi=h.approved && /^[a-f0-9]{64}$/.test(ah||'')?amen+'?v='+ah:'';
-        h.sharedFrom21='';
+        h.sharedFrom21='';h.openingUrl='';
         h._midiChecked=true;
       });
-      // こどもさんびか：既存の21版音源への参照。公開承認のない音源には接続しない。
-      // 自前の承認済み音源を優先。Kの権利分類は変更せず、アーメンも自動共用しない。
+      // 1954年版・こどもさんびか：既存の21版音源への参照。公開承認のない音源には接続しない。
+      // 自前の承認済み音源を優先。参照元の権利分類は変更せず、アーメンも自動共用しない。
       const by21=new Map(hymns.filter(h=>h.book==='21').map(h=>[h.num,h]));
       hymns.forEach(h=>{
-        if(h.book!=='K'||h.status==='copyrighted'||h.approved||typeof h.reuse21!=='string'||!/^\d+[A-Z]?(?:-[A-Z0-9]+)?$/.test(h.reuse21)||!Array.isArray(h.related21)||!h.related21.includes(h.reuse21))return;
+        if(!['K','1954'].includes(h.book)||h.status==='copyrighted'||h.approved||typeof h.reuse21!=='string'||!/^\d+[A-Z]?(?:-[A-Z0-9]+)?$/.test(h.reuse21)||!Array.isArray(h.related21)||!h.related21.includes(h.reuse21))return;
         const src=by21.get(h.reuse21);
         if(!src||!isPlayable(src))return;
+        if(h.book==='1954'){
+          if(h.reuse21Hash!==data.files[getCandidateMidiPath(src)])return;
+          if(src.playbackMode==='opening_closing_refrain'){
+            const key='midi/21/328_h.mid';
+            if(h.num!=='146'||src.num!=='328'||!h.opening21Hash||data.files[key]!==h.opening21Hash)return;
+            h.openingUrl=key+'?v='+h.opening21Hash;
+          }else if(h.opening21Hash)return;
+        }
         h.approved=true;h.midi=src.midi;h.amenMidi='';h.sharedFrom21=src.num;
       });
-    } catch(e) { if(request!==indexRequest)return; console.warn('MIDI一覧を読めません',e); hymns.forEach(h=>{h.approved=false;h.midi='';h.amenMidi='';h.sharedFrom21='';h._midiChecked=true;}); }
-    if(isActive()&&playingHymn&&(previousMain!==playingHymn.midi||previousAmen!==playingHymn.amenMidi)){stopPlayback();setStatus('音源の公開状態が更新されたため停止しました。');baseSeqCache.clear();syncWakeLock();}
+    } catch(e) { if(request!==indexRequest)return; console.warn('MIDI一覧を読めません',e); hymns.forEach(h=>{h.approved=false;h.midi='';h.amenMidi='';h.sharedFrom21='';h.openingUrl='';h._midiChecked=true;}); }
+    if(isActive()&&playingHymn&&(previousMain!==playingHymn.midi||previousAmen!==playingHymn.amenMidi||previousOpening!==playingHymn.openingUrl)){stopPlayback();setStatus('音源の公開状態が更新されたため停止しました。');baseSeqCache.clear();syncWakeLock();}
     updateMidiCounts(); renderList(); if(selectedHymn&&!isActive()){ refreshUi(); preloadSelected(); }
   }
   async function initializeCatalog() {
@@ -1468,7 +1493,7 @@
       books=await getJson('data/books.json');
       const catalog=await Promise.all(books.map(async b=>(await getJson(b.data)).map(h=>({...h,book:b.id,id:b.id+'-'+h.num,midi:'',amenMidi:'',approved:false,_midiChecked:false}))));
       hymns=catalog.flat();
-      hymns.forEach(h=>{h._search=normalizeText([h.num,formatPaddedNum(h.num),h.title,h.tune,h.old,bookOf(h)?.name,h.id].join(' '));});
+      hymns.forEach(h=>{h._search=normalizeText([h.num,formatPaddedNum(h.num),h.title,h.tune,h.old,h.reuse21 ? "21 "+h.reuse21 : "",bookOf(h)?.name,h.id].join(' '));});
       bookSelect.replaceChildren(...books.map(b=>new Option(b.name,b.id)),new Option('全歌集（横断検索）','all'));
       activeBook=books.some(b=>b.id==='21')?'21':books[0].id; bookSelect.value=activeBook;
       pinnedNums=[...new Set(pinnedNums)].filter(id=>hymns.some(h=>h.id===id)); savePins();
