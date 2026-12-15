@@ -1455,8 +1455,9 @@
     const request=++indexRequest;
     const previousMain=playingHymn?.midi, previousAmen=playingHymn?.amenMidi, previousOpening=playingHymn?.openingUrl;
     try {
-      const data=await getJson('midi/index.json');
+      const data=await getJson('midi/index.json?v=20261215-1954-4');
       if(data.version!==2 || !data.files || Array.isArray(data.files)) throw Error('MIDI一覧形式');
+      console.info('[1954] MIDI登録一覧:', ['133','156-2','168','184'].map(n=>[n, Boolean(data.files['midi/1954/'+n+'.mid'])]));
       if(request!==indexRequest)return;
       hymns.forEach(h=>{
         const base=getCandidateMidiPath(h), amen=getCandidateAmenPath(h);
