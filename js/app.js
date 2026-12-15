@@ -1493,6 +1493,35 @@
       books=await getJson('data/books.json');
       const catalog=await Promise.all(books.map(async b=>(await getJson(b.data)).map(h=>({...h,book:b.id,id:b.id+'-'+h.num,midi:'',amenMidi:'',approved:false,_midiChecked:false}))));
       hymns=catalog.flat();
+      // 1954年版・新規4曲。既存の歌集データ構成を維持し、公開音源のある項目だけ補完する。
+      // 156番は第2旋律だけを対象にする（156-2）。第1旋律の権利分類は変更しない。
+      const new1954 = [
+        {num:'133', title:'夜はふけわたりぬ', tune:"OLIVE’S BROW", verses:4},
+        {num:'156-2', title:'主は生きたもう（第2旋律）', tune:'ST. ALBINUS', verses:4},
+        {num:'168', title:'イエス君の御名に'},
+        {num:'184', title:'みさかえに入りし'}
+      ];
+      for(const entry of new1954){
+        let item=hymns.find(h=>h.book==='1954' && h.num===entry.num);
+        if(item){
+          item.status='melody_pd';
+          if(!item.title || item.title==='初行未確認') item.title=entry.title;
+          if(!item.tune && entry.tune) item.tune=entry.tune;
+          if(!item.verses && entry.verses) item.verses=entry.verses;
+        }else{
+          item={...entry, book:'1954', id:'1954-'+entry.num,
+            status:'melody_pd', midi:'', amenMidi:'', approved:false,
+            _midiChecked:false, related21:[], old:''};
+          hymns.push(item);
+        }
+      }
+      // 追加項目が既存データにない場合でも番号順を維持する。
+      hymns.sort((a,b)=>{
+        const booksOrder=books.findIndex(x=>x.id===a.book)-books.findIndex(x=>x.id===b.book);
+        if(booksOrder) return booksOrder;
+        const num=Number.parseInt(a.num,10)-Number.parseInt(b.num,10);
+        return num || String(a.num).localeCompare(String(b.num),'ja');
+      });
       hymns.forEach(h=>{h._search=normalizeText([h.num,formatPaddedNum(h.num),h.title,h.tune,h.old,h.reuse21 ? "21 "+h.reuse21 : "",bookOf(h)?.name,h.id].join(' '));});
       bookSelect.replaceChildren(...books.map(b=>new Option(b.name,b.id)),new Option('全歌集（横断検索）','all'));
       activeBook=books.some(b=>b.id==='21')?'21':books[0].id; bookSelect.value=activeBook;
