@@ -53,7 +53,7 @@ def attach(root,out):
     modify('index.html',[
         ('楽譜と歌詞は掲載していません。曲名の欄には、索引として初行（歌い出し）だけを表示しています。歌詞はお手元の歌集をご覧ください。','讃美歌（1954）では「資料あり」の曲を選ぶと、楽譜や歌詞など、その曲で利用できる資料が表示されます。'),
         ('歌詞本文・楽譜は掲載していません。','讃美歌（1954）の「歌詞を読む」は曲の操作画面で開けます。全節伴奏のMP3は、節数を設定する演奏機能とは別に再生できます。'),
-        ('\n</div>\n\n<script src="js/app.js"', '\n  <section id="resources1954" aria-label="讃美歌1954の資料" hidden></section>\n</div>\n\n<script src="js/app.js"')])
+        ('\n</div>\n\n<script src="js/app.js', '\n  <section id="resources1954" aria-label="讃美歌1954の資料" hidden></section>\n</div>\n\n<script src="js/app.js')])
     modify('css/style.css',[],'materials1954.css')
     modify('js/app.js',[
         ('partsRow.hidden=!SECTIONS.length;', '''const available = activeBook==='1954' ? scopedHymns().filter(h=>h.materials1954).length : 0;
