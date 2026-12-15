@@ -34,8 +34,26 @@ def catalog():
         seen.add(bid)
         if book['data'] != f'data/{bid}.json':
             raise ValueError(f'曲目パス不正: {book["data"]}')
+        # 1954年版の追加4曲を公開ビルドの曲目台帳にも認識させる。
+        # app.js の表示専用補完だけでは catalog() に登録されず、MIDIが公開されない。
+        entries = read(ROOT / book['data'])
+        if bid == '1954':
+            additions = {
+                '133': {'title': '夜はふけわたりぬ', 'verses': 4},
+                '156-2': {'title': '主は生きたもう（第2旋律）', 'verses': 4},
+                '168': {'title': 'イエス君の御名に'},
+                '184': {'title': 'みさかえに入りし'},
+            }
+            existing = {h['num']: h for h in entries}
+            for num, info in additions.items():
+                if num in existing:
+                    # 既存の曲目情報を保持し、当該4曲の登録区分だけ更新。
+                    existing[num]['status'] = 'melody_pd'
+                else:
+                    # 公開索引用の補完（既存の data/1954.json 自体は変更しない）。
+                    entries.append({'num': num, 'status': 'melody_pd', **info})
         nums = set()
-        for h in read(ROOT / book['data']):
+        for h in entries:
             num = h['num']
             if not re.fullmatch(r'[1-9]\d*[A-Z]?(?:-[A-Z0-9]+)?', num) or num in nums:
                 raise ValueError(f'曲番号不正・重複: {bid}/{num}')
