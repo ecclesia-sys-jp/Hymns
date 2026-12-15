@@ -4698,6 +4698,54 @@
       "reviewer": "管理者",
       "basis": "原旋律PD・独自ピアノ伴奏。管理者による最終公開承認（98番の差し替えを含む）。",
       "date": "2026-12-13"
+    },
+    "midi/1954/133.mid": {
+      "sha256": "bef6662caadeb763240ed6af9e87371336e5b83e6e6da24938458d8bd6a15c1e",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "管理者の2026-12-15付4曲サイト登録指示（原譜との最終校正・試聴確認は別途）",
+      "date": "2026-12-15"
+    },
+    "midi/1954/133_a.mid": {
+      "sha256": "a26e5f308e1bae77969d888890f508e845e9c48556075ee215098db09394eff7",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "管理者の2026-12-15付4曲サイト登録指示（原譜との最終校正・試聴確認は別途）",
+      "date": "2026-12-15"
+    },
+    "midi/1954/156-2.mid": {
+      "sha256": "e476371e2bbbf1f80109890c3dcffa5e348f5df0c76a87515f097ff1e21ad5ed",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "管理者の2026-12-15付4曲サイト登録指示（原譜との最終校正・試聴確認は別途）",
+      "date": "2026-12-15"
+    },
+    "midi/1954/156-2_a.mid": {
+      "sha256": "cfa70ce2a949143e76dade8e15dac3cf5f564196d19b7c8dc96c517deea1f6d0",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "管理者の2026-12-15付4曲サイト登録指示（原譜との最終校正・試聴確認は別途）",
+      "date": "2026-12-15"
+    },
+    "midi/1954/168.mid": {
+      "sha256": "86cf621656a1158019b22aba12c43febee2e29fa570cb08ba20b7deb1c0dac40",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "管理者の2026-12-15付4曲サイト登録指示（原譜との最終校正・試聴確認は別途）",
+      "date": "2026-12-15"
+    },
+    "midi/1954/168_a.mid": {
+      "sha256": "ca5707a82abdd570da12614509f78a819515da34cd813827ff01bef146e03fc2",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "管理者の2026-12-15付4曲サイト登録指示（原譜との最終校正・試聴確認は別途）",
+      "date": "2026-12-15"
+    },
+    "midi/1954/184.mid": {
+      "sha256": "b7b0bea9b6e1b08ebfef31fc338dc9ebc09b8e219d78da28bce2d5ed132fecee",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "管理者の2026-12-15付4曲サイト登録指示（原譜との最終校正・試聴確認は別途）",
+      "date": "2026-12-15"
+    },
+    "midi/1954/184_a.mid": {
+      "sha256": "cef52fdf01d0db0eec45fe38f0b509e2813ddc5b3902f9fe496960baf199ae94",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "管理者の2026-12-15付4曲サイト登録指示（原譜との最終校正・試聴確認は別途）",
+      "date": "2026-12-15"
     }
   }
 }
