@@ -5,6 +5,8 @@ import hashlib
 import json
 import re
 import shutil
+import zipfile
+from xml.etree import ElementTree
 from datetime import date
 from pathlib import Path
 
@@ -12,6 +14,47 @@ ROOT = Path(__file__).resolve().parent.parent
 APPROVALS = ROOT / 'data/approvals.json'
 ELIGIBLE = {'pd', 'melody_pd', 'licensed'}
 STATUSES = ELIGIBLE | {'pending', 'copyrighted'}
+
+SUFFIX={'screen':'_screen.pdf','print':'_A4.pdf','slides':'.pptx','text':'.txt','xml':'.musicxml','mid':'.mid','mp3':'.mp3'}
+
+def valid(p,k):
+    if not p.stat().st_size:return False
+    with p.open('rb') as stream:head=stream.read(10)
+    if k in ('screen','print'):return head.startswith(b'%PDF-')
+    if k=='slides':
+        with zipfile.ZipFile(p) as z:return 'ppt/presentation.xml' in z.namelist() and z.testzip() is None
+    if k=='text':return bool(p.read_text(encoding='utf-8-sig').strip()) and b'\0' not in head
+    if k=='xml':return ElementTree.parse(p).getroot().tag.split('}')[-1] in ('score-partwise','score-timewise')
+    if k=='mid':return head.startswith(b'MThd\x00\x00\x00\x06')
+    if k=='mp3':return head.startswith(b'ID3') or (len(head)>1 and head[0]==255 and head[1]&224==224)
+    return False
+
+def attach_materials(root,out):
+    # This folder is for individually cleared files only. Never scan the working library.
+    folder=root/'approved'/'1954'
+    if folder.is_symlink() or folder.parent.is_symlink():raise ValueError('資料ルートのリンク不可')
+    data=out/'data/1954.json'
+    hymns=json.loads(data.read_text(encoding='utf-8'))
+    total=count=0
+    for h in hymns:
+        h.pop('materials1954',None)
+        n=h['num']; directory=folder/n
+        if directory.is_symlink() or not directory.is_dir():continue
+        files={}
+        for kind,suffix in SUFFIX.items():
+            p=directory/(n+suffix)
+            if p.is_symlink() or not p.is_file():continue
+            try:ok=valid(p,kind)
+            except (ValueError,OSError,zipfile.BadZipFile,ElementTree.ParseError):ok=False
+            if not ok:
+                print('形式不正の資料を除外',p.name);continue
+            rel=Path('materials','1954',n,p.name)
+            dest=out/rel;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(p,dest)
+            files[kind]=rel.as_posix()+'?v='+hashlib.sha256(dest.read_bytes()).hexdigest()[:16]
+        if files:
+            h['materials1954']=files;count+=1;total+=len(files)
+    data.write_text(json.dumps(hymns,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    print(f'1954年版資料 {count}曲 {total}ファイル')
 
 def read(path):
     return json.loads(path.read_text(encoding='utf-8'))
@@ -150,8 +193,7 @@ def build():
     write(out/'midi/index.json',index)
     write(ROOT/'midi/index.json',index) # ローカル確認用。公開は必ず _site を使用。
     # 公開物の内容を版番号に反映し、Service Worker の更新を確実に検出
-    from materials1954 import attach
-    attach(ROOT,out)
+    attach_materials(ROOT,out)
     version=hashlib.sha256()
     for p in sorted(out.rglob('*')):
         if p.is_file(): version.update(p.relative_to(out).as_posix().encode());version.update(p.read_bytes())
