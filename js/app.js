@@ -75,6 +75,7 @@
   let introOn = true;        // 前奏あり／なし（B-1）
   let amenOn = true;         // アーメンあり／なし（アーメン音源がある曲だけ有効）
   let voice = 'organ';       // 音色（B-11）
+  let voiceForBook = null;   // 既定音色を適用済みの歌集
   let playCount = 0;
   let phase = 'idle'; // 'idle' | 'prelude' | 'verses' | 'amen'
   let useAmen = false;
@@ -419,6 +420,7 @@
 
   // 演奏ボタンは「選択中の曲が演奏可能か」、停止ボタンは「演奏中か」で切り替える
   function refreshButtons() {
+    if (!isActive()) applyVoiceDefaultFor(selectedHymn);
     const playable = isPlayable(selectedHymn);
     playButtons.forEach(b => { b.disabled = !playable; });
     updateAmenRow();
@@ -1148,8 +1150,18 @@
     updateSummary();
   }
 
+  // 選んだ曲の歌集で音色を決める。横断検索・プレイリストでも同じ。
+  // 同じ歌集内では手動変更を維持し、演奏中の別曲選択だけでは変更しない。
+  function applyVoiceDefaultFor(h) {
+    if (!h || voiceForBook === h.book) return;
+    voiceForBook = h.book;
+    voice = h.book === 'K' ? 'piano' : 'organ';
+    setSegActive('voiceSeg', voice);
+  }
+
   // 曲を選んだときの既定値：節数はその曲の節数、アーメンは音源があれば「あり」
   function applyDefaultsFor(h) {
+    applyVoiceDefaultFor(h);
     if (!h || repeatFor === h.id) {
       updateRepeatUi();
       return;
