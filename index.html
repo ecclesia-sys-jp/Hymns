@@ -20,6 +20,17 @@
 <!-- sw.js の LIB_FILES と同じ URL にすること -->
 <script src="https://cdn.jsdelivr.net/combine/npm/tone@14.7.58,npm/@magenta/music@1.23.1/es6/core.js,npm/focus-visible@5,npm/html-midi-player@1.5.0" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="css/style.css">
+<style>
+#pocketShare { margin: 1em 0 1.5em; padding: 1em; border: 1px solid currentColor; border-radius: 10px; }
+#pocketShare h4 { margin: 0 0 .5em; font-size: 1em; text-align: center; }
+#pocketShare .share-buttons { display: grid; gap: 8px; }
+#pocketShare .share-buttons > * { box-sizing: border-box; display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px; border: 1px solid currentColor; border-radius: 8px; font: inherit; font-weight: 600; text-decoration: none; color: inherit; background: transparent; cursor: pointer; text-align: center; }
+#pocketShare .share-buttons > [hidden] { display: none; }
+#pocketShare .share-buttons .share-line { background: #008b3d; color: white; border-color: #008b3d; }
+#pocketShare .share-buttons .share-x { background: #202124; color: white; border-color: #202124; }
+#pocketShare .share-buttons > *:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+#pocketShareStatus { overflow-wrap: anywhere; margin: .5em 0 0; }
+</style>
 </head>
 <body class="panel-hidden">
 
@@ -176,6 +187,19 @@
       <h3>ポケット奏楽とは</h3>
       <p>このサイトは個人が作成した非公式の伴奏支援ツールです。各歌集の発行元とは無関係です。出版局のロゴや表紙のデザインは使用していません。讃美歌（1954）の「歌詞を読む」は曲の操作画面で開けます。全節伴奏のMP3は、節数を設定する演奏機能とは別に再生できます。</p>
 
+      <!-- ポケット奏楽：サイト紹介・共有 -->
+      <section id="pocketShare" aria-labelledby="pocketShareTitle">
+        <h4 id="pocketShareTitle">教会のお仲間にもお知らせください</h4>
+        <p>ポケット奏楽がお役に立ちましたら、ぜひ他の教会やお知り合いにもご紹介ください。</p>
+        <div class="share-buttons">
+          <a class="share-line" href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fecclesia-sys-jp.github.io%2FHymns%2Findex.html" target="_blank" rel="noopener noreferrer">LINEで紹介する</a>
+          <a class="share-x" href="https://twitter.com/intent/tweet?text=%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E5%A5%8F%E6%A5%BD%EF%BD%9C%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%E3%81%A7%E8%AE%83%E7%BE%8E%E6%AD%8C%E3%83%BB%E8%81%96%E6%AD%8C%E3%81%AE%E4%BC%B4%E5%A5%8F%E3%82%92%E3%80%82%E6%95%99%E4%BC%9A%E7%A4%BC%E6%8B%9D%E3%82%84%E5%AE%B6%E5%BA%AD%E7%A4%BC%E6%8B%9D%E3%80%81%E6%AD%8C%E5%94%B1%E7%B7%B4%E7%BF%92%E3%81%AB%E3%80%82&amp;url=https%3A%2F%2Fecclesia-sys-jp.github.io%2FHymns%2Findex.html" target="_blank" rel="noopener noreferrer">𝕏 でシェアする</a>
+          <button type="button" id="pocketNativeShare" hidden>その他の方法で共有する</button>
+          <button type="button" id="pocketCopyUrl">サイトのURLをコピー</button>
+        </div>
+        <p id="pocketShareStatus" role="status" aria-live="polite"></p>
+      </section>
+
       <h3>音源ファイルの名前</h3>
       <ul>
         <li>本編：<code>midi/21/001.mid</code>（番号は3桁）</li>
@@ -291,5 +315,29 @@
 </div>
 
 <script src="js/app.js?v=20261215-1954-4" defer></script>
+<script>
+(() => {
+  const url = 'https://ecclesia-sys-jp.github.io/Hymns/index.html';
+  const text = 'ポケット奏楽｜スマートフォンで讃美歌・聖歌の伴奏を。教会礼拝や家庭礼拝、歌唱練習に。';
+  const status = document.getElementById('pocketShareStatus');
+  const native = document.getElementById('pocketNativeShare');
+  const copy = document.getElementById('pocketCopyUrl');
+  if (typeof navigator.share === 'function') {
+    native.hidden = false;
+    native.addEventListener('click', async () => {
+      try { await navigator.share({ title: 'ポケット奏楽', text, url }); }
+      catch (error) { if (error.name !== 'AbortError') status.textContent = '共有できませんでした。URLをコピーしてご紹介ください。'; }
+    });
+  }
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(url);
+      status.textContent = 'URLをコピーしました。';
+    } catch (error) {
+      status.textContent = 'コピーできない場合は、次のURLを選択してコピーしてください：' + url;
+    }
+  });
+})();
+</script>
 </body>
 </html>
