@@ -4,8 +4,11 @@
 <meta name="google-site-verification" content="O_6VlZOIwtqeKlin5KYeT0YQ8jwnRw2ztIhWf3MU3xk" />  
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ポケット奏楽 ― 讃美歌・聖歌（非公式）</title>
-<meta name="description" content="讃美歌・聖歌の非公式伴奏支援ツールです。">
+<!-- SEO:head -->
+<title>ポケット奏楽｜礼拝・歌唱練習のための讃美歌・聖歌伴奏</title>
+<meta name="description" content="歌集や曲番号から讃美歌・聖歌を探し、前奏・節数・速度・音色を設定できる非公式の礼拝・歌唱練習用伴奏ツールです。">
+<link rel="canonical" href="https://ecclesia-sys-jp.github.io/Hymns/index.html">
+<!-- /SEO:head -->
 <!-- PWA（ホーム画面に追加・圏外での利用） -->
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1a365d" media="(prefers-color-scheme: light)">
@@ -33,7 +36,7 @@
 #pocketShareStatus { overflow-wrap: anywhere; margin: .5em 0 0; }
 </style>
 </head>
-<body class="panel-hidden">
+<!-- SEO:initial --><body class="panel-hidden"><!-- /SEO:initial -->
 
 <header id="appHeader">
   <div class="header-top">
@@ -99,9 +102,12 @@
 <!-- 絞り込み・検索をしているときだけ件数を出す（F-13） -->
 <div class="status-summary" id="statusSummary" hidden><span id="resultCount"></span></div>
 
+<!-- SEO:song --><!-- /SEO:song -->
+<p id="initialSongStatus" class="song-entry" role="status" hidden></p>
 <ul class="hymn-list" id="hymnList"></ul>
 
 <footer class="site-footer">
+  <p><a href="songs/index.html">よく歌われる曲・おすすめ伴奏</a></p>
   <p><strong>ポケット奏楽とは　</strong>このサイトは個人が作成した非公式の伴奏支援ツールです。各歌集の発行元とは無関係です。</p>
   <p>讃美歌（1954）では「資料あり」の曲を選ぶと、楽譜や歌詞など、その曲で利用できる資料が表示されます。</p>
   <p>音源（MIDI）は、公開承認済みのファイルのみ配信します。音楽の権利判定は歌詞の権利判定とは別です。</p>
@@ -315,7 +321,7 @@
   <section id="resources1954" aria-label="讃美歌1954の資料" hidden></section>
 </div>
 
-<script src="js/app.js?v=20261215-1954-4" defer></script>
+<script src="js/app.js" defer></script>
 <script>
 (() => {
   const url = 'https://ecclesia-sys-jp.github.io/Hymns/index.html';

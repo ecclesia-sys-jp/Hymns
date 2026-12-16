@@ -1056,3 +1056,9 @@
   .player-sheet:has(#resources1954 details[open]){max-height:86vh;max-height:86dvh}
   .player-sheet:has(#resources1954:not([hidden])) .sheet-top{position:sticky;top:-8px;z-index:2;background:var(--surface);padding:8px 0}
 }
+
+/* 曲別URLの静的案内と起動時のメッセージ */
+.song-entry { margin: 0.75rem auto; padding: 0 1rem; max-width: 48rem; }
+.song-entry h2 { font-size: 1rem; }
+.song-entry p { margin: 0.4rem 0; }
+.song-entry a { color: inherit; }

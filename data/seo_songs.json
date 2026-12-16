@@ -1,0 +1,658 @@
+{
+  "version": 1,
+  "targets": {
+    "21": 50,
+    "K": 30,
+    "1954": 50
+  },
+  "songs": [
+    {
+      "book": "21",
+      "num": "231",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "261",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "262",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "263",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "264",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "325",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "241",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "258",
+      "priority": 8,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "259",
+      "priority": 9,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "267",
+      "priority": 10,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "269",
+      "priority": 11,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "295",
+      "priority": 12,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "297",
+      "priority": 13,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "300",
+      "priority": 14,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "309",
+      "priority": 15,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "333",
+      "priority": 16,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "337",
+      "priority": 17,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "493",
+      "priority": 18,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "465",
+      "priority": 19,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "484",
+      "priority": 20,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "451",
+      "priority": 21,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "7",
+      "priority": 22,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "24",
+      "priority": 23,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "351",
+      "priority": 24,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "434",
+      "priority": 25,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "459",
+      "priority": 26,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "466",
+      "priority": 27,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "377",
+      "priority": 28,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "532",
+      "priority": 29,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "28",
+      "priority": 30,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "1",
+      "priority": 31,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "14",
+      "priority": 32,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "51",
+      "priority": 33,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "63",
+      "priority": 34,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "83",
+      "priority": 35,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "390",
+      "priority": 36,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "495",
+      "priority": 37,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "342",
+      "priority": 38,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "361",
+      "priority": 39,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "386",
+      "priority": 40,
+      "enabled": true
+    },
+    {
+      "book": "21",
+      "num": "471",
+      "priority": 41,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "89",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "72",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "73",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "76",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "74",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "75",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "82",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "64",
+      "priority": 8,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "69",
+      "priority": 9,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "130",
+      "priority": 10,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "91",
+      "priority": 11,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "92",
+      "priority": 12,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "124",
+      "priority": 13,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "12",
+      "priority": 14,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "1",
+      "priority": 15,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "2",
+      "priority": 16,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "3",
+      "priority": 17,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "8",
+      "priority": 18,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "10",
+      "priority": 19,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "13",
+      "priority": 20,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "25",
+      "priority": 21,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "35",
+      "priority": 22,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "41",
+      "priority": 23,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "52",
+      "priority": 24,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "97",
+      "priority": 25,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "123",
+      "priority": 26,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "133",
+      "priority": 27,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "4",
+      "priority": 28,
+      "enabled": true
+    },
+    {
+      "book": "K",
+      "num": "55",
+      "priority": 29,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "94",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "98",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "103",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "106",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "109",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "112",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "96",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "111",
+      "priority": 8,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "115",
+      "priority": 9,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "133",
+      "priority": 10,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "156-2",
+      "priority": 11,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "184",
+      "priority": 12,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "129",
+      "priority": 13,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "136",
+      "priority": 14,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "142",
+      "priority": 15,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "148",
+      "priority": 16,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "312",
+      "priority": 17,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "405",
+      "priority": 18,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "461",
+      "priority": 19,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "66",
+      "priority": 20,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "539",
+      "priority": 21,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "320",
+      "priority": 22,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "298",
+      "priority": 23,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "354",
+      "priority": 24,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "267",
+      "priority": 25,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "404",
+      "priority": 26,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "39",
+      "priority": 27,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "9",
+      "priority": 28,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "19",
+      "priority": 29,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "191",
+      "priority": 30,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "310",
+      "priority": 31,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "545-T1",
+      "priority": 32,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "546",
+      "priority": 33,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "183",
+      "priority": 34,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "8",
+      "priority": 35,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "17",
+      "priority": 36,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "160",
+      "priority": 37,
+      "enabled": true
+    },
+    {
+      "book": "1954",
+      "num": "168",
+      "priority": 38,
+      "enabled": true
+    }
+  ]
+}

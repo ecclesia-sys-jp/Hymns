@@ -34,15 +34,36 @@ async function purgeMIDI(index){
   const c=await caches.open(MIDI); for(const req of await c.keys()) if(!approved(index,new URL(req.url))) await c.delete(req);
 }
 async function networkFirst(req, fallback){
-  const c=await caches.open(SHELL);
+  const c = await caches.open(SHELL);
+  const isIndex = new URL(req.url).pathname === new URL(INDEX).pathname;
+  const key = isIndex ? INDEX : req;
+  let response;
   try {
-    const r=await fetch(req,{cache:'no-cache'});
-    if(r.ok){
-      if(req.url===INDEX){const index=await r.clone().json(); if(index.version!==2) throw Error('index');await c.put(req,r.clone());await purgeMIDI(index);}
-      else await c.put(req,r.clone());
-    } else if(req.url===INDEX){await c.delete(INDEX);await purgeMIDI(null);}
-    return r;
-  } catch(e){return await c.match(req)|| (fallback&&await c.match(new URL(fallback,BASE)))||new Response('オフライン：未保存',{status:503});}
+    response = await fetch(isIndex ? new Request(INDEX) : req, {cache:'no-cache'});
+  } catch {
+    return await c.match(key) || (fallback && await c.match(new URL(fallback, BASE)))
+      || new Response('オフライン：このページは保存されていません。接続後に開き直してください。', {
+        status: 503, headers: {'Content-Type': 'text/plain; charset=UTF-8'}
+      });
+  }
+  if (isIndex) {
+    let index;
+    try {
+      if (response.ok) index = await response.clone().json();
+    } catch {}
+    if (index?.version !== 2 || !index.files || typeof index.files !== 'object' || Array.isArray(index.files)) {
+      await c.delete(key);
+      await purgeMIDI(null);
+      return response.ok ? new Response('MIDI一覧形式が不正です。', {status: 502}) : response;
+    }
+    await c.put(key, response.clone());
+    await purgeMIDI(index);
+  } else if (response.ok) {
+    await c.put(key, response.clone());
+  } else if (response.status === 404 || response.status === 410) {
+    await c.delete(key);
+  }
+  return response;
 }
 async function midiResponse(req){
   const c=await caches.open(MIDI);
@@ -67,7 +88,7 @@ self.addEventListener('fetch',event=>{
   if(u.origin===BASE.origin&&u.pathname.startsWith(BASE.pathname)){
     const p=u.pathname.slice(BASE.pathname.length);
     if(/^midi\/[^/]+\/[^/]+\.mid$/i.test(p)){event.respondWith(midiResponse(req));return;}
-    event.respondWith(networkFirst(req,req.mode==='navigate'?'index.html':null));return;
+    event.respondWith(networkFirst(req,req.mode==='navigate' && !p.startsWith('songs/') ? 'index.html' : null));return;
   }
   if(LIB_HOSTS.includes(u.hostname))event.respondWith(cacheFirst(req));
 });

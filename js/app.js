@@ -1,3 +1,4 @@
+  const appBase = new URL('.', document.baseURI);
   let hymns = [];
   let books = [];
   let activeBook = "21";
@@ -596,7 +597,7 @@
       return Promise.reject(new Error('再生ライブラリ（Magenta core）を読み込めませんでした'));
     }
     if (!baseSeqCache.has(url)) {
-      const p = mm.urlToNoteSequence(url).catch(err => {
+      const p = mm.urlToNoteSequence(new URL(url, appBase).href).catch(err => {
         baseSeqCache.delete(url);
         throw err;
       });
@@ -1451,7 +1452,7 @@
   // 一覧が読めたときは、曲を選ぶたびにサーバーへ問い合わせる処理（HEAD）を行わない。
   // 一覧が読めない場合は安全のため再生不可。HEADによる自動承認は行わない。
   async function getJson(path) {
-    const r=await fetch(path,{cache:'no-cache'}); if(!r.ok) throw Error(path+' '+r.status); return r.json();
+    const r=await fetch(new URL(path, appBase),{cache:'no-cache'}); if(!r.ok) throw Error(path+' '+r.status); return r.json();
   }
   function configureBook() {
     const b=books.find(x=>x.id===activeBook);
@@ -1479,18 +1480,49 @@
   }
   bookSelect.addEventListener('change',()=>{ activeBook=bookSelect.value; configureBook(); window.scrollTo({top:0}); });
   let indexRequest=0;
+  let catalogReady = false;
+  let initialSelectionPending = true;
+  bookSelect.addEventListener('change', () => { initialSelectionPending = false; });
+  searchInput.addEventListener('input', () => { initialSelectionPending = false; });
+
+  function openInitialSong() {
+    if (!initialSelectionPending || selectToken) return;
+    const params = new URLSearchParams(location.search);
+    const booksRequested = params.getAll('book');
+    const songsRequested = params.getAll('song');
+    const {initialBook, initialSong} = document.body.dataset;
+    if (!initialBook && !booksRequested.length && !songsRequested.length) return;
+    const book = initialBook || (booksRequested.length === 1 ? booksRequested[0] : '');
+    const num = initialSong || (songsRequested.length === 1 ? songsRequested[0] : '');
+    const hymn = hymns.find(h => h.book === book && h.num === num);
+    if (!isPlayable(hymn)) {
+      const status = document.getElementById('initialSongStatus');
+      status.textContent = hymn
+        ? '指定曲の公開音源を利用できません。一覧から別の曲をお探しください。'
+        : '指定された歌集・曲番号が見つかりません。一覧から曲をお探しください。';
+      status.hidden = false;
+      return;
+    }
+    activeBook = bookSelect.value = book;
+    configureBook();
+    selectHymn(hymn);
+  }
+
   async function loadMidiIndex() {
     const request=++indexRequest;
     const previousMain=playingHymn?.midi, previousAmen=playingHymn?.amenMidi, previousOpening=playingHymn?.openingUrl;
     try {
-      const data=await getJson('midi/index.json?v=20261215-1954-4');
-      if(data.version!==2 || !data.files || Array.isArray(data.files)) throw Error('MIDI一覧形式');
-      console.info('[1954] MIDI登録一覧:', ['133','156-2','168','184'].map(n=>[n, Boolean(data.files['midi/1954/'+n+'.mid'])]));
+      const data=await getJson('midi/index.json');
+      if(data.version!==2 || !data.files || typeof data.files !== 'object' || Array.isArray(data.files)) throw Error('MIDI一覧形式');
       if(request!==indexRequest)return;
       hymns.forEach(h=>{
         const base=getCandidateMidiPath(h), amen=getCandidateAmenPath(h);
         const hash=data.files[base], ah=data.files[amen];
         h.approved=['pd','melody_pd','licensed'].includes(h.status) && /^[a-f0-9]{64}$/.test(hash||'');
+        if (h.playbackMode === 'opening_closing_refrain') {
+          const refrain = base.replace(/\.mid$/, '_h.mid');
+          h.approved &&= /^[a-f0-9]{64}$/.test(data.files[refrain] || '');
+        }
         h.midi=h.approved?base+'?v='+hash:'';
         h.amenMidi=h.approved && /^[a-f0-9]{64}$/.test(ah||'')?amen+'?v='+ah:'';
         h.sharedFrom21='';h.openingUrl='';
@@ -1500,9 +1532,10 @@
       // 自前の承認済み音源を優先。参照元の権利分類は変更せず、アーメンも自動共用しない。
       const by21=new Map(hymns.filter(h=>h.book==='21').map(h=>[h.num,h]));
       hymns.forEach(h=>{
-        if(!['K','1954'].includes(h.book)||h.status==='copyrighted'||h.approved||typeof h.reuse21!=='string'||!/^\d+[A-Z]?(?:-[A-Z0-9]+)?$/.test(h.reuse21)||!Array.isArray(h.related21)||!h.related21.includes(h.reuse21))return;
+        if(!['K','1954'].includes(h.book)||h.status==='copyrighted'||h.approved||typeof h.reuse21!=='string'||!/^[1-9][0-9]*[A-Z]?(?:-[A-Z0-9]+)?$/.test(h.reuse21)||!Array.isArray(h.related21)||!h.related21.includes(h.reuse21))return;
         const src=by21.get(h.reuse21);
         if(!src||!isPlayable(src))return;
+        if(h.book==='K' && src.playbackMode==='opening_closing_refrain')return;
         if(h.book==='1954'){
           if(h.reuse21Hash!==data.files[getCandidateMidiPath(src)])return;
           if(src.playbackMode==='opening_closing_refrain'){
@@ -1522,29 +1555,6 @@
       books=await getJson('data/books.json');
       const catalog=await Promise.all(books.map(async b=>(await getJson(b.data)).map(h=>({...h,book:b.id,id:b.id+'-'+h.num,midi:'',amenMidi:'',approved:false,_midiChecked:false}))));
       hymns=catalog.flat();
-      // 1954年版・新規4曲。既存の歌集データ構成を維持し、公開音源のある項目だけ補完する。
-      // 156番は第2旋律だけを対象にする（156-2）。第1旋律の権利分類は変更しない。
-      const new1954 = [
-        {num:'133', title:'夜はふけわたりぬ', tune:"OLIVE’S BROW", verses:4},
-        {num:'156-2', title:'主は生きたもう（第2旋律）', tune:'ST. ALBINUS', verses:4},
-        {num:'168', title:'イエス君の御名に'},
-        {num:'184', title:'みさかえに入りし'}
-      ];
-      for(const entry of new1954){
-        let item=hymns.find(h=>h.book==='1954' && h.num===entry.num);
-        if(item){
-          item.status='melody_pd';
-          if(!item.title || item.title==='初行未確認') item.title=entry.title;
-          if(!item.tune && entry.tune) item.tune=entry.tune;
-          if(!item.verses && entry.verses) item.verses=entry.verses;
-        }else{
-          item={...entry, book:'1954', id:'1954-'+entry.num,
-            status:'melody_pd', midi:'', amenMidi:'', approved:false,
-            _midiChecked:false, related21:[], old:''};
-          hymns.push(item);
-        }
-      }
-      // 追加項目が既存データにない場合でも番号順を維持する。
       hymns.sort((a,b)=>{
         const booksOrder=books.findIndex(x=>x.id===a.book)-books.findIndex(x=>x.id===b.book);
         if(booksOrder) return booksOrder;
@@ -1556,6 +1566,8 @@
       activeBook=books.some(b=>b.id==='21')?'21':books[0].id; bookSelect.value=activeBook;
       pinnedNums=[...new Set(pinnedNums)].filter(id=>hymns.some(h=>h.id===id)); savePins();
       configureBook(); renderSetlist(); await loadMidiIndex();
+      catalogReady = true;
+      openInitialSong();
     }catch(e){console.error(e);bookNote.style.display='';bookNote.textContent='曲目データを読み込めません。HTTP(S)で開いて再読み込みしてください。';}
   }
 
@@ -1617,7 +1629,7 @@
     if (!('serviceWorker' in navigator)) return;
     // service worker は https（GitHub Pages など）か localhost でだけ動く
     if (location.protocol !== 'https:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') return;
-    navigator.serviceWorker.register('./sw.js').then(reg => {
+    navigator.serviceWorker.register(new URL('sw.js', appBase), {scope: appBase.href}).then(reg => {
       const showUpdate = (worker) => {
         updateBar.hidden = false;
         updateBtn.onclick = () => {
@@ -1656,8 +1668,8 @@
   updateInstallUi();
   registerServiceWorker();
   initializeCatalog();
-  window.addEventListener('online',()=>{if(hymns.length)loadMidiIndex();});
-  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&hymns.length)loadMidiIndex();});
+  window.addEventListener('online',()=>{if(catalogReady)loadMidiIndex();});
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&catalogReady)loadMidiIndex();});
 
 // Full-length recordings and score downloads are separate from the repeating MIDI player.
 let pendingResources1954;
