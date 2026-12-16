@@ -10,6 +10,8 @@ from xml.etree import ElementTree
 from datetime import date
 from pathlib import Path
 
+from make_song_pages import generate_song_pages
+
 ROOT = Path(__file__).resolve().parent.parent
 APPROVALS = ROOT / 'data/approvals.json'
 ELIGIBLE = {'pd', 'melody_pd', 'licensed'}
@@ -66,9 +68,10 @@ def write(path, value):
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
-def catalog():
+def _catalog():
     books = read(ROOT / 'data/books.json')
     paths = {}
+    catalogs = {}
     seen = set()
     for book in books:
         bid = book['id']
@@ -77,24 +80,28 @@ def catalog():
         seen.add(bid)
         if book['data'] != f'data/{bid}.json':
             raise ValueError(f'曲目パス不正: {book["data"]}')
-        # 1954年版の追加4曲を公開ビルドの曲目台帳にも認識させる。
-        # app.js の表示専用補完だけでは catalog() に登録されず、MIDIが公開されない。
+        # 承認判定・演奏画面・曲別ページで同じ1954年版補完を使う。
         entries = read(ROOT / book['data'])
         if bid == '1954':
             additions = {
-                '133': {'title': '夜はふけわたりぬ', 'verses': 4},
-                '156-2': {'title': '主は生きたもう（第2旋律）', 'verses': 4},
+                '133': {'title': '夜はふけわたりぬ', 'tune': 'OLIVE’S BROW', 'verses': 4},
+                '156-2': {'title': '主は生きたもう（第2旋律）', 'tune': 'ST. ALBINUS', 'verses': 4},
                 '168': {'title': 'イエス君の御名に'},
                 '184': {'title': 'みさかえに入りし'},
             }
             existing = {h['num']: h for h in entries}
             for num, info in additions.items():
                 if num in existing:
-                    # 既存の曲目情報を保持し、当該4曲の登録区分だけ更新。
-                    existing[num]['status'] = 'melody_pd'
+                    # 既存の識別情報を優先し、欠けている項目だけ補完。
+                    h = existing[num]
+                    h['status'] = 'melody_pd'
+                    for field, value in info.items():
+                        if not h.get(field) or (field == 'title' and h[field] == '初行未確認'):
+                            h[field] = value
                 else:
                     # 公開索引用の補完（既存の data/1954.json 自体は変更しない）。
-                    entries.append({'num': num, 'status': 'melody_pd', **info})
+                    entries.append({'num': num, 'status': 'melody_pd', 'related21': [], 'old': '', **info})
+        catalogs[bid] = entries
         nums = set()
         for h in entries:
             num = h['num']
@@ -120,6 +127,11 @@ def catalog():
                 key = f'midi/{bid}/{base}{suffix}.mid'
                 if key in paths: raise ValueError(f'ファイル名重複: {key}')
                 paths[key] = h
+    return books, paths, catalogs
+
+def catalog():
+    """Return books and MIDI paths for the existing import workflow."""
+    books, paths, _ = _catalog()
     return books, paths
 
 def valid_midi(p):
@@ -155,7 +167,7 @@ def approve(files, reviewer, basis):
     print(f'承認記録: {len(entries)} ファイル')
 
 def build():
-    books, paths = catalog(); approvals = get_approvals()['files']; out = ROOT / '_site'
+    books, paths, catalogs = _catalog(); approvals = get_approvals()['files']; out = ROOT / '_site'
     # 検査してから公開用のコピーを作る。原本・既存MIDIは変更しない。
     found = {}; rejected=[]
     for key, h in paths.items():
@@ -181,24 +193,25 @@ def build():
     unknown = sorted(str(p.relative_to(ROOT).as_posix()) for p in (ROOT/'midi').rglob('*.mid') if p.relative_to(ROOT).as_posix() not in paths)
     if out.exists(): shutil.rmtree(out)
     out.mkdir()
-    for f in ['index.html','manifest.webmanifest','sw.js']:
+    for f in ['index.html','manifest.webmanifest','sw.js','googleb0e6ef2e80e7e349.html']:
         shutil.copy2(ROOT/f,out/f)
     for d in ['css','js','icons']:
         shutil.copytree(ROOT/d,out/d)
-    for f in ['data/books.json'] + [b['data'] for b in books]:
-        (out/f).parent.mkdir(parents=True,exist_ok=True); shutil.copy2(ROOT/f,out/f)
+    write(out/'data/books.json', books)
+    for book in books:
+        write(out/book['data'], catalogs[book['id']])
     for key in found:
         dest=out/key;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(ROOT/key,dest)
     index={'version':2,'files':dict(sorted(found.items()))}
     write(out/'midi/index.json',index)
-    write(ROOT/'midi/index.json',index) # ローカル確認用。公開は必ず _site を使用。
     # 公開物の内容を版番号に反映し、Service Worker の更新を確実に検出
     attach_materials(ROOT,out)
+    generate_song_pages(ROOT, out)
     version=hashlib.sha256()
     for p in sorted(out.rglob('*')):
         if p.is_file(): version.update(p.relative_to(out).as_posix().encode());version.update(p.read_bytes())
     sw=out/'sw.js'; sw.write_text(sw.read_text(encoding='utf-8').replace('__BUILD_VERSION__',version.hexdigest()[:16]),encoding='utf-8')
-    print(f'公開MIDI: {len(found)} ／ 除外: {len(rejected)+len(unknown)} ／ 曲目: {len(paths)//2}')
+    print(f'公開MIDI: {len(found)} ／ 除外: {len(rejected)+len(unknown)} ／ 曲目: {sum(len(entries) for entries in catalogs.values())}')
     for key in rejected+unknown: print('公開除外:',key)
     print('公開用:',out)
 

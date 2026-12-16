@@ -85,3 +85,22 @@ python -m http.server 8000 --directory _site
 ## 版と検査
 
 0.1.0：4歌集構成、歌集選択・横断検索、枝番号、歌集横断ピン、データ・CSS・JS分離、音源承認と公開ステージング、PWAキャッシュ分離。移調機能は旧版に存在しないため今回追加していない。詳細は `maintenance/検査報告.md`。
+
+## 曲別ページとサイトマップ
+
+`data/seo_songs.json` に対象歌集のIDと曲番号を登録します。番号は公開カタログと同じ文字列を使い、枝番を保持します（例 `156-2`）。`priority` は歌集内の表示順、`enabled` は生成の有無です。上限は讃美歌21が50曲、こどもさんびか（2002年改訂版）が30曲、讃美歌（1954年版）が50曲です。選定根拠と識別情報の注意は `maintenance/seo_selection.csv` に記録します。
+
+```sh
+python3 scripts/make_midi_index.py build
+python3 tests/check_seo_build.py
+python3 tests/check_song_pages.py
+python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
+```
+
+`http://127.0.0.1:8000/songs/index.html` から生成曲を確認できます。Chromium と Python Playwright がある環境では `python3 tests/check_song_pages.py --browser` で追加の検査を実行できます。Chromium のパスは `HYMNS_CHROMIUM` で指定できます。外部CDNの取得に Chromium と curl で差が出る検査環境では、追加の `--audio-via-curl` で実音源を使った演奏操作を検査できます。
+
+`_site/` には一覧、曲別HTML、`sitemap.xml` と既存のGoogle所有権確認ファイルが出力されます。曲別ページは共通の演奏画面を開き、演奏開始の操作を待ちます。曲別ページがない曲も `index.html?book=1954&song=312` の形式で公開音源を利用できる場合に指定できます。出力されたHTMLは、曲目データや Service Worker と同じビルドのものを使います。
+
+一覧からだけ外す場合は `enabled` を `false` にします。音源の公開を取り消す場合は既存の承認取消手順で管理者が処理します。次回ビルドは公開索引を再検証し、演奏できなくなった対象を曲別HTML・一覧・サイトマップから外します。参照元の取消は参照する曲にも波及します。専用音源の取消後も、既存の規則で参考伴奏が利用できる曲は参考伴奏として生成されます。ソース側の `midi/index.json` はビルドで更新せず、`_site/midi/index.json` が配信と検査の基準です。
+
+管理者の承認後に既存Pagesワークフローで公開したら、トップ、曲別一覧、代表曲、サイトマップ、所有権確認ファイルが匿名アクセスで HTTP 200 になることを確認します。Search Console では `https://ecclesia-sys-jp.github.io/Hymns/` の URL プレフィックスで所有権を確認し、`sitemap.xml` を送信します。
