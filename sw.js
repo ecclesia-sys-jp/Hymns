@@ -7,7 +7,7 @@ const MIDI = PREFIX+'midi-v1';
 const KEEP = new Set([SHELL,LIB,MIDI]);
 const BASE = new URL(self.registration.scope);
 const INDEX = new URL('midi/index.json',BASE).href;
-const SHELL_FILES = ['index.html','manifest.webmanifest','css/style.css','js/app.js','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png','data/books.json','midi/index.json'];
+const SHELL_FILES = ['index.html','manifest.webmanifest','css/style.css','js/app.js','js/app.js?v=audio-20261229','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png','data/books.json','midi/index.json'];
 const LIB_URL = 'https://cdn.jsdelivr.net/combine/npm/tone@14.7.58,npm/@magenta/music@1.23.1/es6/core.js,npm/focus-visible@5,npm/html-midi-player@1.5.0';
 const LIB_HOSTS = ['cdn.jsdelivr.net','storage.googleapis.com','fonts.googleapis.com','fonts.gstatic.com'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{

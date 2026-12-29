@@ -20,6 +20,50 @@
   }
   setPlaybackAudioSession();
 
+  // BEGIN playback audio compatibility
+  // Magenta 1.23.1 uses the global Tone.js AudioContext (not a separate native context).
+  class AudioPlaybackError extends Error {}
+  function playbackContext() {
+    const tone = window.Tone;
+    return tone && (typeof tone.getContext === 'function' ? tone.getContext() : tone.context);
+  }
+  function playbackContextState() {
+    const ctx = playbackContext();
+    return ctx && (ctx.rawContext?.state || ctx.state);
+  }
+  function playbackClockMs() {
+    const ctx = playbackContext();
+    const t = ctx && (ctx.rawContext?.currentTime ?? ctx.currentTime);
+    return typeof t === 'number' ? t * 1000 : performance.now();
+  }
+  // IMPORTANT: call this directly from the user's click, before any await/fetch.
+  // Tone.start() resumes the same context used by all four Magenta players.
+  function resumePlaybackAudio(timeoutMs = 5000) {
+    setPlaybackAudioSession();
+    const tone = window.Tone;
+    const ctx = playbackContext();
+    if (!ctx) return Promise.reject(new AudioPlaybackError('音声ライブラリを読み込めませんでした'));
+    if (playbackContextState() === 'running') return Promise.resolve();
+    let resumed;
+    try {
+      resumed = typeof tone.start === 'function' ? tone.start() : ctx.resume();
+    } catch (e) {
+      return Promise.reject(new AudioPlaybackError('音声を有効にできませんでした'));
+    }
+    let timer;
+    return Promise.race([
+      Promise.resolve(resumed).then(() => {
+        if (playbackContextState() !== 'running') throw new AudioPlaybackError('音声が再開されませんでした');
+      }),
+      new Promise((_, reject) => {
+        timer = setTimeout(() => reject(new AudioPlaybackError('音声の有効化がタイムアウトしました')), timeoutMs);
+      })
+    ]).catch(e => {
+      throw e instanceof AudioPlaybackError ? e : new AudioPlaybackError('音声を有効にできませんでした');
+    }).finally(() => clearTimeout(timer));
+  }
+  // END playback audio compatibility
+
   const listEl = document.getElementById('hymnList');
   const searchInput = document.getElementById('searchInput');
   const clearSearchBtn = document.getElementById('clearSearchBtn');
@@ -808,7 +852,15 @@
     if (h.amenMidi) ensureLoaded(amenPlayer, h.amenMidi, AMEN_TEMPO_RATE, 'main').catch(ignore);
   }
 
+  function onAudioError(e) {
+    console.error(e);
+    stopPlayback();
+    const hint = playbackContext() ? '消音モード・音量・Bluetooth接続を確認し、もう一度「演奏開始」を押してください。' : 'インターネット接続を確認してページを再読み込みしてください。';
+    onSequenceEnd('音声を再生できませんでした。' + hint);
+  }
+
   function onLoadError(e, srcPath) {
+    if (e instanceof AudioPlaybackError) { onAudioError(e); return; }
     console.error(e);
     onSequenceEnd('音源を読み込めませんでした。電波のよい所で、もう一度「演奏開始」を押してください。');
   }
@@ -819,7 +871,7 @@
 
   function beginSection(el) {
     const ns = el.noteSequence;
-    section = { start: performance.now(), dur: Math.max(1, ((ns && ns.totalTime) || 1) * 1000) };
+    section = { start: playbackClockMs(), dur: Math.max(1, ((ns && ns.totalTime) || 1) * 1000) };
   }
 
   function progressText() {
@@ -848,7 +900,7 @@
     const t = progressText();
     progressLabel.textContent = section ? t.label : '準備中…';
     progressSub.textContent = section ? t.sub : '';
-    const ratio = section ? Math.min(1, (performance.now() - section.start) / section.dur) : 0;
+    const ratio = section ? Math.min(1, (playbackClockMs() - section.start) / section.dur) : 0;
     progressFill.style.width = `${(ratio * 100).toFixed(1)}%`;
     progressRaf = requestAnimationFrame(updateProgress);
   }
@@ -868,6 +920,8 @@
         ok = await ensureLoaded(el, url, rate, variant);
       }
       if (!ok || token !== playToken) return;
+      await resumePlaybackAudio();
+      if (token !== playToken) return;
       el.currentTime = 0;
       el.start();
       beginSection(el);
@@ -914,6 +968,8 @@
       if (repeatTarget !== 0) jobs.push(ensureLoaded(finalPlayer, verseSource(h,repeatTarget), rate, 'final'));
       const oks = await Promise.all(jobs);
       if (token !== playToken || oks.some(ok => !ok)) return;
+      await resumePlaybackAudio();
+      if (token !== playToken) return;
       // 準備中にテンポのツマミが動いていたら、新しい速さでそろえ直す
       if (selectedTempoRate !== rate) {
         startPerformance(h, withIntro);
@@ -993,10 +1049,12 @@
   function startSequence(withIntro, withAmen) {
     const h = selectedHymn;
     if (!isPlayable(h)) return;
-    setPlaybackAudioSession();
     stopPlayback(); // 演奏中なら止める（ボタンを押した＝明示的な切り替え）
     applyDefaultsFor(h); // 演奏中に別の曲を選んでいた場合は、ここでその曲の節数にする
     pauseRecording1954();
+    // ユーザー操作の同期処理内で再開を要求する。MIDI読み込みを先に待たない。
+    const audioReady = resumePlaybackAudio();
+    const token = playToken;
     playingHymn = h;
     useAmen = withAmen;
 
@@ -1008,7 +1066,14 @@
     refreshUi();
     kickProgress();
     syncWakeLock();
-    startPerformance(h, withIntro);
+    audioReady.then(() => {
+      if (token === playToken) {
+        watchPlaybackAudio();
+        startPerformance(h, withIntro);
+      }
+    }).catch(e => {
+      if (token === playToken) onAudioError(e);
+    });
   }
 
   // 演奏開始ボタン：前奏・アーメンの設定にしたがって始める（B-1）
@@ -1299,7 +1364,7 @@
     const { el, variant } = part;
     const url = variant==='intro' ? playingHymn.midi : verseSource(playingHymn,playCount);
     // いまの位置（元の楽譜の時間）を、新しい速さでの位置に直す
-    const elapsed = (performance.now() - section.start) / 1000;
+    const elapsed = (playbackClockMs() - section.start) / 1000;
     const pos = (elapsed * oldRate) / newRate;
     let seq;
     let timing;
@@ -1346,10 +1411,15 @@
     // 途中から鳴らすために手を加えた版なので、次にこのプレーヤーを使うときは作り直す
     st.key = `${url}@${newRate}#${variant}#${voice}#resumed`;
     st.timing = timing;
+    try { await resumePlaybackAudio(); } catch (e) {
+      if (token === playToken && my === tempoSwitchSeq) onAudioError(e);
+      return;
+    }
+    if (token !== playToken || my !== tempoSwitchSeq || mySeq !== st.seq) return;
     el.currentTime = 0;
     el.start();
     // 進み具合の表示は、節全体の中での位置のまま続ける
-    section = { start: performance.now() - pos * 1000, dur: Math.max(1, (fullTime || 1) * 1000) };
+    section = { start: playbackClockMs() - pos * 1000, dur: Math.max(1, (fullTime || 1) * 1000) };
     preloadUpcoming(newRate, el);
   }
 
@@ -1414,10 +1484,38 @@
     }
   }
 
-  // 別のアプリから戻ったときは、画面維持を取り直す（ブラウザは裏に回ると自動で解除する）
+  // Safari は画面ロックやアプリ切替で音声を中断することがある。
+  // 演奏中だけ復帰を試す。失敗時は停止し、次のタップで再開できるようにする。
+  let recoveringAudioToken = null;
+  function recoverPlaybackAudio() {
+    if (!isActive() || document.visibilityState !== 'visible' ||
+        playbackContextState() === 'running' || recoveringAudioToken === playToken) return;
+    const token = playToken;
+    recoveringAudioToken = token;
+    resumePlaybackAudio().catch(e => {
+      if (token === playToken && isActive() && document.visibilityState === 'visible') onAudioError(e);
+    }).finally(() => {
+      if (recoveringAudioToken === token) recoveringAudioToken = null;
+    });
+  }
+  // 電話・オーディオ出力切替など、画面遷移を伴わない中断にも対応する。
+  let watchedPlaybackContext = null;
+  function watchPlaybackAudio() {
+    const ctx = playbackContext();
+    const raw = ctx && (ctx.rawContext || ctx);
+    if (!raw || raw === watchedPlaybackContext || typeof raw.addEventListener !== 'function') return;
+    if (watchedPlaybackContext) watchedPlaybackContext.removeEventListener('statechange', recoverPlaybackAudio);
+    watchedPlaybackContext = raw;
+    raw.addEventListener('statechange', recoverPlaybackAudio);
+  }
+  // 別のアプリから戻ったときは、画面維持と音声の状態を確認する。
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'visible') syncWakeLock();
+    if (document.visibilityState === 'visible') {
+      syncWakeLock();
+      recoverPlaybackAudio();
+    }
   });
+  window.addEventListener('pageshow', recoverPlaybackAudio);
 
   wakeLockBtn.onclick = () => {
     wakeAlways = !wakeAlways;
