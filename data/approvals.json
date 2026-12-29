@@ -2012,10 +2012,10 @@
       "date": "2026-12-07"
     },
     "midi/21/258.mid": {
-      "sha256": "ed3585f024726f17a1043b61c9ac910850c83725bc8cf6070a92a3ac43fb5aaa",
+      "sha256": "2abcf6061341bf574e87ad20bb4db3ca1f9c21bfe33f670069ccfba1d449c92b",
       "reviewer": "ecclesia-sys-jp",
-      "basis": "管理者による候補一括公開承認 / Sanbika21@acc3ad78eed19f7bb2fe0b47f1cd8fa4f2a4f29b",
-      "date": "2026-12-07"
+      "basis": "管理者による候補一括公開承認 / Sanbika21@acc3ad78eed19f7bb2fe0b47f1cd8fa4f2a4f29b / 管理者の反復修正・公開指示（2026-12-29）。既存四声の冒頭8小節を反復、他の音符・テンポは不変。旧SHA256=ed3585f024726f17a1043b61c9ac910850c83725bc8cf6070a92a3ac43fb5aaa",
+      "date": "2026-12-29"
     },
     "midi/21/258_a.mid": {
       "sha256": "8368f74af48739dce25a0b72acedfb5321444b0f688ec3c5ab793b62345d29c0",
