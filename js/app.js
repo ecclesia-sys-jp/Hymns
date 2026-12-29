@@ -21,8 +21,10 @@
   setPlaybackAudioSession();
 
   // BEGIN playback audio compatibility
-  // Magenta 1.23.1 uses the global Tone.js AudioContext (not a separate native context).
-  class AudioPlaybackError extends Error {}
+  // Magenta 1.23.1 uses the global Tone.js AudioContext.
+  class AudioPlaybackError extends Error {
+    constructor(message, code) { super(message); this.code = code; }
+  }
   function playbackContext() {
     const tone = window.Tone;
     return tone && (typeof tone.getContext === 'function' ? tone.getContext() : tone.context);
@@ -36,31 +38,70 @@
     const t = ctx && (ctx.rawContext?.currentTime ?? ctx.currentTime);
     return typeof t === 'number' ? t * 1000 : performance.now();
   }
-  // IMPORTANT: call this directly from the user's click, before any await/fetch.
-  // Tone.start() resumes the same context used by all four Magenta players.
-  function resumePlaybackAudio(timeoutMs = 5000) {
+  // iOS: a zero-valued buffer on the EXISTING context, only in a direct play gesture.
+  // No audible tone, no new context, and no automatic music playback.
+  function warmPlaybackContext(raw) {
+    let source;
+    try {
+      if (!raw || typeof raw.createBufferSource !== 'function') return;
+      source = raw.createBufferSource();
+      source.buffer = raw.createBuffer(1, 1, raw.sampleRate);
+      source.connect(raw.destination);
+      source.onended = () => { try { source.disconnect(); } catch(e) {} };
+      source.start(0);
+    } catch(e) { try { source?.disconnect(); } catch(_) {} }
+  }
+  // Safari can resolve the resume promise before its state changes, or leave it
+  // pending while displaying a system confirmation. Observe the real state,
+  // rather than treating the first promise settlement as the definitive result.
+  function resumePlaybackAudio(timeoutMs = 15000, userGesture = false) {
     setPlaybackAudioSession();
     const tone = window.Tone;
     const ctx = playbackContext();
-    if (!ctx) return Promise.reject(new AudioPlaybackError('音声ライブラリを読み込めませんでした'));
+    if (!ctx) return Promise.reject(new AudioPlaybackError('音声ライブラリを読み込めませんでした','A01'));
     if (playbackContextState() === 'running') return Promise.resolve();
-    let resumed;
-    try {
-      resumed = typeof tone.start === 'function' ? tone.start() : ctx.resume();
-    } catch (e) {
-      return Promise.reject(new AudioPlaybackError('音声を有効にできませんでした'));
+    const raw = ctx.rawContext || ctx;
+    if (playbackContextState() === 'closed') return Promise.reject(new AudioPlaybackError('音声処理が終了しています','A02'));
+    const requests = [];
+    const request = fn => {
+      try { requests.push(Promise.resolve(fn())); }
+      catch(e) { requests.push(Promise.reject(e)); }
+    };
+    // In interrupted state use the underlying context directly. On the initial
+    // user tap both routes are requested synchronously, before any async work.
+    if (typeof tone.start === 'function') request(() => tone.start());
+    else if (typeof ctx.resume === 'function') request(() => ctx.resume());
+    if (raw !== ctx && typeof raw.resume === 'function' &&
+        (userGesture || playbackContextState() === 'interrupted' || !requests.length)) {
+      request(() => raw.resume());
     }
-    let timer;
-    return Promise.race([
-      Promise.resolve(resumed).then(() => {
-        if (playbackContextState() !== 'running') throw new AudioPlaybackError('音声が再開されませんでした');
-      }),
-      new Promise((_, reject) => {
-        timer = setTimeout(() => reject(new AudioPlaybackError('音声の有効化がタイムアウトしました')), timeoutMs);
-      })
-    ]).catch(e => {
-      throw e instanceof AudioPlaybackError ? e : new AudioPlaybackError('音声を有効にできませんでした');
-    }).finally(() => clearTimeout(timer));
+    if (userGesture && isIOS()) warmPlaybackContext(raw);
+
+    return new Promise((resolve,reject) => {
+      let done = false, poll, timeout;
+      const finish = (error) => {
+        if (done) return;
+        done = true; clearInterval(poll); clearTimeout(timeout);
+        if (error) reject(error); else resolve();
+      };
+      const check = () => {
+        const state = playbackContextState();
+        if (state === 'running') finish();
+        else if (state === 'closed') finish(new AudioPlaybackError('音声処理が終了しています','A02'));
+      };
+      poll = setInterval(check, 100);
+      timeout = setTimeout(() => {
+        check();
+        if (done) return;
+        const state = playbackContextState();
+        finish(new AudioPlaybackError('音声の有効化がタイムアウトしました',
+          state === 'interrupted' ? 'A04' : state === 'suspended' ? 'A03' : 'A05'));
+      }, timeoutMs);
+      // Handle rejected resume promises; another route or a later state change
+      // can still succeed. Never treat a rejected promise as permission.
+      for (const p of requests) p.then(check, check);
+      check();
+    });
   }
   // END playback audio compatibility
 
@@ -855,8 +896,10 @@
   function onAudioError(e) {
     console.error(e);
     stopPlayback();
-    const hint = playbackContext() ? '消音モード・音量・Bluetooth接続を確認し、もう一度「演奏開始」を押してください。' : 'インターネット接続を確認してページを再読み込みしてください。';
-    onSequenceEnd('音声を再生できませんでした。' + hint);
+    const hint = !playbackContext() ? 'インターネット接続を確認してページを再読み込みしてください。' :
+      isIOS() ? 'もう一度「演奏開始」を押してください。アプリ内ブラウザの場合はSafariで直接開いてお試しください。' :
+      'もう一度「演奏開始」を押してください。音量や出力先も確認してください。';
+    onSequenceEnd('音声を再生できませんでした（' + (e.code || 'A05') + '）。' + hint);
   }
 
   function onLoadError(e, srcPath) {
@@ -1053,7 +1096,7 @@
     applyDefaultsFor(h); // 演奏中に別の曲を選んでいた場合は、ここでその曲の節数にする
     pauseRecording1954();
     // ユーザー操作の同期処理内で再開を要求する。MIDI読み込みを先に待たない。
-    const audioReady = resumePlaybackAudio();
+    const audioReady = resumePlaybackAudio(15000, true);
     const token = playToken;
     playingHymn = h;
     useAmen = withAmen;
@@ -1062,7 +1105,7 @@
     playCount = withIntro ? 0 : 1;
     section = null;
     setSettingsOpen(false);
-    setStatus('準備しています…');
+    setStatus('音声を準備しています… 確認画面が出た場合は内容を確認してください。');
     refreshUi();
     kickProgress();
     syncWakeLock();
