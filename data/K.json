@@ -248,12 +248,13 @@
     "verses": null,
     "status": "pending",
     "cr": "",
-    "sourceNote": "共通曲だが易しい伴奏一覧外・原譜と音源の照合待ち",
+    "sourceNote": "21版参考伴奏（管理者指示により共用）・原譜と音源の照合未実施",
     "scorePdfPage": 25,
     "indexPdfPage": 5,
     "related21": [
       "62"
-    ]
+    ],
+    "reuse21": "62"
   },
   {
     "num": "20",
@@ -385,12 +386,13 @@
     "verses": null,
     "status": "pending",
     "cr": "",
-    "sourceNote": "共通曲だが易しい伴奏一覧外・原譜と音源の照合待ち",
+    "sourceNote": "21版参考伴奏（管理者指示により共用）・原譜と音源の照合未実施",
     "scorePdfPage": 34,
     "indexPdfPage": 4,
     "related21": [
       "32"
-    ]
+    ],
+    "reuse21": "32"
   },
   {
     "num": "28",
@@ -489,12 +491,13 @@
     "verses": null,
     "status": "pending",
     "cr": "",
-    "sourceNote": "共通曲だが易しい伴奏一覧外・原譜と音源の照合待ち",
+    "sourceNote": "21版参考伴奏（管理者指示により共用）・原譜と音源の照合未実施",
     "scorePdfPage": 40,
     "indexPdfPage": 4,
     "related21": [
       "85"
-    ]
+    ],
+    "reuse21": "85"
   },
   {
     "num": "34",
