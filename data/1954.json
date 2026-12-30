@@ -4999,12 +4999,12 @@
   {
     "num": "336",
     "title": "主イエスよ十字架を",
-    "tune": "",
+    "tune": "ELLESDIE",
     "verses": null,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 366–367頁／構造暫定",
+    "sourceNote": "原譜PDF 366–367頁／構造暫定／2026-12-30 PD楽譜（Mozart作とされる旋律 Christian Lyre 1831、H. P. Main 編曲 1872、Public Domain）に基づくMIDIを登録（出典 library.timelesstruths.org/music/Jesus_I_My_Cross_Have_Taken/ ）・1954年版原譜の和声との照合は未実施",
     "category": "信仰の生活",
     "sourceId": "H1954-336"
   },
