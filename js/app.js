@@ -660,9 +660,14 @@
 
   const baseSeqCache = new Map();
 
-  // 1954年版146番の冒頭は第1節だけ。結合キーを通信には使用しない。
+  // ハレルヤ3唱がつく曲（21の328番、1954年版146番、第二編247番）：
+  // 前奏＝ハレルヤ3唱→メロディー、通常の節＝メロディーのみ、最終節のあと＝自動でハレルヤ3唱。
+  // h.openingUrl はハレルヤ3唱の音源。結合キーを通信には使用しない。
   function verseSource(h,k) {
-    return k===1 && h.openingUrl ? h.openingUrl+'|'+h.midi : h.midi;
+    return h.midi;
+  }
+  function preludeSource(h) {
+    return h.openingUrl ? h.openingUrl+'|'+h.midi : h.midi;
   }
   function getBaseSequence(url) {
     if(url.includes('|')){
@@ -889,8 +894,9 @@
     const ignore = () => {};
     ensureLoaded(player, verseSource(h,1), selectedTempoRate, 'mid').catch(ignore);
     ensureLoaded(finalPlayer, verseSource(h,repeatTarget), selectedTempoRate, 'final').catch(ignore);
-    ensureLoaded(introPlayer, h.midi, selectedTempoRate, 'intro').catch(ignore);
-    if (h.amenMidi) ensureLoaded(amenPlayer, h.amenMidi, AMEN_TEMPO_RATE, 'main').catch(ignore);
+    ensureLoaded(introPlayer, preludeSource(h), selectedTempoRate, 'intro').catch(ignore);
+    if (h.openingUrl) ensureLoaded(amenPlayer, h.openingUrl, selectedTempoRate, 'main').catch(ignore);
+    else if (h.amenMidi) ensureLoaded(amenPlayer, h.amenMidi, AMEN_TEMPO_RATE, 'main').catch(ignore);
   }
 
   function onAudioError(e) {
@@ -923,9 +929,9 @@
     if (phase === 'verses') {
       const fin = isFinalVerse(playCount);
       const of = total === '∞' ? '連続（停止を押すまで）' : `全${total}節`;
-      return { label: `${playCount}節目`, sub: fin ? (useAmen ? `${of}・最後の節（このあとアーメン）` : `${of}・最後の節`) : of };
+      return { label: `${playCount}節目`, sub: fin ? (playingHymn?.openingUrl ? `${of}・最後の節（このあとハレルヤ）` : useAmen ? `${of}・最後の節（このあとアーメン）` : `${of}・最後の節`) : of };
     }
-    if (phase === 'amen') return { label: 'アーメン', sub: '' };
+    if (phase === 'amen') return { label: playingHymn?.openingUrl ? 'ハレルヤ' : 'アーメン', sub: '' };
     return { label: '—', sub: '' };
   }
 
@@ -1001,12 +1007,14 @@
   async function startPerformance(h, withIntro) {
     const token = playToken;
     const rate = selectedTempoRate;
-    amenReady = (useAmen && h.amenMidi)
+    amenReady = h.openingUrl
+      ? ensureLoaded(amenPlayer, h.openingUrl, rate, 'main').catch(() => false)
+      : (useAmen && h.amenMidi)
       ? ensureLoaded(amenPlayer, h.amenMidi, AMEN_TEMPO_RATE, 'main').catch(() => false)
       : Promise.resolve(false);
     try {
       const jobs = [];
-      if (withIntro) jobs.push(ensureLoaded(introPlayer, h.midi, rate, 'intro'));
+      if (withIntro) jobs.push(ensureLoaded(introPlayer, preludeSource(h), rate, 'intro'));
       if (repeatTarget !== 1) jobs.push(ensureLoaded(player, verseSource(h,1), rate, 'mid'));
       if (repeatTarget !== 0) jobs.push(ensureLoaded(finalPlayer, verseSource(h,repeatTarget), rate, 'final'));
       const oks = await Promise.all(jobs);
@@ -1025,7 +1033,7 @@
     }
     if (withIntro) {
       phase = 'prelude';
-      setStatus(`前奏を演奏中（このあと${repeatTarget === 0 ? '連続で' : repeatTarget + '節'}${useAmen ? '、最後にアーメン' : ''}）`);
+      setStatus(`前奏を演奏中（このあと${repeatTarget === 0 ? '連続で' : repeatTarget + '節'}${h.openingUrl ? '、最後にハレルヤ' : useAmen ? '、最後にアーメン' : ''}）`);
       introPlayer.currentTime = 0;
       introPlayer.start();
       beginSection(introPlayer);
@@ -1038,6 +1046,24 @@
   function finishOrAmen() {
     const h = playingHymn;
     const token = playToken;
+    if (h.openingUrl) {
+      // ハレルヤ3唱の曲：指定の節数のあと、アーメンの設定にかかわらず自動でハレルヤ3唱
+      phase = 'amen';
+      setStatus('息継ぎのあと、ハレルヤを弾きます');
+      breathTimer = setTimeout(async () => {
+        breathTimer = null;
+        if (token !== playToken) return;
+        const ok = await amenReady;
+        if (token !== playToken) return;
+        if (!ok) {
+          onSequenceEnd('演奏が終わりました。ハレルヤの音源を読み込めなかったため、ハレルヤは省きました。');
+          return;
+        }
+        setStatus('ハレルヤを演奏中');
+        playOn(amenPlayer, h.openingUrl, 'main', selectedTempoRate, true);
+      }, Math.round(AMEN_BREATH_SEC * 1000));
+      return;
+    }
     if (!useAmen) {
       onSequenceEnd(`演奏が終わりました（${hymnLabel(h)}）`);
       return;
@@ -1171,7 +1197,7 @@
     }
 
     if (phase === 'amen' && source === amenPlayer) {
-      onSequenceEnd(`演奏が終わりました（${hymnLabel(h)}・アーメンまで）`);
+      onSequenceEnd(`演奏が終わりました（${hymnLabel(h)}・${h.openingUrl ? 'ハレルヤ' : 'アーメン'}まで）`);
     }
   }
 
@@ -1380,7 +1406,7 @@
 
   async function switchTempoNow(oldRate, newRate) {
     if (phase === 'amen') {
-      flashNote('アーメンは決まった速度で弾きます。速度は次の演奏から変わります');
+      flashNote(playingHymn?.openingUrl ? 'ハレルヤは、この速さで弾きます。速度は次の演奏から変わります' : 'アーメンは決まった速度で弾きます。速度は次の演奏から変わります');
       return;
     }
     if (tempoSwitching) return;       // 切り替えの途中：終わったところで最新の速さに合わせ直す
@@ -1405,7 +1431,7 @@
     const token = playToken;
     const my = ++tempoSwitchSeq;
     const { el, variant } = part;
-    const url = variant==='intro' ? playingHymn.midi : verseSource(playingHymn,playCount);
+    const url = variant==='intro' ? preludeSource(playingHymn) : verseSource(playingHymn,playCount);
     // いまの位置（元の楽譜の時間）を、新しい速さでの位置に直す
     const elapsed = (playbackClockMs() - section.start) / 1000;
     const pos = (elapsed * oldRate) / newRate;
@@ -1663,10 +1689,11 @@
         if (h.playbackMode === 'opening_closing_refrain') {
           const refrain = base.replace(/\.mid$/, '_h.mid');
           h.approved &&= /^[a-f0-9]{64}$/.test(data.files[refrain] || '');
+          h.refrainUrl = h.approved ? refrain+'?v='+data.files[refrain] : '';
         }
         h.midi=h.approved?base+'?v='+hash:'';
         h.amenMidi=h.approved && /^[a-f0-9]{64}$/.test(ah||'')?amen+'?v='+ah:'';
-        h.sharedFrom21='';h.openingUrl='';
+        h.sharedFrom21='';h.openingUrl=h.refrainUrl||'';
         h._midiChecked=true;
       });
       // 1954年版・こどもさんびか：既存の21版音源への参照。公開承認のない音源には接続しない。
@@ -1677,12 +1704,13 @@
         const src=by21.get(h.reuse21);
         if(!src||!isPlayable(src))return;
         if(h.book==='K' && src.playbackMode==='opening_closing_refrain')return;
-        if(h.book==='II'&&(src.playbackMode||h.opening21Hash))return;
+        if(h.book==='II'&&src.playbackMode&&!(h.num==='247'&&src.num==='328'))return;
+        if(h.book==='II'&&!src.playbackMode&&h.opening21Hash)return;
         if(h.book==='1954'||h.book==='II'){
           if(h.reuse21Hash!==data.files[getCandidateMidiPath(src)])return;
           if(src.playbackMode==='opening_closing_refrain'){
             const key='midi/21/328_h.mid';
-            if(h.num!=='146'||src.num!=='328'||!h.opening21Hash||data.files[key]!==h.opening21Hash)return;
+            if(!((h.book==='1954'&&h.num==='146')||(h.book==='II'&&h.num==='247'))||src.num!=='328'||!h.opening21Hash||data.files[key]!==h.opening21Hash)return;
             h.openingUrl=key+'?v='+h.opening21Hash;
           }else if(h.opening21Hash)return;
         }

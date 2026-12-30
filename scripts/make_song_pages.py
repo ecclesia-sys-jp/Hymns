@@ -58,14 +58,14 @@ def resolve_audio(book, hymn, by21, files):
     special = source.get('playbackMode') == 'opening_closing_refrain'
     if book == 'K' and special:
         return None
-    if book == 'II' and (special or hymn.get('opening21Hash')):
+    if book == 'II' and not special and hymn.get('opening21Hash'):
         return None
     if book in ('1954', 'II'):
         if files[main] != hymn.get('reuse21Hash'):
             return None
         opening = hymn.get('opening21Hash')
         if special:
-            if (hymn['num'], num) != ('146', '328') or not opening or files.get('midi/21/328_h.mid') != opening:
+            if (book, hymn['num'], num) not in (('1954', '146', '328'), ('II', '247', '328')) or not opening or files.get('midi/21/328_h.mid') != opening:
                 return None
         elif opening:
             return None
