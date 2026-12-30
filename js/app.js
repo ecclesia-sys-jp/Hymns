@@ -661,13 +661,13 @@
   const baseSeqCache = new Map();
 
   // ハレルヤ3唱がつく曲（21の328番、1954年版146番、第二編247番）：
-  // 前奏＝ハレルヤ3唱→メロディー、通常の節＝メロディーのみ、最終節のあと＝自動でハレルヤ3唱。
+  // 前奏＝メロディーのみ、第1節の前＝ハレルヤ3唱→メロディー、第2節以降＝メロディーのみ、最終節のあと＝自動でハレルヤ3唱。
   // h.openingUrl はハレルヤ3唱の音源。結合キーを通信には使用しない。
   function verseSource(h,k) {
-    return h.midi;
+    return k===1 && h.openingUrl ? h.openingUrl+'|'+h.midi : h.midi;
   }
   function preludeSource(h) {
-    return h.openingUrl ? h.openingUrl+'|'+h.midi : h.midi;
+    return h.midi;
   }
   function getBaseSequence(url) {
     if(url.includes('|')){
