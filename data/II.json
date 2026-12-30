@@ -2667,7 +2667,14 @@
     "old": "21対応候補 328",
     "status": "pending",
     "cr": "",
-    "sourceNote": "出版局資料 2026-11-01：原詞 PD／日本語歌詞 PD／曲 PD"
+    "sourceNote": "出版局資料 2026-11-01：原詞 PD／日本語歌詞 PD／曲 PD。21版参考伴奏（管理者指示により共用）・原譜と音源の照合未実施",
+    "related21": [
+      "328"
+    ],
+    "reuse21": "328",
+    "reuse21Hash": "a5a5cec7264963cd399733ce30ed334d3cea764d51e54176910c9ac97ce2477b",
+    "reuseNote": "冒頭のハレルヤ3唱は前奏に、最後のハレルヤ3唱は指定の節数のあとに演奏します。",
+    "opening21Hash": "8e62c3298bcf9b3570015fde1d05d86f021930a5fd57fb3602d6dff7e155c14d"
   },
   {
     "num": "248",
