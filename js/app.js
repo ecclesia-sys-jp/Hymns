@@ -190,7 +190,7 @@
   }
 
   function isPlayable(h) {
-    return Boolean(h && h.midi && h.approved && (['pd','melody_pd','licensed'].includes(h.status) || (['K','1954'].includes(h.book) && h.sharedFrom21 && h.status!=='copyrighted')));
+    return Boolean(h && h.midi && h.approved && (['pd','melody_pd','licensed'].includes(h.status) || (['K','1954','II'].includes(h.book) && h.sharedFrom21 && h.status!=='copyrighted')));
   }
 
   function formatPaddedNum(numStr) { return String(numStr).replace(/^\d+/, n => n.padStart(3, '0')); }
@@ -1673,11 +1673,12 @@
       // 自前の承認済み音源を優先。参照元の権利分類は変更せず、アーメンも自動共用しない。
       const by21=new Map(hymns.filter(h=>h.book==='21').map(h=>[h.num,h]));
       hymns.forEach(h=>{
-        if(!['K','1954'].includes(h.book)||h.status==='copyrighted'||h.approved||typeof h.reuse21!=='string'||!/^[1-9][0-9]*[A-Z]?(?:-[A-Z0-9]+)?$/.test(h.reuse21)||!Array.isArray(h.related21)||!h.related21.includes(h.reuse21))return;
+        if(!['K','1954','II'].includes(h.book)||h.status==='copyrighted'||h.approved||typeof h.reuse21!=='string'||!/^[1-9][0-9]*[A-Z]?(?:-[A-Z0-9]+)?$/.test(h.reuse21)||!Array.isArray(h.related21)||!h.related21.includes(h.reuse21))return;
         const src=by21.get(h.reuse21);
         if(!src||!isPlayable(src))return;
         if(h.book==='K' && src.playbackMode==='opening_closing_refrain')return;
-        if(h.book==='1954'){
+        if(h.book==='II'&&(src.playbackMode||h.opening21Hash))return;
+        if(h.book==='1954'||h.book==='II'){
           if(h.reuse21Hash!==data.files[getCandidateMidiPath(src)])return;
           if(src.playbackMode==='opening_closing_refrain'){
             const key='midi/21/328_h.mid';

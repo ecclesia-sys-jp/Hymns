@@ -47,7 +47,7 @@ def resolve_audio(book, hymn, by21, files):
         return ('専用', '')
     num = hymn.get('reuse21')
     related = hymn.get('related21')
-    if (book not in ('K', '1954') or hymn['status'] == 'copyrighted'
+    if (book not in ('K', '1954', 'II') or hymn['status'] == 'copyrighted'
             or not isinstance(num, str) or not re.fullmatch(NUMBER, num)
             or not isinstance(related, list) or num not in related or num not in by21):
         return None
@@ -58,7 +58,9 @@ def resolve_audio(book, hymn, by21, files):
     special = source.get('playbackMode') == 'opening_closing_refrain'
     if book == 'K' and special:
         return None
-    if book == '1954':
+    if book == 'II' and (special or hymn.get('opening21Hash')):
+        return None
+    if book in ('1954', 'II'):
         if files[main] != hymn.get('reuse21Hash'):
             return None
         opening = hymn.get('opening21Hash')
