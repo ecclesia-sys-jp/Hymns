@@ -4782,6 +4782,12 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2026-12-16 管理者からThe Holy Well（1878）の移調版MIDIの登録依頼。歌唱確認済み。（管理者のサイト登録依頼に基づく。独立の法的審査を意味しない）",
       "date": "2026-12-16"
+    },
+    "midi/1954/336.mid": {
+      "sha256": "20f63cbb74ede7de4f2f89b673a0475d827adbe0c09f7a1dc92989b53b35728f",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-30 管理者からELLESDIE（Mozart作とされる旋律 1831／H. P. Main編曲 1872、Public Domain表示の楽譜）を基にしたMIDIの公開指示。1954年版原譜との和声照合は未実施。（管理者のサイト登録依頼に基づく。独立の法的審査を意味しない）",
+      "date": "2026-12-30"
     }
   }
 }
