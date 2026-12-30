@@ -542,7 +542,7 @@
       }
     }
     // 演奏できる曲でも、権利者の記載がある場合（歌詞の権利者、出版局以外の和声づけなど）はパネルに表示
-    const holder = h && !compact && h.sharedFrom21 ? `${h.reuseNote||''}讃美歌21・${h.sharedFrom21}番の公開済み音源です。調・リズム・節数をご確認ください。` : (h && !compact && h.cr ? `権利者：${h.cr}` : '');
+    const holder = h && !compact && h.sharedFrom21 ? `${h.reuseNote||''}讃美歌21・${h.sharedFrom21}番の公開済み音源です。${h.amenMidi?'アーメンも21版の音源です。':''}調・リズム・節数をご確認ください。` : (h && !compact && h.cr ? `権利者：${h.cr}` : '');
     sheetHolder.textContent = holder;
     sheetHolder.hidden = !holder;
     const changed = playerSheet.classList.contains('compact') !== compact;
@@ -1696,8 +1696,8 @@
         h.sharedFrom21='';h.openingUrl=h.refrainUrl||'';
         h._midiChecked=true;
       });
-      // 1954年版・こどもさんびか：既存の21版音源への参照。公開承認のない音源には接続しない。
-      // 自前の承認済み音源を優先。参照元の権利分類は変更せず、アーメンも自動共用しない。
+      // 1954年版・第二編・こどもさんびか：既存の21版音源への参照。公開承認のない音源には接続しない。
+      // 自前の承認済み音源を優先。通常曲は参照元の公開承認済みアーメンも共用する。
       const by21=new Map(hymns.filter(h=>h.book==='21').map(h=>[h.num,h]));
       hymns.forEach(h=>{
         if(!['K','1954','II'].includes(h.book)||h.status==='copyrighted'||h.approved||typeof h.reuse21!=='string'||!/^[1-9][0-9]*[A-Z]?(?:-[A-Z0-9]+)?$/.test(h.reuse21)||!Array.isArray(h.related21)||!h.related21.includes(h.reuse21))return;
@@ -1714,7 +1714,9 @@
             h.openingUrl=key+'?v='+h.opening21Hash;
           }else if(h.opening21Hash)return;
         }
-        h.approved=true;h.midi=src.midi;h.amenMidi='';h.sharedFrom21=src.num;
+        h.approved=true;h.midi=src.midi;
+        h.amenMidi=src.playbackMode==='opening_closing_refrain'?'':src.amenMidi;
+        h.sharedFrom21=src.num;
       });
     } catch(e) { if(request!==indexRequest)return; console.warn('MIDI一覧を読めません',e); hymns.forEach(h=>{h.approved=false;h.midi='';h.amenMidi='';h.sharedFrom21='';h.openingUrl='';h._midiChecked=true;}); }
     if(isActive()&&playingHymn&&(previousMain!==playingHymn.midi||previousAmen!==playingHymn.amenMidi||previousOpening!==playingHymn.openingUrl)){stopPlayback();setStatus('音源の公開状態が更新されたため停止しました。');baseSeqCache.clear();syncWakeLock();}

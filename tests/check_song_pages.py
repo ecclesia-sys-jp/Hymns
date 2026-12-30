@@ -15,7 +15,7 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT/'_site'
 sys.path.insert(0, str(ROOT/'scripts'))
-from make_song_pages import BASE, LIMITS, read, resolve_audio
+from make_song_pages import BASE, LIMITS, read, resolve_audio, midi_path
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -86,7 +86,11 @@ def browser_checks(url, server, prefixes, screenshots):
                 assert state['num'] == num and state['verse'] == verses, state
                 assert state['voice'] == instrument and state['reference'] == reference, state
                 assert state['phase'] == 'idle' and state['focus'] != 'searchInput', state
-                assert not reference or not state['amen'], state
+                if reference:
+                    key = midi_path('21', reference).removesuffix('.mid') + '_a.mid'
+                    expected_amen = f'{key}?v={files[key]}' if key in files and reference != '328' else ''
+                    assert state['amen'] == expected_amen, state
+                    assert page.locator('#amenRow').evaluate('(el) => !el.hidden') == bool(expected_amen), state
                 assert page.url == base + path
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
             visit('index.html')
@@ -117,7 +121,7 @@ def browser_checks(url, server, prefixes, screenshots):
             visit('index.html?book=21&song=328')
             assert page.evaluate("selectedHymn.num==='328' && !selectedHymn.amenMidi")
             visit('index.html?book=1954&song=146')
-            assert page.evaluate("selectedHymn.openingUrl.startsWith('midi/21/328_h.mid?v=')")
+            assert page.evaluate("selectedHymn.openingUrl.startsWith('midi/21/328_h.mid?v=') && !selectedHymn.amenMidi")
             open_song('songs/21/493.html', '21', '493', 3, 'organ')
             page.fill('#searchInput', '493')
             page.locator('#hymnList .pin-btn').first.click()
