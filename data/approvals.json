@@ -4788,6 +4788,12 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2026-12-30 管理者からELLESDIE（Mozart作とされる旋律 1831／H. P. Main編曲 1872、Public Domain表示の楽譜）を基にしたMIDIの公開指示。1954年版原譜との和声照合は未実施。（管理者のサイト登録依頼に基づく。独立の法的審査を意味しない）",
       "date": "2026-12-30"
+    },
+    "midi/1954/447.mid": {
+      "sha256": "89635209719a66f47950499d2def95ad79f4035ab4f233bc07d7b624ac127bcf",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-30 管理者が1954年版447番と同一曲であると確認し、Courage（Arthur S. Sullivan 1871、Public Domain表示の楽譜）を基にしたMIDIの公開を指示。（管理者のサイト登録依頼に基づく。独立の法的審査を意味しない）",
+      "date": "2026-12-30"
     }
   }
 }
