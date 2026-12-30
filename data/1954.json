@@ -3322,12 +3322,12 @@
   {
     "num": "221",
     "title": "もろくにびと",
-    "tune": "",
+    "tune": "FIAT LUX",
     "verses": null,
     "old": "",
-    "status": "pending",
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "原譜PDF 249–249頁／構造暫定",
+    "sourceNote": "原譜PDF 249–249頁／構造暫定／2026-12-31 管理者確認・公開承認。1931年版との共通旋律による独自和声の伴奏と1954年版原譜のアーメン。伴奏和声は原譜と異なる。",
     "category": "教会",
     "sourceId": "H1954-221"
   },
@@ -3486,12 +3486,12 @@
   {
     "num": "233",
     "title": "主よみくにを",
-    "tune": "",
+    "tune": "BLESSED HOME",
     "verses": null,
     "old": "",
-    "status": "pending",
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "原譜PDF 261–261頁／構造暫定",
+    "sourceNote": "原譜PDF 261–261頁／構造暫定／2026-12-31 管理者確認・公開承認。1931年版との共通旋律による独自和声の伴奏と1954年版原譜のアーメン。伴奏和声は原譜と異なる。",
     "category": "教会",
     "sourceId": "H1954-233"
   },
@@ -4453,12 +4453,12 @@
   {
     "num": "297",
     "title": "あまつよろこび",
-    "tune": "",
+    "tune": "BENTLEY",
     "verses": null,
     "old": "",
-    "status": "pending",
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "原譜PDF 327–327頁／構造暫定",
+    "sourceNote": "原譜PDF 327–327頁／構造暫定／2026-12-31 管理者確認・公開承認。1931年版との共通旋律による独自和声の伴奏と1954年版原譜のアーメン。伴奏和声は原譜と異なる。",
     "category": "信仰の生活",
     "sourceId": "H1954-297"
   },
