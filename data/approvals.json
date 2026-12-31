@@ -4939,6 +4939,18 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2026-12-31 管理者のアーメン生成・公開指示。1954年版提供原譜から採譜、プログラムによる音高・音価検証済み。（独立の法的審査を意味しない。）",
       "date": "2026-12-31"
+    },
+    "midi/1954/025.mid": {
+      "sha256": "a779eafd73d6b8b2476814bcf2ab14030b6cb9e1bc321580ed9dff3762f71bf4",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供MIDIに public domain と明記。管理者の移調・公開指示に基づきヘ長調へ移調、原譜のBPMに調整。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/025_a.mid": {
+      "sha256": "fbb816e863e391881a7527f3f58e2aeabdd9f8ec71221a506d2dbf3df2e7683f",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者のアーメン生成・公開指示。1954年版原譜のアーメンを採譜し、音高・音価を検査。",
+      "date": "2026-12-31"
     }
   }
 }

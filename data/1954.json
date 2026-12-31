@@ -400,12 +400,12 @@
   {
     "num": "25",
     "title": "よをもるつきに",
-    "tune": "",
-    "verses": null,
+    "tune": "LUX PRIMA (Gounod)",
+    "verses": 3,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 50–50頁／構造暫定",
+    "sourceNote": "原譜PDF 50頁／2026-12-31 管理者提供MIDI（Lux Prima, Charles François Gounod、メタデータ public domain 表示）をト長調からヘ長調へ移調し、原譜指定♩=80に調整。本編音価・和声は提供MIDIを維持。アーメンは1954年版原譜を採譜。",
     "category": "礼拝",
     "sourceId": "H1954-025"
   },
