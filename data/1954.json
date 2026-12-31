@@ -6341,12 +6341,12 @@
   {
     "num": "433",
     "title": "みどりのしばに",
-    "tune": "",
-    "verses": null,
+    "tune": "HOMELAND (Stebbins)",
+    "verses": 2,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 463–463頁／構造暫定",
+    "sourceNote": "原譜PDF物理頁464／2026-12-31 管理者提供MIDI（The Homeland、George Coles Stebbins、1893年）を無改変で採用。アーメンは提供1954年版原譜より採譜、変ホ長調から本曲終止調ヘ長調に移調し終端テンポ♩=100に設定。管理者公開指示。",
     "category": "信仰の生活",
     "sourceId": "H1954-433"
   },

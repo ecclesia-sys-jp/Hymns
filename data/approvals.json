@@ -5059,6 +5059,18 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2026-12-31 管理者提供のPD表記付きBUNESSAN楽譜（444.pdf）から採譜した伴奏MIDI。1954年版テンポに調整。管理者視聴・公開承認済み。",
       "date": "2026-12-31"
+    },
+    "midi/1954/433.mid": {
+      "sha256": "858c63b9fea7fd38493b46b69c8cd3410e34f0958e46d7a7582b028bb3ce5412",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供MIDI The Homeland（George Stebbins）を無改変で使用。管理者公開指示。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/433_a.mid": {
+      "sha256": "6122b4d41e3a4ea0c457ba65c1c4ab00009451be69953cafc1a32e39f683b13c",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供1954年版の原譜アーメンを採譜し、添付本曲の終止調ヘ長調に移調、終端テンポに合わせた。管理者公開指示。",
+      "date": "2026-12-31"
     }
   }
 }
