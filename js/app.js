@@ -160,7 +160,7 @@
   let lastFiniteRepeat = 4;  // 「連続」を解除したときに戻す節数
   let introOn = true;        // 前奏あり／なし（B-1）
   let amenOn = true;         // アーメンあり／なし（アーメン音源がある曲だけ有効）
-  let voice = 'organ';       // 音色（B-11）
+  let voice = 'piano';       // 音色（B-11）：全歌集共通の既定値
   let voiceForBook = null;   // 既定音色を適用済みの歌集
   let playCount = 0;
   let phase = 'idle'; // 'idle' | 'prelude' | 'verses' | 'amen'
@@ -1285,12 +1285,12 @@
     updateSummary();
   }
 
-  // 選んだ曲の歌集で音色を決める。横断検索・プレイリストでも同じ。
+  // 全歌集でピアノを既定値にする。横断検索・プレイリストでも同じ。
   // 同じ歌集内では手動変更を維持し、演奏中の別曲選択だけでは変更しない。
   function applyVoiceDefaultFor(h) {
     if (!h || voiceForBook === h.book) return;
     voiceForBook = h.book;
-    voice = h.book === 'K' ? 'piano' : 'organ';
+    voice = 'piano';
     setSegActive('voiceSeg', voice);
   }
 
