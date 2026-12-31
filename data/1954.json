@@ -7734,12 +7734,12 @@
   {
     "num": "540",
     "title": "みめぐみあふるる",
-    "tune": "",
-    "verses": null,
+    "tune": "WINCHESTER NEW (FRANKFORT, CRASSELIUS)",
+    "verses": 1,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 574–574頁／構造暫定",
+    "sourceNote": "原譜PDF 574–574頁／構造暫定／2026-12-31 管理者提供PD表記付きMIDI（WINCHESTER NEW、Musikalisches Handbuch、1690年）を無改変で採用。アーメンは提供1954年版原譜より採譜し本曲の変ロ長調・4/4・♩=110に合わせた。管理者公開指示。",
     "category": "頌栄",
     "sourceId": "H1954-540"
   },
@@ -7763,12 +7763,12 @@
   {
     "num": "542",
     "title": "よをこぞりて",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. THOMAS",
+    "verses": 1,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 575–575頁／構造暫定",
+    "sourceNote": "原譜PDF 575–575頁／構造暫定／2026-12-31 管理者提供PD表記付きMusicXML（ST. THOMAS、Aaron Williams、1763年、Hymnary.org）をヘ長調からト長調に移調し四声伴奏MIDI化。4/4・♩=84。アーメンは提供1954年版原譜より採譜。管理者公開承認済み。",
     "category": "頌栄",
     "sourceId": "H1954-542"
   },

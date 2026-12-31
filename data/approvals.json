@@ -5107,6 +5107,30 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2026-12-31 管理者提供1954年版原譜のアーメンを採譜。管理者視聴・公開承認済み。",
       "date": "2026-12-31"
+    },
+    "midi/1954/540.mid": {
+      "sha256": "8c0d33185909b44cbb494392699852b7d1628605943656f2bca4c012b415ae1a",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD表記付きWINCHESTER NEW MIDIを無改変で採用。管理者公開指示。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/540_a.mid": {
+      "sha256": "c9989bd78f16bc3e277b9e65f940aa02f17c7b42e7c2fa98754ac38e161e628e",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供1954年版原譜のアーメンを採譜し、本曲の変ロ長調・テンポに合わせた。管理者公開指示。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/542.mid": {
+      "sha256": "bc00aa027c443f6bb9a80fdcaaa07659f1747c8ad4f1048dcd910a50a885c855",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD表記付きMusicXML（Hymnary.org）からト長調に移調し四声伴奏MIDI化。管理者公開承認済み。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/542_a.mid": {
+      "sha256": "37be0c37101131a6a7cefa4a76dee0480b2b873b247f33b47d380aef63487fa7",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供1954年版原譜のアーメンを採譜。管理者公開承認済み。",
+      "date": "2026-12-31"
     }
   }
 }
