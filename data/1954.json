@@ -6483,12 +6483,12 @@
   {
     "num": "444",
     "title": "よのはじめ",
-    "tune": "",
-    "verses": null,
+    "tune": "BUNESSAN",
+    "verses": 3,
     "old": "",
-    "status": "pending",
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "原譜PDF 475–475頁／構造暫定／出版局2026-11-01：（4）原作者著作権継承者管理 詞 Eleanor Farjeon",
+    "sourceNote": "原譜PDF 475–475頁／構造暫定／出版局2026-11-01：（4）原作者著作権継承者管理 詞 Eleanor Farjeon／2026-12-31 管理者提供PD表記付き楽譜（444.pdf、Traditional Gaelic）より伴奏採譜。1954年版のShaw編曲は使用せず、アーメンは独自制作。ハ長調・9/8・付点四分音符=46。管理者公開承認済み。歌詞は非公開。",
     "category": "信仰の生活",
     "sourceId": "H1954-444"
   },

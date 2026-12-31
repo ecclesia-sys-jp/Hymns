@@ -5047,6 +5047,18 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2026-12-31 管理者提供PD楽譜（ARIMATHEA、Charles F. Roper、1872年）から採譜したアーメンMIDI。管理者公開承認済み。",
       "date": "2026-12-31"
+    },
+    "midi/1954/444_a.mid": {
+      "sha256": "0482c26389dad9184992bee5be6238f551928193dd1478b00dc63d4a71239ac6",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供のPD表記付きBUNESSAN楽譜（444.pdf）を基にハ長調で独自制作したアーメンMIDI。管理者視聴・公開承認済み。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/444.mid": {
+      "sha256": "b840130dda58e7ccec7b994527a84f551fc90bdb1fa4671e24d6ada723811b3f",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供のPD表記付きBUNESSAN楽譜（444.pdf）から採譜した伴奏MIDI。1954年版テンポに調整。管理者視聴・公開承認済み。",
+      "date": "2026-12-31"
     }
   }
 }
