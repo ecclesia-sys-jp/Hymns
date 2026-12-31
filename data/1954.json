@@ -1270,12 +1270,12 @@
   {
     "num": "84",
     "title": "かみにたより",
-    "tune": "",
-    "verses": null,
+    "tune": "LISBON",
+    "verses": 4,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 111–111頁／構造暫定",
+    "sourceNote": "原譜PDF 111頁／2026-12-31 管理者提供PD楽譜 LISBON（Daniel Read, 1785）を1954年版原譜と照合し、イ長調からト長調へ移調。3/4拍子・♩=80の四声伴奏とアーメンを採譜。管理者確認・公開承認済み。",
     "category": "神",
     "sourceId": "H1954-084"
   },

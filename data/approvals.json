@@ -4987,6 +4987,18 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2026-12-31 管理者のアーメン生成・公開指示。1954年版提供原譜を採譜、音高と音価を検査。",
       "date": "2026-12-31"
+    },
+    "midi/1954/084.mid": {
+      "sha256": "ab018058cb8dee9bf7a2e7c0e96efc2eee1834eafea16c41902ba288b64b3d3a",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD楽譜（LISBON、Daniel Read, 1785）と1954年版原譜を照合して生成した四声伴奏MIDI。管理者確認・公開承認済み。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/084_a.mid": {
+      "sha256": "eb2d46842d5a26c17730a2d9014635ef7e1620b63c148e591d46184cd68d1be3",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD楽譜（LISBON、Daniel Read, 1785）と1954年版原譜を照合して生成したアーメンMIDI。管理者確認・公開承認済み。",
+      "date": "2026-12-31"
     }
   }
 }
