@@ -10,7 +10,7 @@ from xml.etree import ElementTree
 from datetime import date
 from pathlib import Path
 
-from make_song_pages import generate_song_pages
+from make_song_pages import generate_song_pages, resolve_audio, midi_path
 
 ROOT = Path(__file__).resolve().parent.parent
 APPROVALS = ROOT / 'data/approvals.json'
@@ -166,6 +166,22 @@ def approve(files, reviewer, basis):
     a['files'].update(entries); write(APPROVALS,a)
     print(f'承認記録: {len(entries)} ファイル')
 
+def filter_orphan_amens(found, rejected, paths, catalogs, approvals):
+    # 単体アーメンは、通常演奏の有効な共用本編と個別承認時のハッシュが一致する場合だけ公開。
+    by21 = {h['num']: h for h in catalogs['21']}
+    for key in list(found):
+        if not key.endswith('_a.mid') or key.replace('_a.mid', '.mid') in found:
+            continue
+        h = paths[key]; book = key.split('/')[1]
+        resolved = resolve_audio(book, h, by21, found)
+        source = by21.get(h.get('reuse21'))
+        pin = approvals[key].get('reference_main_sha256')
+        if (not resolved or resolved[0] != '21版参考伴奏' or not source
+                or source.get('playbackMode') == 'opening_closing_refrain'
+                or not pin or pin != found.get(midi_path('21', source['num']))):
+            rejected.append(key); del found[key]
+
+
 def build():
     books, paths, catalogs = _catalog(); approvals = get_approvals()['files']; out = ROOT / '_site'
     # 検査してから公開用のコピーを作る。原本・既存MIDIは変更しない。
@@ -174,13 +190,13 @@ def build():
         p = ROOT / key
         if not p.is_file(): continue
         a = approvals.get(key,{})
-        if (h['status'] not in ELIGIBLE or not isinstance(a,dict) or not a.get('reviewer') or not a.get('basis') or not a.get('date') or p.is_symlink() or not valid_midi(p) or a.get('sha256') != digest(p)):
+        # An explicitly reference-bound Amen may be approved independently of the main.
+        reference_amen = (isinstance(a, dict) and key.endswith('_a.mid')
+                          and h['status'] != 'copyrighted' and h.get('reuse21')
+                          and re.fullmatch(r'[a-f0-9]{64}', str(a.get('reference_main_sha256', ''))))
+        if ((h['status'] not in ELIGIBLE and not reference_amen) or not isinstance(a,dict) or not a.get('reviewer') or not a.get('basis') or not a.get('date') or p.is_symlink() or not valid_midi(p) or a.get('sha256') != digest(p)):
             rejected.append(key); continue
         found[key] = a['sha256']
-    # 本編が承認されていないアーメン単体も公開しない
-    for key in list(found):
-        if key.endswith('_a.mid') and key.replace('_a.mid','.mid') not in found:
-            rejected.append(key); del found[key]
     # 特殊演奏曲は本編とハレルヤの両方が個別承認済みの場合に限り公開する。
     for key, h in paths.items():
         if h.get('playbackMode') != 'opening_closing_refrain' or not key.endswith('_h.mid'):
@@ -190,6 +206,7 @@ def build():
             for part in (key, main):
                 if part in found:
                     rejected.append(part); del found[part]
+    filter_orphan_amens(found, rejected, paths, catalogs, approvals)
     unknown = sorted(str(p.relative_to(ROOT).as_posix()) for p in (ROOT/'midi').rglob('*.mid') if p.relative_to(ROOT).as_posix() not in paths)
     if out.exists(): shutil.rmtree(out)
     out.mkdir()
@@ -230,3 +247,4 @@ def main():
     else: build()
 
 if __name__=='__main__': main()
+

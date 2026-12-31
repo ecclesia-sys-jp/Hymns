@@ -42,6 +42,18 @@ const get=id=>h.find(x=>x.id===id);
     assert.equal(ctx.isPlayable(get(id)),true);
   }
   assert.equal(get('1954-448').amenMidi,'');
+  f['midi/1954/448_a.mid']=other;
+  await ctx.loadMidiIndex();
+  assert.equal(get('1954-448').amenMidi,'midi/1954/448_a.mid?v='+other);
+  f['midi/21/536_a.mid']=amen;
+  await ctx.loadMidiIndex();
+  assert.equal(get('1954-448').amenMidi,'midi/1954/448_a.mid?v='+other);
+  delete f['midi/1954/448_a.mid'];
+  await ctx.loadMidiIndex();
+  assert.equal(get('1954-448').amenMidi,'midi/21/536_a.mid?v='+amen);
+  delete f['midi/21/536.mid'];
+  await ctx.loadMidiIndex();
+  assert.equal(get('1954-448').amenMidi,'');
   assert.equal(get('1954-94').amenMidi,'');
   assert.equal(get('1954-94').midi,'midi/1954/094.mid?v='+other);
   assert.equal(get('1954-95').amenMidi,'midi/1954/095_a.mid?v='+hash);
@@ -65,3 +77,4 @@ const get=id=>h.find(x=>x.id===id);
   assert.equal(get('1954-94').midi,'midi/1954/094.mid?v='+other);
   console.log('PASS shared Amen: three books, valid hash, absent/revoked/invalid Amen, dedicated priority, source revocation, special Hallelujah, protected entries');
 })().catch(e=>{console.error(e);process.exitCode=1});
+

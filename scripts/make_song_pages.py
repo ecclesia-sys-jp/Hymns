@@ -119,7 +119,7 @@ def song_page(shell, path, book, hymn, audio):
     label = f'{LABELS[book]} {num}番「{hymn["title"]}」'
     _, source = audio
     accompaniment = f'讃美歌21の参考伴奏（{source}番）' if source else 'この歌集の伴奏'
-    caution = 'お手元の歌集と調・リズム・歌割りが異なる場合があります。21版に承認済みのアーメンがあれば、アーメンも共用します。' if source else ''
+    caution = 'お手元の歌集と調・リズム・歌割りが異なる場合があります。専用の承認済みアーメンを優先し、なければ21版の承認済みアーメンを共用します。' if source else ''
     tune = f'旋律名 {hymn["tune"]}。' if hymn.get('tune') else ''
     verses = f'{hymn["verses"]}節。' if hymn.get('verses') else '節数未確認。'
     description = f'{label}の伴奏。{accompaniment}。礼拝や歌唱練習に。{caution}'
@@ -284,3 +284,4 @@ def generate_song_pages(root, out):
     verify_pages(root, out, published)
     for book in LIMITS:
         print(f'SEO {book}: 専用 {counts[book, "専用"]} / 参考 {counts[book, "21版参考伴奏"]}')
+

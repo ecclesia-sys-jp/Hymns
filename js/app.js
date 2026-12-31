@@ -542,7 +542,7 @@
       }
     }
     // 演奏できる曲でも、権利者の記載がある場合（歌詞の権利者、出版局以外の和声づけなど）はパネルに表示
-    const holder = h && !compact && h.sharedFrom21 ? `${h.reuseNote||''}讃美歌21・${h.sharedFrom21}番の公開済み音源です。${h.amenMidi?'アーメンも21版の音源です。':''}調・リズム・節数をご確認ください。` : (h && !compact && h.cr ? `権利者：${h.cr}` : '');
+    const holder = h && !compact && h.sharedFrom21 ? `${h.reuseNote||''}讃美歌21・${h.sharedFrom21}番の公開済み音源です。${h.amenMidi?(h.amenMidi.startsWith(getCandidateAmenPath(h)+'?')?'アーメンはこの歌集の専用音源です。':'アーメンも21版の音源です。'):''}調・リズム・節数をご確認ください。` : (h && !compact && h.cr ? `権利者：${h.cr}` : '');
     sheetHolder.textContent = holder;
     sheetHolder.hidden = !holder;
     const changed = playerSheet.classList.contains('compact') !== compact;
@@ -1715,7 +1715,8 @@
           }else if(h.opening21Hash)return;
         }
         h.approved=true;h.midi=src.midi;
-        h.amenMidi=src.playbackMode==='opening_closing_refrain'?'':src.amenMidi;
+        const ownAmen=getCandidateAmenPath(h), ownAmenHash=data.files[ownAmen];
+        h.amenMidi=src.playbackMode==='opening_closing_refrain'?'':(/^[a-f0-9]{64}$/.test(ownAmenHash||'')?ownAmen+'?v='+ownAmenHash:src.amenMidi);
         h.sharedFrom21=src.num;
       });
     } catch(e) { if(request!==indexRequest)return; console.warn('MIDI一覧を読めません',e); hymns.forEach(h=>{h.approved=false;h.midi='';h.amenMidi='';h.sharedFrom21='';h.openingUrl='';h._midiChecked=true;}); }
@@ -1943,3 +1944,4 @@ document.querySelector('.filters').addEventListener('click',clearResourceSheet19
 bookSelect.addEventListener('change',()=>{
   if(selectedHymn?.materials1954 && !isActive())hidePlayerSheet();
 });
+
