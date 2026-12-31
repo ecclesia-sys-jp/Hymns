@@ -7228,12 +7228,12 @@
   {
     "num": "500",
     "title": "みたまなるきよきかみ",
-    "tune": "",
-    "verses": null,
+    "tune": "TEBIKI",
+    "verses": 3,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 534–534頁／構造暫定",
+    "sourceNote": "原譜PDF物理頁534／2026-12-31 管理者提供MIDI（Dear Spirit, Lead Thou Me、C. Austin Miles、1903年）を無改変で採用。アーメンは提供1954年版原譜から採譜、ニ長調から本曲終止調変ニ長調に移調し♩=106に設定。管理者公開指示。",
     "category": "その他",
     "sourceId": "H1954-500"
   },

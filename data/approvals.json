@@ -5071,6 +5071,18 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2026-12-31 管理者提供1954年版の原譜アーメンを採譜し、添付本曲の終止調ヘ長調に移調、終端テンポに合わせた。管理者公開指示。",
       "date": "2026-12-31"
+    },
+    "midi/1954/500.mid": {
+      "sha256": "eb34657b1192e60aeb2895b638f76c412f98d89f3661db66e025075ebeb7f875",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供MIDI Dear Spirit, Lead Thou Me（C. Austin Miles）を無改変で使用。管理者公開指示。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/500_a.mid": {
+      "sha256": "a1b765714c80a74aac22955733a45c70bed4a0f3c63d6b9f883beb76208cb3f3",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供1954年版原譜のアーメンを採譜し、添付本曲の終止調変ニ長調に移調、テンポを合わせた。管理者公開指示。",
+      "date": "2026-12-31"
     }
   }
 }
