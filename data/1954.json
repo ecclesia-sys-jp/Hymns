@@ -2318,12 +2318,12 @@
   {
     "num": "152",
     "title": "よみのちからは",
-    "tune": "",
-    "verses": null,
+    "tune": "ARIMATHEA",
+    "verses": 3,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 180–180頁／構造暫定",
+    "sourceNote": "原譜PDF 180頁／2026-12-31 管理者提供PD楽譜 ARIMATHEA（Charles F. Roper、1872年）から四声伴奏・アーメンを採譜、1954年版原譜と照合。ニ長調・3/4・♩=120。管理者公開承認済み。",
     "category": "神",
     "sourceId": "H1954-152"
   },

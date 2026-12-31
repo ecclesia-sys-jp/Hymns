@@ -5035,6 +5035,18 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2026-12-31 管理者提供楽譜（SARAH、Rhys Thomas）から採譜したアーメンMIDI。管理者が作曲者没年1932年および戦時加算を含む保護期間満了を確認し、公開承認。",
       "date": "2026-12-31"
+    },
+    "midi/1954/152.mid": {
+      "sha256": "ba094e0f9db4a81178d576e813f2e96f30c368b14ed46263e6e2ea548fd459a6",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD楽譜（ARIMATHEA、Charles F. Roper、1872年）から採譜した四声伴奏MIDI。管理者公開承認済み。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/152_a.mid": {
+      "sha256": "defbde14812234d9e764961e1f8db439718def8c3e5b1cf3249bbbe05ab821d8",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD楽譜（ARIMATHEA、Charles F. Roper、1872年）から採譜したアーメンMIDI。管理者公開承認済み。",
+      "date": "2026-12-31"
     }
   }
 }
