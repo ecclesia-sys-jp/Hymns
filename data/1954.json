@@ -1153,12 +1153,12 @@
   {
     "num": "76",
     "title": "ほめまつれみかみをば",
-    "tune": "",
-    "verses": null,
+    "tune": "HANOVER",
+    "verses": 4,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 103–103頁／構造暫定／2026-12-30 管理者確認：21版355番とは別曲として扱う（対応候補から除外）",
+    "sourceNote": "原譜PDF 103頁／2026-12-30 管理者確認：21版355番とは別曲として扱う（対応候補から除外）／2026-12-31 管理者提供MIDI（HANOVER、William Croft 1708、Public domain 表示）。調号メタデータはト長調だが実音が変イ長調のため半音下げ、原譜指定♩=96に設定。和声・音価は提供MIDIを維持。アーメンは1954年版提供原譜を採譜。",
     "category": "神",
     "sourceId": "H1954-076"
   },

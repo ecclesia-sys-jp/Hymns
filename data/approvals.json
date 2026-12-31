@@ -4975,6 +4975,18 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2026-12-31 管理者提供PD楽譜（MATINS、John Stainer, 1872）と1954年版原譜を照合して生成したアーメンMIDI。管理者確認・公開承認済み。",
       "date": "2026-12-31"
+    },
+    "midi/1954/076.mid": {
+      "sha256": "87e7cf4319f174c86ae6d3f69b2ac42faf5c834e233f43dc93ebb3e55b9626ea",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供MIDIに Public domain と明記。原譜に合わせ実音を半音下げト長調とし、♩=96に調整。管理者公開指示。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/076_a.mid": {
+      "sha256": "b36c92369f500b20ff045b20af741876333be71a950a4bae9c925b5dd5462e80",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者のアーメン生成・公開指示。1954年版提供原譜を採譜、音高と音価を検査。",
+      "date": "2026-12-31"
     }
   }
 }
