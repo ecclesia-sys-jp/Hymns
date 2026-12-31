@@ -5083,6 +5083,18 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2026-12-31 管理者提供1954年版原譜のアーメンを採譜し、添付本曲の終止調変ニ長調に移調、テンポを合わせた。管理者公開指示。",
       "date": "2026-12-31"
+    },
+    "midi/1954/501_a.mid": {
+      "sha256": "9df753f75356f33ce81b78ca928441e02b88315d1787b4e385716e83180218f1",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供1954年版原譜のアーメンを採譜。管理者視聴・公開承認済み。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/501.mid": {
+      "sha256": "921877048c1d0be7a5d1e10d31ce0e5a94d2e0797ff5dca82b118f9bdd6d9bb4",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD MusicXML（WONDERFUL WORDS OF LIFE、Philip Paul Bliss、1874年）から四声伴奏をMIDI化。管理者視聴・公開承認済み。",
+      "date": "2026-12-31"
     }
   }
 }
