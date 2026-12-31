@@ -337,12 +337,12 @@
   {
     "num": "21",
     "title": "あさひのごとくに",
-    "tune": "",
-    "verses": null,
+    "tune": "SHIPSTON",
+    "verses": 4,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 45–45頁／構造暫定",
+    "sourceNote": "原譜PDF 45頁／2026-12-31 管理者提供MIDI（Shipston, English melody、メタデータ Public domain 表示）をヘ長調からニ長調へ移調し、原譜指定♩=80に調整。本編音価・和声は提供MIDIを維持。アーメンは1954年版原譜を採譜。",
     "category": "礼拝",
     "sourceId": "H1954-021"
   },
