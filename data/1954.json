@@ -1311,12 +1311,12 @@
   {
     "num": "87A",
     "title": "めぐみのひかりは（わがゆきなやむ）",
-    "tune": "",
-    "verses": null,
+    "tune": "REGENT SQUARE",
+    "verses": 4,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 114–114頁／構造暫定",
+    "sourceNote": "原譜PDF 114頁／2026-12-31 管理者提供MIDI（Regent Square、Henry Smart、public domain 表示）。変ロ長調の音符・音価・和声を維持し、原譜指定♩=92を設定。アーメンは1954年版提供原譜を採譜。管理者公開指示。",
     "category": "神",
     "sourceId": "H1954-087A"
   },
