@@ -441,12 +441,12 @@
   {
     "num": "28",
     "title": "わがたまたたえよ（だいちはひかりに）",
-    "tune": "",
-    "verses": null,
+    "tune": "HAYDN",
+    "verses": 4,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 53–53頁／構造暫定",
+    "sourceNote": "原譜PDF 53頁／2026-12-31 管理者によるPD確認・試聴・公開承認。提供されたPD表示の楽譜000592a.pdf・haydn.xmlを基に1954年版原譜に合わせた四声伴奏、アーメンは1954年版原譜から採譜。",
     "category": "礼拝",
     "sourceId": "H1954-028"
   },
