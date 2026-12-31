@@ -669,12 +669,12 @@
   {
     "num": "43",
     "title": "みかみのたまいし（このひもくれけり）",
-    "tune": "",
-    "verses": null,
+    "tune": "ST. CLEMENT",
+    "verses": 5,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 69–69頁／構造暫定",
+    "sourceNote": "原譜PDF 69頁／2026-12-31 管理者提供MIDI（St. Clement, Clement C. Scholefield, 1874; メタデータ Public domain 表示）を管理者指示により無改変で公開。アーメンは1954年版原譜から採譜。本編テンポ指定なし（標準120 BPM）、原譜とは和声等が異なる場合がある。",
     "category": "礼拝",
     "sourceId": "H1954-043"
   },
