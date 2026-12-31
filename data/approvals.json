@@ -4963,6 +4963,18 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2026-12-31 管理者のアーメン生成・公開指示。1954年版原譜のアーメンを採譜し、音高・音価を検査。",
       "date": "2026-12-31"
+    },
+    "midi/1954/029.mid": {
+      "sha256": "6cdb7be8cb92d01fdee6004ad024ee25bb3c9083a24c91481a50d6c840a748a5",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD楽譜（MATINS、John Stainer, 1872）と1954年版原譜を照合して生成した四声伴奏MIDI。管理者確認・公開承認済み。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/029_a.mid": {
+      "sha256": "d6b3ef68cc89d1bd7b21d0f0b2acbf196f5e07d1adf353cebd74bacb16f8684d",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD楽譜（MATINS、John Stainer, 1872）と1954年版原譜を照合して生成したアーメンMIDI。管理者確認・公開承認済み。",
+      "date": "2026-12-31"
     }
   }
 }

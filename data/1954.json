@@ -453,12 +453,12 @@
   {
     "num": "29",
     "title": "ほのぼののぼるあさひに",
-    "tune": "",
-    "verses": null,
+    "tune": "MATINS",
+    "verses": 5,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 54–54頁／構造暫定",
+    "sourceNote": "原譜PDF 54頁／2026-12-31 管理者提供PD楽譜 MATINS（John Stainer, 1872）を1954年版原譜と照合し、変ロ長調・2/2拍子・二分音符=50の四声伴奏とアーメンを採譜。管理者確認・公開承認済み。",
     "category": "礼拝",
     "sourceId": "H1954-029"
   },
