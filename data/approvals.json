@@ -5179,6 +5179,18 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2026-12-31 管理者提供PD表記付きMIDI（Ville du Havre、Philip P. Bliss、1876年）を無改変で採用。アーメンは提供1954年版原譜より採譜し、ハ長調から本曲の変ニ長調に移調、SMF既定♩=120に合わせた。管理者公開指示。",
       "date": "2026-12-31"
+    },
+    "midi/1954/512.mid": {
+      "sha256": "f1e03062909e129f01967dee61a689da7670a079aacdc78f56881a1353acfea0",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD表記付きMIDI（Salvationist）を無改変で採用。管理者公開指示。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/512_a.mid": {
+      "sha256": "4b36d9f9e96c79b4bfe68423bc8c63fb02eb00e69087fef80b444c170608a1e7",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供1954年版原譜のアーメンを採譜し本曲の調・テンポに合わせた。管理者公開指示。",
+      "date": "2026-12-31"
     }
   }
 }

@@ -7377,12 +7377,12 @@
   {
     "num": "512",
     "title": "わがたましいの",
-    "tune": "",
-    "verses": null,
+    "tune": "THE LILY OF THE VALLEYS",
+    "verses": 2,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 546–547頁／構造暫定",
+    "sourceNote": "原譜PDF 546–547頁／構造暫定／2026-12-31 管理者提供PD表記付きMIDI（Salvationist、William S. Hays名義）を無改変で採用。アーメンは提供1954年版原譜より採譜し本曲のヘ長調・4/4・SMF既定♩=120に合わせた。管理者公開指示。",
     "category": "その他",
     "sourceId": "H1954-512"
   },
