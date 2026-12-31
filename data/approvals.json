@@ -5143,6 +5143,42 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2026-12-31 管理者提供1954年版原譜のアーメンを採譜し本曲の調・テンポに合わせた。管理者継続公開指示。",
       "date": "2026-12-31"
+    },
+    "midi/1954/504.mid": {
+      "sha256": "98400f2a37a036bbce7cd17668f59ffe382fc63247fba28a60d013f44401833e",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD表記付きMIDI（Far and Near、J. B. O. Clemm）を変イ長調からヘ長調へ移調し、3/8・♪=120に設定。アーメンは提供1954年版原譜より採譜。管理者公開指示。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/504_a.mid": {
+      "sha256": "e9d91e679c2e0ef06f6908587be9fac179704693962b35bb3a40e444f4d53d92",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD表記付きMIDI（Far and Near、J. B. O. Clemm）を変イ長調からヘ長調へ移調し、3/8・♪=120に設定。アーメンは提供1954年版原譜より採譜。管理者公開指示。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/510.mid": {
+      "sha256": "5fa7c86c91bc6f1843d956a768c15c60a69b6ff4cfde0cc2c3e1d836e6a73fe8",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供の1895年版PD楽譜（Your Mother Is Praying for You、H. L. Gilmour、pp.196–197）を四声採譜し変ニ長調からハ長調へ移調。4/4・♩=80。アーメンは提供1954年版原譜より採譜。管理者公開指示。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/510_a.mid": {
+      "sha256": "0137730404c34ee2d3564b1bd72500a7579a4154099d08130a174755e774099c",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供の1895年版PD楽譜（Your Mother Is Praying for You、H. L. Gilmour、pp.196–197）を四声採譜し変ニ長調からハ長調へ移調。4/4・♩=80。アーメンは提供1954年版原譜より採譜。管理者公開指示。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/520.mid": {
+      "sha256": "49461f500b3293ad758b9a29e565201f7f18f188664ec982af942e5e0c178780",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD表記付きMIDI（Ville du Havre、Philip P. Bliss、1876年）を無改変で採用。アーメンは提供1954年版原譜より採譜し、ハ長調から本曲の変ニ長調に移調、SMF既定♩=120に合わせた。管理者公開指示。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/520_a.mid": {
+      "sha256": "1158df0869a2df078223e55152f377a8d970207482ca4dfc270b873fb5b80cd6",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD表記付きMIDI（Ville du Havre、Philip P. Bliss、1876年）を無改変で採用。アーメンは提供1954年版原譜より採譜し、ハ長調から本曲の変ニ長調に移調、SMF既定♩=120に合わせた。管理者公開指示。",
+      "date": "2026-12-31"
     }
   }
 }
