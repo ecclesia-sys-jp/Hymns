@@ -7305,12 +7305,12 @@
   {
     "num": "506",
     "title": "たえなるあいかな",
-    "tune": "",
-    "verses": null,
+    "tune": "GLORY TO GOD",
+    "verses": 3,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 540–540頁／構造暫定",
+    "sourceNote": "原譜PDF 540–540頁／構造暫定／2026-12-31 管理者提供PD表記付きMIDI（Glory to God the Father、James McGranahan、1884年、Cyber Hymnal提供）を無改変で採用。アーメンは提供1954年版原譜より採譜し本曲のヘ長調・4/4・♩=110に合わせた。管理者の継続公開指示。",
     "category": "その他",
     "sourceId": "H1954-506"
   },
