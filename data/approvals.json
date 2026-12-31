@@ -5239,6 +5239,30 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2027-01-01 管理者提供1954年版原譜 p.509 のアーメンを四声採譜。変ロ長調、6/8、付点四分音符2和音。本編終端の♩=100、ピアノ音色に合わせた。管理者公開指示。",
       "date": "2027-01-01"
+    },
+    "midi/1954/497.mid": {
+      "sha256": "2c398216b6acb14817a23681962959efd0d646095d0a6c16d1ee9a4073d19f3f",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMIDI（Yesterday, Today, Forever、James H. Burke）を変ロ長調から変イ長調へ移調し、6/8・付点四分音符=44に調整。アーメンは1954年版原譜より採譜。管理者公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/497_a.mid": {
+      "sha256": "c09e47e9acb9454bc9a0fbcd25ab5a6d9fc10cae5744713e38b0457c13e5a217",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMIDI（Yesterday, Today, Forever、James H. Burke）を変ロ長調から変イ長調へ移調し、6/8・付点四分音符=44に調整。アーメンは1954年版原譜より採譜。管理者公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/498.mid": {
+      "sha256": "9447791507ef1f5d774adf855f99c401c66a99b36e3418e162e55eabafb70bd7",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMIDI（MINAS GERAIS、Ira D. Sankey、1891年）を無改変で採用。アーメンは1954年版原譜より採譜し、変イ長調・4/4・♩=115に合わせた。管理者公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/498_a.mid": {
+      "sha256": "fafe5de8409ee593dddfc38606b3fcb15bf207c3cd95d70d5f529522bffc767b",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMIDI（MINAS GERAIS、Ira D. Sankey、1891年）を無改変で採用。アーメンは1954年版原譜より採譜し、変イ長調・4/4・♩=115に合わせた。管理者公開承認済み。",
+      "date": "2027-01-01"
     }
   }
 }
