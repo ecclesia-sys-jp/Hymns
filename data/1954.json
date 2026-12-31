@@ -7269,12 +7269,12 @@
   {
     "num": "503",
     "title": "はるのあした",
-    "tune": "",
-    "verses": null,
+    "tune": "SHEAVES",
+    "verses": 3,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 537–537頁／構造暫定",
+    "sourceNote": "原譜PDF 537–537頁／構造暫定／2026-12-31 管理者提供PD表記付きMusicXML（George A. Minor、1880年）を四声伴奏MIDI化し、ハ長調から変ロ長調に移調、折り返し展開。アーメンは提供1954年版原譜より採譜。4/4・♩=92。管理者公開承認済み。",
     "category": "その他",
     "sourceId": "H1954-503"
   },

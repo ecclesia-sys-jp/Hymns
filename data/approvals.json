@@ -5095,6 +5095,18 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2026-12-31 管理者提供PD MusicXML（WONDERFUL WORDS OF LIFE、Philip Paul Bliss、1874年）から四声伴奏をMIDI化。管理者視聴・公開承認済み。",
       "date": "2026-12-31"
+    },
+    "midi/1954/503.mid": {
+      "sha256": "35e729a66be3d6e0c051ee6d56b69aa36b3c9f82659e678d04c7307ff7f3714d",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD MusicXML（SHEAVES、George A. Minor、1880年）から四声伴奏を移調してMIDI化。管理者視聴・公開承認済み。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/503_a.mid": {
+      "sha256": "47f1052f4af9490a41e308dbb2b1be6343209f0e06ff465f5b73d24df421a280",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供1954年版原譜のアーメンを採譜。管理者視聴・公開承認済み。",
+      "date": "2026-12-31"
     }
   }
 }
