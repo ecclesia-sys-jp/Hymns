@@ -1299,12 +1299,12 @@
   {
     "num": "86",
     "title": "みかみのめぐみは",
-    "tune": "",
-    "verses": null,
+    "tune": "ILSLEY",
+    "verses": 3,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 113–113頁／構造暫定／出版局2026-11-01：（2）JASRAC管理 訳 由木康",
+    "sourceNote": "原譜PDF 113頁／出版局2026-11-01：（2）JASRAC管理 訳 由木康／2026-12-31 管理者提供PD楽譜 ILSLEY（Frank Grenville Ilsley, 1887）と1954年版原譜を照合し、ハ長調からイ長調への転調を含む3/4拍子・♩=80の四声伴奏およびアーメンを採譜。管理者確認・MIDI公開承認済み。歌詞の公開承認ではない。",
     "category": "神",
     "sourceId": "H1954-086"
   },

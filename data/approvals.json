@@ -4999,6 +4999,18 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2026-12-31 管理者提供PD楽譜（LISBON、Daniel Read, 1785）と1954年版原譜を照合して生成したアーメンMIDI。管理者確認・公開承認済み。",
       "date": "2026-12-31"
+    },
+    "midi/1954/086.mid": {
+      "sha256": "fe891f86ec5167235ad97cd86a4d7067f2b9ea19666e24388d14e43bdf1c909b",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD楽譜（ILSLEY、Frank Grenville Ilsley, 1887）から採譜した転調を含む四声伴奏MIDI。管理者確認・公開承認済み。",
+      "date": "2026-12-31"
+    },
+    "midi/1954/086_a.mid": {
+      "sha256": "2a4296951ad519c3770b09d5e2edc706e53a959bd7e98a45ad7ca96b8b27290a",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2026-12-31 管理者提供PD楽譜（ILSLEY、Frank Grenville Ilsley, 1887）から採譜したアーメンMIDI。管理者確認・公開承認済み。",
+      "date": "2026-12-31"
     }
   }
 }
