@@ -1387,12 +1387,12 @@
   {
     "num": "91",
     "title": "とこしえのかみは",
-    "tune": "",
-    "verses": null,
+    "tune": "SARAH",
+    "verses": 4,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 119–119頁／構造暫定",
+    "sourceNote": "原譜PDF 119頁／2026-12-31 管理者提供楽譜 SARAH（Rhys Thomas、音楽著作権表示1930年）から四声伴奏・アーメンを採譜、1954年版原譜と照合。変ホ長調・4/4・♩=84。管理者確認：作曲者没年1932年、戦時加算を含む81年の保護期間満了。MIDI公開承認済み。",
     "category": "神",
     "sourceId": "H1954-091"
   },
