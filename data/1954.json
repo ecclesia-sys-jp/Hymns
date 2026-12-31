@@ -7329,12 +7329,12 @@
   {
     "num": "508",
     "title": "主よひにひに",
-    "tune": "",
-    "verses": null,
+    "tune": "BLISS",
+    "verses": 3,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 542–542頁／構造暫定",
+    "sourceNote": "原譜PDF 542–542頁／構造暫定／2027-01-01 管理者提供PD表記付きMIDI（My Prayer、Philip P. Bliss、1873年頃）を無改変で採用。ニ長調・12/8・SMF既定♩=120。アーメンは1954年版原譜より四声採譜し6/8・本編の音価およびテンポに合わせた。管理者公開承認済み。",
     "category": "その他",
     "sourceId": "H1954-508"
   },
