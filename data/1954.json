@@ -7341,12 +7341,12 @@
   {
     "num": "509",
     "title": "よのたのしみ",
-    "tune": "",
-    "verses": null,
+    "tune": "JESUS IS MINE",
+    "verses": 4,
     "old": "",
-    "status": "pending",
+    "status": "pd",
     "cr": "",
-    "sourceNote": "原譜PDF 543–543頁／構造暫定",
+    "sourceNote": "原譜PDF 543–543頁／構造暫定／2027-01-01 管理者提供PD表記付きMIDI（Lundie、Theodore E. Perkins）を変ホ長調からニ長調へ移調し、6/8・付点四分音符=48に調整。アーメンは1954年版原譜より四声採譜。管理者公開承認済み。",
     "category": "その他",
     "sourceId": "H1954-509"
   },
