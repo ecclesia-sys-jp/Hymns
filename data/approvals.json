@@ -5371,6 +5371,30 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2027-01-01 管理者提供PD表記付きMusicXML（Sweet Peace、Peter P. Billhorn）をイ長調からト長調へ移調、6/8・八分音符=108。折り返し終盤を原譜に合わせ調整。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
       "date": "2027-01-01"
+    },
+    "midi/1954/532.mid": {
+      "sha256": "165cf52bb512a23d5ca19f20f3eadef06922ca949b98887987bb250f6f2f7ad9",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMusicXML（Moment by Moment、May Whittle Moody）をヘ長調・3/4・♩=100に整え、1954年版原譜に照合。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/532_a.mid": {
+      "sha256": "fc9cbb9fcdaf591a2159098e8a3f5e0ff72891d7a331a2a92069c97d2b1be009",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMusicXML（Moment by Moment、May Whittle Moody）をヘ長調・3/4・♩=100に整え、1954年版原譜に照合。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/533.mid": {
+      "sha256": "5ea1023fd2392e10eb33b61bbac9b4052731e0b8a6bfdc6a50230ed81c54016a",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMusicXML（Sunshine in My Soul、John Robson Sweney）を変イ長調からト長調へ移調、4/4・♩=96。三連符・旋律・音価を1954年版原譜に合わせ調整。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/533_a.mid": {
+      "sha256": "77a9c02e343c0a66f38a35df6f6b57952de119e6d3f72a71da675d0a13b786be",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMusicXML（Sunshine in My Soul、John Robson Sweney）を変イ長調からト長調へ移調、4/4・♩=96。三連符・旋律・音価を1954年版原譜に合わせ調整。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
     }
   }
 }
