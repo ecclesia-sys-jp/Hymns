@@ -5395,6 +5395,42 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2027-01-01 管理者提供PD表記付きMusicXML（Sunshine in My Soul、John Robson Sweney）を変イ長調からト長調へ移調、4/4・♩=96。三連符・旋律・音価を1954年版原譜に合わせ調整。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
       "date": "2027-01-01"
+    },
+    "midi/1954/317.mid": {
+      "sha256": "461c5f37e0e40e40958286e66997ad6cce4a3f86f3ffefe08431e3f9eb21b356",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-02 管理者提供PD表記付きHymnary.orgのMusicXML（Dear Lord and Father of Mankind、Frederick Charles Maker）をハ長調・4/4・♩=88に整え、付点音符の音価不整合14箇所を修正。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-02"
+    },
+    "midi/1954/317_a.mid": {
+      "sha256": "b0864cdd2e547d2560eac61ac3441172d041a92d5dc11c7d5d22a38025006cff",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-02 管理者提供PD表記付きHymnary.orgのMusicXML（Dear Lord and Father of Mankind、Frederick Charles Maker）をハ長調・4/4・♩=88に整え、付点音符の音価不整合14箇所を修正。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-02"
+    },
+    "midi/1954/331.mid": {
+      "sha256": "8a3ff3ea922e66b79a4e4dd5fded88d940c37371d8a3380fd5328ed9fae44d3b",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-02 管理者提供PD表記付きMusicXML（Maitland、George Nelson Allen、Hymnary.org）を変イ長調・6/8・八分音符=108に整え、終止のタイを修正。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-02"
+    },
+    "midi/1954/331_a.mid": {
+      "sha256": "29e1c77a2f58df4fbb7341ccefae22849d0464fec3f107aa754288c5f483d055",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-02 管理者提供PD表記付きMusicXML（Maitland、George Nelson Allen、Hymnary.org）を変イ長調・6/8・八分音符=108に整え、終止のタイを修正。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-02"
+    },
+    "midi/1954/380.mid": {
+      "sha256": "917f3c25e4dba445e3e03770723c6c3549194b2df8dad9b3fa489b995af8e40e",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-02 管理者提供PD表記付きHymnary.orgのMusicXML（Stand Up, Stand Up for Jesus、George James Webb）をイ長調から変イ長調に移調、4/4・♩=100、フレーズ末尾の休符を1954年版原譜に合わせ調整。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-02"
+    },
+    "midi/1954/380_a.mid": {
+      "sha256": "072d8f65683b550ebb1c96c6cf3037d88ba207dd8cd6efdaea95889a44e3b624",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-02 管理者提供PD表記付きHymnary.orgのMusicXML（Stand Up, Stand Up for Jesus、George James Webb）をイ長調から変イ長調に移調、4/4・♩=100、フレーズ末尾の休符を1954年版原譜に合わせ調整。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-02"
     }
   }
 }
