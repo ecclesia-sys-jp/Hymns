@@ -5287,6 +5287,90 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2027-01-01 管理者提供PD表記付きMIDI（Lundie、Theodore E. Perkins）を変ホ長調からニ長調へ移調し、6/8・付点四分音符=48に調整。アーメンは1954年版原譜より四声採譜。管理者公開承認済み。",
       "date": "2027-01-01"
+    },
+    "midi/1954/511.mid": {
+      "sha256": "a09bd2d5145583cba4020ce2488134a5931fd36cc2c45b2b0ceb13b3b3420d59",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供MIDI（Take Me as I Am、J. H. Stockton）を1954年版の変イ長調に合わせて確認。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/511_a.mid": {
+      "sha256": "d7455a736881909e60ea84dc326efd167bb1ce3a735e8a91f4e0eb6096932a47",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供MIDI（Take Me as I Am、J. H. Stockton）を1954年版の変イ長調に合わせて確認。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/514.mid": {
+      "sha256": "c06fee26113bc333d3335a2bb1a611455873cbbcd52cfbc20adb40f3883598a0",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD楽譜（Jesus Paid It All、John T. Grape）を変ニ長調からニ長調に移調し四声採譜。♩=88。原資料の4/4小節を維持。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/514_a.mid": {
+      "sha256": "5f577f8b7034116caee738d4a92761f7d14d99194eb012c2add09c485552e110",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD楽譜（Jesus Paid It All、John T. Grape）を変ニ長調からニ長調に移調し四声採譜。♩=88。原資料の4/4小節を維持。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/517.mid": {
+      "sha256": "d0e80ab313634bd4e9efeb5ceb2d4f258c4041e79a76bd8ae1db2d9b0d75ca99",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMIDI・MusicXML（Calling Today、George C. Stebbins）をハ長調から変ロ長調へ移調、6/8・付点四分音符=42。歌詞は使用しない。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/517_a.mid": {
+      "sha256": "99e86c571a88e874d42799105cfffdca42c66fbbc2d1d123fc2991f2572f2cea",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMIDI・MusicXML（Calling Today、George C. Stebbins）をハ長調から変ロ長調へ移調、6/8・付点四分音符=42。歌詞は使用しない。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/525.mid": {
+      "sha256": "abb58d2f231888c3c23c553bcb0535f0f66c7bec19963d68e7f3b0b9aeb93b13",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMIDI（I Need Thee Every Hour、Robert Lowry）を変イ長調・3/4のまま採用、♩=88・ピアノに調整。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/525_a.mid": {
+      "sha256": "abc14d46b43fdd230f0dd3d9754defca364481df5db103a281874950ed2ce84e",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMIDI（I Need Thee Every Hour、Robert Lowry）を変イ長調・3/4のまま採用、♩=88・ピアノに調整。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/527.mid": {
+      "sha256": "bd75763092476e69de483143cc67977bf16df032df70323ed268639ec5e7557e",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMusicXML（Davis、Freeman Lewis）を変ニ長調からハ長調に移調し、4/4・♩=100、原譜の休符を反映。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/527_a.mid": {
+      "sha256": "5b66e561a2b9a3342c45a215c24cfadb0b097201ce2cc717e71ea872c2c2e0a1",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMusicXML（Davis、Freeman Lewis）を変ニ長調からハ長調に移調し、4/4・♩=100、原譜の休符を反映。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/529.mid": {
+      "sha256": "2f4d65dd8d1ddebe5e3f2bdcffcedf719f9217c1bca585c0eaf222d427637574",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMusicXML（Hymnary.org、Phoebe P. Knapp）をニ長調からハ長調へ移調、9/8・付点四分音符=50。歌詞は使用せず、MIDIに出典を明記。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/529_a.mid": {
+      "sha256": "56ef2515184baea8a5d1c232c013de4aa3b2d02f058fb684ee12cceda3ae45cf",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMusicXML（Hymnary.org、Phoebe P. Knapp）をニ長調からハ長調へ移調、9/8・付点四分音符=50。歌詞は使用せず、MIDIに出典を明記。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/531.mid": {
+      "sha256": "773baea8d04322944474a906df63e5f96e31fac1ded84d5a5aa9706668d3fd0d",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMusicXML（Sweet Peace、Peter P. Billhorn）をイ長調からト長調へ移調、6/8・八分音符=108。折り返し終盤を原譜に合わせ調整。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
+    },
+    "midi/1954/531_a.mid": {
+      "sha256": "65edf7dac9ec0d04dc87c05f299659229c5968c5ad850c0e172793dfb4edcc6d",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-01 管理者提供PD表記付きMusicXML（Sweet Peace、Peter P. Billhorn）をイ長調からト長調へ移調、6/8・八分音符=108。折り返し終盤を原譜に合わせ調整。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
+      "date": "2027-01-01"
     }
   }
 }
