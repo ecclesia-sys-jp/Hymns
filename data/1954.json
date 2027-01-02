@@ -3698,12 +3698,12 @@
   {
     "num": "248",
     "title": "ペテロのごとく",
-    "tune": "",
-    "verses": null,
+    "tune": "NYLAND",
+    "verses": 4,
     "old": "",
-    "status": "pending",
+    "status": "melody_pd",
     "cr": "",
-    "sourceNote": "原譜PDF 277–277頁／構造暫定",
+    "sourceNote": "原譜PDF 277–277頁／構造暫定／2027-01-02 管理者提供のHymnary.org MusicXML（NYLAND、フィンランド伝承旋律）からPD旋律のみ使用。既存和声を用いず新規四声和声・アーメンを作成（変ホ長調、4/4、四分音符=84、ピアノ）。管理者試聴・公開承認済み。",
     "category": "信仰の生活",
     "sourceId": "H1954-248"
   },
