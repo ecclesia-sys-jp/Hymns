@@ -5431,6 +5431,18 @@
       "reviewer": "ecclesia-sys-jp",
       "basis": "2027-01-02 管理者提供PD表記付きHymnary.orgのMusicXML（Stand Up, Stand Up for Jesus、George James Webb）をイ長調から変イ長調に移調、4/4・♩=100、フレーズ末尾の休符を1954年版原譜に合わせ調整。 アーメンは管理者提供1954年版原譜から採譜。管理者試聴・公開承認済み。",
       "date": "2027-01-02"
+    },
+    "midi/1954/074_a.mid": {
+      "sha256": "09ca209a9e2576127a9be407615a5bae8b4041236c4b037efa9fa4cd0c085bf3",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-02 管理者提供1931年版『讃美歌』63番（CREATION）を根拠譜として四声・アーメンを採譜、1954年版74番の調とテンポに整備。管理者確認・公開承認済み。",
+      "date": "2027-01-02"
+    },
+    "midi/1954/074.mid": {
+      "sha256": "e6da1a9a26cc84d4092b6f2b569a59fef7cd9e82082e3a86b1b6c5684823baa3",
+      "reviewer": "ecclesia-sys-jp",
+      "basis": "2027-01-02 管理者提供1931年版『讃美歌』63番（CREATION）を根拠譜として四声・アーメンを採譜、1954年版74番の調とテンポに整備。管理者確認・公開承認済み。",
+      "date": "2027-01-02"
     }
   }
 }
